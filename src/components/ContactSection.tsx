@@ -120,7 +120,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenInquiry })
           {/* Right Column: Archive & Socials */}
           <div className="min-w-0 text-right flex flex-col items-end">
             <p className="font-body-plex text-[10px] sm:text-[11px] uppercase tracking-[0.16em] sm:tracking-[0.18em] text-[#BDB5B5]/75 mb-4 sm:mb-5">
-              ARCHIVE &amp; SOCIALS
+              Socials
             </p>
 
             <ul className="flex flex-col items-end space-y-3 sm:space-y-3.5">

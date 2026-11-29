@@ -239,6 +239,21 @@ main > footer {
   transform: scaleX(1);
 }
 
+@media (max-width: 640px) {
+  .scroll-anim-enabled :where([data-reveal-item]:not(.is-revealed)) {
+    transform: translate3d(0, 10px, 0);
+  }
+
+  .scroll-anim-enabled :where([data-reveal-item].is-revealing) {
+    transition: opacity 0.45s cubic-bezier(0.22, 1, 0.36, 1) min(var(--reveal-delay, 0ms), 60ms),
+      transform 0.45s cubic-bezier(0.22, 1, 0.36, 1) min(var(--reveal-delay, 0ms), 60ms);
+  }
+
+  .scroll-anim-enabled :where(section .divider-line) {
+    transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1) 0.06s;
+  }
+}
+
 /* Interactive section title micro-response (desktop hover + mobile touch tap) */
 .interactive-lockup {
   transition: transform 0.36s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.32s ease;
