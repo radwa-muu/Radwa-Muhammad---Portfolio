@@ -153,6 +153,20 @@ main > footer {
   animation: heroRiseIn 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.28s both;
 }
 
+@keyframes heroCharacterFloat {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -8px, 0);
+  }
+}
+
+.hero-character-float {
+  animation: heroCharacterFloat 5.6s ease-in-out infinite;
+  will-change: transform;
+}
+
 /* Smooth Modal & Slide Transitions (replaces missing tailwindcss-animate classes) */
 @keyframes modalBackdropFade {
   from {
@@ -311,6 +325,7 @@ main > footer {
   .hero-enter-1,
   .hero-enter-2,
   .hero-enter-3,
+  .hero-character-float,
   .modal-backdrop-enter,
   .modal-panel-enter,
   .slide-fade-enter {

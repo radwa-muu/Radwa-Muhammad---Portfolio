@@ -2004,7 +2004,7 @@ export const DEFAULT_TESTIMONIALS: TestimonialItem[] = [
 
 export interface SocialLinkItem {
   id: string;
-  platform: 'whatsapp' | 'x' | 'instagram' | 'facebook' | 'behance';
+  platform: 'whatsapp' | 'linkedin' | 'x' | 'instagram' | 'facebook' | 'behance';
   labelEn: string;
   labelAr: string;
   handle: string;
@@ -2018,7 +2018,15 @@ export const DEFAULT_SOCIAL_LINKS: SocialLinkItem[] = [
     labelEn: 'WhatsApp',
     labelAr: 'واتساب',
     handle: '+20 120 784 5340',
-    url: 'https://wa.me/201207845340',
+    url: 'https://wa.me/RA.3009',
+  },
+  {
+    id: 'soc-linkedin',
+    platform: 'linkedin',
+    labelEn: 'LinkedIn',
+    labelAr: 'لينكدإن',
+    handle: 'radwa-muhammad',
+    url: 'https://www.linkedin.com/in/radwa-muhammad/',
   },
   {
     id: 'soc-x',

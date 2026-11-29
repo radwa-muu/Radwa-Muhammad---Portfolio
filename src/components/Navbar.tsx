@@ -1,7 +1,9 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { ArrowUp, ChevronDown, Menu, MessageCircle, X } from 'lucide-react';
+import { ArrowUp, ChevronDown, Menu, X } from 'lucide-react';
 import { scrollToSectionId } from '../hooks/useDesktopScale';
 import { useScrollProgressAndActiveSection } from '../hooks/useScrollAnimations';
+import { usePortfolio } from '../context/PortfolioContext';
+import { SocialLinkItem } from '../utils/portfolioData';
 
 interface NavbarProps {
   onOpenInquiry?: (defaultService?: string) => void;
@@ -23,7 +25,56 @@ const NAV_SECTION_IDS = [
   'contact',
 ];
 
+const HeaderSocialIcon: React.FC<{ platform: SocialLinkItem['platform'] }> = ({ platform }) => {
+  switch (platform) {
+    case 'whatsapp':
+      return (
+        <svg className="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.172.109-1.891-.125-.438-.141-.984-.328-1.688-.641-2.969-1.281-4.906-4.266-5.047-4.453-.156-.188-1.203-1.609-1.203-3.063s.766-2.172 1.031-2.469c.266-.297.578-.375.781-.375s.391 0 .563.016c.188.016.438-.078.672.5.25.609.844 2.063.922 2.219.078.156.125.328.016.531-.109.203-.156.328-.313.5-.156.172-.328.391-.469.531-.156.156-.328.328-.141.641.188.313.844 1.391 1.813 2.25 1.25 1.109 2.297 1.453 2.609 1.609.313.156.5.125.688-.078.188-.203.781-.906.984-1.219.203-.313.422-.266.703-.156.281.109 1.797.844 2.109 1s.516.234.594.359c.078.125.078.734-.172 1.438z" />
+        </svg>
+      );
+    case 'linkedin':
+      return (
+        <svg className="w-3.5 h-3.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+        </svg>
+      );
+    case 'instagram':
+      return (
+        <svg
+          className="w-4 h-4"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="1.9"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          aria-hidden="true"
+        >
+          <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+          <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+          <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+        </svg>
+      );
+    case 'x':
+      return (
+        <svg className="w-3.5 h-3.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+        </svg>
+      );
+    case 'facebook':
+      return (
+        <svg className="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12 2.04c-5.5 0-10 4.49-10 10.02 0 5 3.66 9.15 8.44 9.9v-7H7.9v-2.9h2.54V9.85c0-2.51 1.49-3.89 3.78-3.89 1.09 0 2.23.19 2.23.19v2.47h-1.26c-1.24 0-1.63.77-1.63 1.56v1.88h2.78l-.45 2.9h-2.33v7a10 10 0 0 0 8.44-9.9c0-5.53-4.5-10.02-10-10.02z" />
+        </svg>
+      );
+    default:
+      return null;
+  }
+};
+
 export const Navbar: React.FC<NavbarProps> = ({ showBackToTop = false }) => {
+  const { data } = usePortfolio();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [workMenuOpen, setWorkMenuOpen] = useState(false);
   const progressBarRef = useRef<HTMLDivElement>(null);
@@ -109,6 +160,17 @@ export const Navbar: React.FC<NavbarProps> = ({ showBackToTop = false }) => {
     { href: '#clients', id: 'clients', en: 'CLIENTS', ar: 'عملائي' },
   ];
 
+  const headerSocialOrder: Array<SocialLinkItem['platform']> = [
+    'whatsapp',
+    'linkedin',
+    'instagram',
+    'x',
+    'facebook',
+  ];
+  const headerSocialLinks = headerSocialOrder
+    .map((platform) => data.contact.socialLinks.find((s) => s.platform === platform && s.url.trim()))
+    .filter((item): item is SocialLinkItem => Boolean(item));
+
   const handleNavClick = (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {
     e.preventDefault();
     setMobileMenuOpen(false);
@@ -160,27 +222,30 @@ export const Navbar: React.FC<NavbarProps> = ({ showBackToTop = false }) => {
       >
       <div ref={navScopeRef} className="pointer-events-auto w-full px-1.5 sm:px-6 py-1.5 sm:py-3">
         {/* Main Floating Glass Pill */}
-        <div className="relative overflow-hidden xl:overflow-visible max-w-7xl mx-auto flex xl:grid xl:grid-cols-[auto_1fr_auto] items-center justify-between gap-1 sm:gap-3 glass-nav px-1.5 sm:px-5 py-1.5 lg:py-2 rounded-full shadow-lg">
-          {/* Mobile/Tablet Left: Drawer Toggle */}
-          <div className="flex xl:hidden items-center shrink-0">
-            <button
-              ref={menuButtonRef}
-              type="button"
-              onClick={() => setMobileMenuOpen((prev) => !prev)}
-              aria-expanded={mobileMenuOpen}
-              aria-controls="mobile-nav-drawer"
-              aria-label={mobileMenuOpen ? 'Close navigation menu | إغلاق القائمة' : 'Open navigation menu | فتح القائمة'}
-              className="min-w-[38px] min-h-[38px] px-2 sm:px-3 rounded-full inline-flex items-center justify-center gap-1 text-[#F5F2F1] hover:text-white hover:bg-white/[0.08] active:scale-95 transition-[background-color,color,transform] duration-200 cursor-pointer focus-visible:outline-2 focus-visible:outline-white"
-            >
-              {mobileMenuOpen ? <X className="w-4 h-4 sm:w-5 sm:h-5" /> : <Menu className="w-4 h-4 sm:w-5 sm:h-5" />}
-              <span className="text-[10.5px] sm:text-[11px] font-body-plex font-semibold tracking-wider uppercase">
-                MENU
-              </span>
-            </button>
+        <div className="relative overflow-hidden xl:overflow-visible max-w-7xl mx-auto flex xl:grid xl:grid-cols-[auto_1fr_auto] items-center justify-between gap-2 sm:gap-3 glass-nav px-2 sm:px-5 py-1.5 lg:py-2 rounded-full shadow-lg">
+          {/* Left: Icon-Only Social Links (Mobile & Desktop) */}
+          <div className="flex items-center gap-0.5 sm:gap-1.5 shrink-0">
+            {headerSocialLinks.map((soc) => {
+              const isWhatsApp = soc.platform === 'whatsapp';
+              return (
+                <a
+                  key={soc.id}
+                  href={soc.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`${soc.labelEn} | ${soc.labelAr}`}
+                  title={soc.labelEn}
+                  className={
+                    isWhatsApp
+                      ? 'w-9 h-9 rounded-full inline-flex items-center justify-center bg-[#dc2626] hover:bg-[#b91c1c] text-white border border-[#ef4444]/60 shadow-md active:scale-95 transition-[background-color,transform] duration-200 focus-visible:outline-2 focus-visible:outline-white mr-0.5'
+                      : 'w-8 h-8 sm:w-9 sm:h-9 rounded-full inline-flex items-center justify-center text-[#E9DEDE]/85 hover:text-white hover:bg-white/[0.08] active:scale-95 transition-[background-color,color,transform] duration-200 focus-visible:outline-2 focus-visible:outline-white'
+                  }
+                >
+                  <HeaderSocialIcon platform={soc.platform} />
+                </a>
+              );
+            })}
           </div>
-
-          {/* Desktop Left Spacer */}
-          <div className="hidden xl:block w-8" aria-hidden="true" />
 
           {/* Desktop Navigation Links - Centered Inline */}
           <nav
@@ -352,19 +417,23 @@ export const Navbar: React.FC<NavbarProps> = ({ showBackToTop = false }) => {
             </a>
           </nav>
 
-          {/* Right Action: Direct Contact CTA */}
-          <div className="flex items-center gap-1 sm:gap-2 justify-self-end shrink-0">
-            <a
-              href="#contact"
-              data-nav-id="contact"
-              data-active="false"
-              onClick={(e) => handleNavClick(e, '#contact')}
-              className="interactive-btn inline-flex items-center justify-center gap-1 sm:gap-1.5 px-2 sm:px-4 min-h-[38px] sm:min-h-[36px] py-1.5 rounded-full text-[10.5px] sm:text-xs font-bold bg-[#dc2626] hover:bg-[#b91c1c] text-white border border-[#ef4444]/60 shadow-md cursor-pointer whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-white"
+          {/* Right Action: Hamburger Menu Icon Button (Mobile & Desktop) */}
+          <div className="flex items-center justify-self-end shrink-0">
+            <button
+              ref={menuButtonRef}
+              type="button"
+              onClick={() => setMobileMenuOpen((prev) => !prev)}
+              aria-expanded={mobileMenuOpen}
+              aria-controls="mobile-nav-drawer"
+              aria-label={mobileMenuOpen ? 'Close navigation menu | إغلاق القائمة' : 'Open navigation menu | فتح القائمة'}
+              className="w-9 h-9 sm:w-10 sm:h-10 rounded-full inline-flex items-center justify-center text-[#F5F2F1] hover:text-white hover:bg-white/[0.08] active:scale-95 transition-[background-color,color,transform] duration-200 cursor-pointer focus-visible:outline-2 focus-visible:outline-white"
             >
-              <MessageCircle className="hidden min-[360px]:inline-block w-3.5 h-3.5 shrink-0" />
-              <span className="sm:hidden">CONTACT</span>
-              <span className="hidden sm:inline">GET IN TOUCH</span>
-            </a>
+              {mobileMenuOpen ? (
+                <X className="w-4 h-4 sm:w-5 sm:h-5" aria-hidden="true" />
+              ) : (
+                <Menu className="w-4 h-4 sm:w-5 sm:h-5" aria-hidden="true" />
+              )}
+            </button>
           </div>
 
           {/* Scroll Progress Indicator Bar */}
@@ -380,13 +449,13 @@ export const Navbar: React.FC<NavbarProps> = ({ showBackToTop = false }) => {
           </div>
         </div>
 
-        {/* Mobile/Tablet Slide-Down Navigation Drawer (All 11 Sections Preserved in EN & AR, incl. Motion Scripts & Company Profile) */}
+        {/* Slide-Down Navigation Drawer (All 11 Sections Preserved in EN & AR, incl. CONTACT) */}
         {mobileMenuOpen && (
           <div
             id="mobile-nav-drawer"
-            className="xl:hidden mt-2 max-w-7xl mx-auto rounded-2xl glass-nav border border-[#8A1526]/45 shadow-2xl p-2.5 modal-panel-enter max-h-[72dvh] overflow-y-auto"
+            className="mt-2 max-w-7xl mx-auto rounded-2xl glass-nav border border-[#8A1526]/45 shadow-2xl p-2.5 modal-panel-enter max-h-[72dvh] overflow-y-auto"
           >
-            <nav className="grid grid-cols-1 sm:grid-cols-2 gap-1.5" aria-label="Mobile Navigation">
+            <nav className="grid grid-cols-1 sm:grid-cols-2 gap-1.5" aria-label="Navigation Menu">
               {navLinks.map((link) => (
                 <a
                   key={link.href}
