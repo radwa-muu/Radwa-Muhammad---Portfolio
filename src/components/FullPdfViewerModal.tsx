@@ -498,7 +498,7 @@ export const FullPdfViewerModal: React.FC<FullPdfViewerModalProps> = ({
   return (
     <div
       dir="ltr"
-      className="fixed inset-0 z-50 bg-[#090708]/98 sm:bg-black/92 flex items-center justify-center sm:p-4 lg:p-6 modal-backdrop-enter"
+      className="fixed inset-0 z-50 bg-[var(--tone-0)]/98 sm:bg-black/92 flex items-center justify-center sm:p-4 lg:p-6 modal-backdrop-enter"
       onClick={(e) => {
         if (e.target === e.currentTarget) onClose();
       }}
@@ -509,15 +509,15 @@ export const FullPdfViewerModal: React.FC<FullPdfViewerModalProps> = ({
       <div
         ref={dialogRef}
         id="full-pdf-viewer-dialog"
-        className="relative w-full h-[100dvh] sm:h-[94dvh] sm:max-w-6xl bg-[#0e0407] sm:rounded-2xl border-0 sm:border border-[#8A1526]/45 shadow-2xl flex flex-col overflow-hidden modal-panel-enter"
+        className="relative w-full h-[100dvh] sm:h-[94dvh] sm:max-w-6xl bg-[var(--tone-0)] sm:rounded-2xl border-0 sm:border border-[#8A1526]/45 shadow-2xl flex flex-col overflow-hidden modal-panel-enter"
       >
         {/* Top Bar */}
         <div
           id="pdf-viewer-top-bar"
-          className="shrink-0 relative z-20 flex items-center justify-between gap-2 px-2.5 sm:px-4 py-1.5 sm:py-2 bg-[#140509] border-b border-white/12 font-body-plex"
+          className="shrink-0 relative z-20 flex items-center justify-between gap-2 px-2.5 sm:px-4 py-1.5 sm:py-2 bg-[var(--tone-0)] border-b border-white/12 font-body-plex"
         >
           <div className="min-w-0 flex-1 flex items-center gap-2">
-            <span className="hidden sm:inline text-xs font-semibold text-[#fca5a5] tracking-wide whitespace-nowrap shrink-0 tabular-nums">
+            <span className="hidden sm:inline text-xs font-semibold text-[var(--tone-red-soft)] tracking-wide whitespace-nowrap shrink-0 tabular-nums">
               {numPages > 0 ? `${numPages} PAGES` : documentRequest.badgeEn}
             </span>
             <span className="hidden sm:inline text-white/30 shrink-0" aria-hidden="true">
@@ -530,7 +530,7 @@ export const FullPdfViewerModal: React.FC<FullPdfViewerModalProps> = ({
             >
               {documentRequest.titleAr}
               {documentRequest.titleEn ? (
-                <span dir="ltr" className="hidden md:inline font-normal text-[#BDB5B5]">
+                <span dir="ltr" className="hidden md:inline font-normal text-[var(--tone-text-muted)]">
                   {' '}
                   — {documentRequest.titleEn}
                 </span>
@@ -551,8 +551,8 @@ export const FullPdfViewerModal: React.FC<FullPdfViewerModalProps> = ({
               title="View options | أدوات العرض"
               className={`min-w-[40px] min-h-[40px] px-2 sm:px-2.5 rounded-lg border text-xs font-semibold inline-flex items-center justify-center gap-1.5 transition-colors cursor-pointer whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-white ${
                 toolsMenuOpen
-                  ? 'bg-[#68101C]/75 border-[#b81d33] text-white'
-                  : 'bg-white/[0.04] border-white/15 text-[#E9DEDE] hover:text-white hover:border-white/35'
+                  ? 'bg-[#68101C]/75/85 border-[#b81d33] on-accent'
+                  : 'bg-white/[0.04] border-white/15 text-[var(--tone-text-body)] hover:text-white hover:border-white/35'
               }`}
             >
               <SlidersHorizontal className="w-4 h-4 shrink-0" />
@@ -564,7 +564,7 @@ export const FullPdfViewerModal: React.FC<FullPdfViewerModalProps> = ({
               ref={closeBtnRef}
               type="button"
               onClick={onClose}
-              className="shrink-0 min-w-[40px] min-h-[40px] sm:px-3 rounded-full bg-[#68101C] hover:bg-[#dc2626] text-white border border-[#ef4444]/50 inline-flex items-center justify-center gap-1.5 text-xs font-bold transition-colors duration-200 cursor-pointer whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+              className="shrink-0 min-w-[40px] min-h-[40px] sm:px-3 rounded-full bg-[#68101C] hover:bg-[#dc2626] on-accent border border-[var(--tone-red-accent)]/50 inline-flex items-center justify-center gap-1.5 text-xs font-bold transition-colors duration-200 cursor-pointer whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
               aria-label="Close PDF viewer | إغلاق العارض"
             >
               <X className="w-4 h-4" />
@@ -579,7 +579,7 @@ export const FullPdfViewerModal: React.FC<FullPdfViewerModalProps> = ({
               id="pdf-viewer-tools-menu"
               role="menu"
               aria-label="View options | أدوات العرض"
-              className="absolute right-2.5 sm:right-4 top-[calc(100%+6px)] z-30 w-64 rounded-xl bg-[#16050a] border border-white/20 shadow-2xl p-1.5 space-y-1 font-body-plex"
+              className="absolute right-2.5 sm:right-4 top-[calc(100%+6px)] z-30 w-64 rounded-xl bg-[var(--tone-0)] border border-white/20 shadow-2xl p-1.5 space-y-1 font-body-plex"
             >
               <button
                 type="button"
@@ -588,12 +588,12 @@ export const FullPdfViewerModal: React.FC<FullPdfViewerModalProps> = ({
                 onClick={handleFitScreen}
                 className={`w-full min-h-[42px] px-3 py-2 rounded-lg text-xs font-semibold flex items-center justify-between gap-2 transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-white ${
                   fitMode === 'screen' && zoom === 1
-                    ? 'bg-[#68101C]/70 text-white'
-                    : 'text-[#E9DEDE] hover:bg-white/[0.06] hover:text-white'
+                    ? 'bg-[#68101C]/70/85 on-accent'
+                    : 'text-[var(--tone-text-body)] hover:bg-white/[0.06] hover:text-white'
                 }`}
               >
                 <span className="inline-flex items-center gap-2">
-                  <Maximize className="w-3.5 h-3.5 shrink-0 text-[#fca5a5]" />
+                  <Maximize className="w-3.5 h-3.5 shrink-0 text-[var(--tone-red-soft)]" />
                   <span>Fit Screen</span>
                   <span className="text-white/35">·</span>
                   <span dir="rtl">ملاءمة الشاشة</span>
@@ -608,12 +608,12 @@ export const FullPdfViewerModal: React.FC<FullPdfViewerModalProps> = ({
                 onClick={handleFitWidth}
                 className={`w-full min-h-[42px] px-3 py-2 rounded-lg text-xs font-semibold flex items-center justify-between gap-2 transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-white ${
                   fitMode === 'width' && zoom === 1
-                    ? 'bg-[#68101C]/70 text-white'
-                    : 'text-[#E9DEDE] hover:bg-white/[0.06] hover:text-white'
+                    ? 'bg-[#68101C]/70/85 on-accent'
+                    : 'text-[var(--tone-text-body)] hover:bg-white/[0.06] hover:text-white'
                 }`}
               >
                 <span className="inline-flex items-center gap-2">
-                  <MoveHorizontal className="w-3.5 h-3.5 shrink-0 text-[#fca5a5]" />
+                  <MoveHorizontal className="w-3.5 h-3.5 shrink-0 text-[var(--tone-red-soft)]" />
                   <span>Fit Width</span>
                   <span className="text-white/35">·</span>
                   <span dir="rtl">ملاءمة العرض</span>
@@ -626,9 +626,9 @@ export const FullPdfViewerModal: React.FC<FullPdfViewerModalProps> = ({
                 role="menuitem"
                 onClick={handleReset}
                 disabled={isDefaultState}
-                className="w-full min-h-[42px] px-3 py-2 rounded-lg text-xs font-semibold flex items-center gap-2 text-[#E9DEDE] hover:bg-white/[0.06] hover:text-white disabled:opacity-40 disabled:cursor-not-allowed transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-white"
+                className="w-full min-h-[42px] px-3 py-2 rounded-lg text-xs font-semibold flex items-center gap-2 text-[var(--tone-text-body)] hover:bg-white/[0.06] hover:text-white disabled:opacity-40 disabled:cursor-not-allowed transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-white"
               >
-                <RotateCcw className="w-3.5 h-3.5 shrink-0 text-[#fca5a5]" />
+                <RotateCcw className="w-3.5 h-3.5 shrink-0 text-[var(--tone-red-soft)]" />
                 <span>Reset</span>
                 <span className="text-white/35">·</span>
                 <span dir="rtl">إعادة ضبط</span>
@@ -645,9 +645,9 @@ export const FullPdfViewerModal: React.FC<FullPdfViewerModalProps> = ({
                       setToolsMenuOpen(false);
                     }}
                     disabled={currentPage <= 1}
-                    className="w-full min-h-[42px] px-3 py-2 rounded-lg text-xs font-semibold flex items-center gap-2 text-[#E9DEDE] hover:bg-white/[0.06] hover:text-white disabled:opacity-40 disabled:cursor-not-allowed transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-white"
+                    className="w-full min-h-[42px] px-3 py-2 rounded-lg text-xs font-semibold flex items-center gap-2 text-[var(--tone-text-body)] hover:bg-white/[0.06] hover:text-white disabled:opacity-40 disabled:cursor-not-allowed transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-white"
                   >
-                    <ChevronsLeft className="w-3.5 h-3.5 shrink-0 text-[#fca5a5]" />
+                    <ChevronsLeft className="w-3.5 h-3.5 shrink-0 text-[var(--tone-red-soft)]" />
                     <span>First Page (1)</span>
                     <span className="text-white/35">·</span>
                     <span dir="rtl">الصفحة الأولى</span>
@@ -660,9 +660,9 @@ export const FullPdfViewerModal: React.FC<FullPdfViewerModalProps> = ({
                       setToolsMenuOpen(false);
                     }}
                     disabled={currentPage >= numPages}
-                    className="w-full min-h-[42px] px-3 py-2 rounded-lg text-xs font-semibold flex items-center gap-2 text-[#E9DEDE] hover:bg-white/[0.06] hover:text-white disabled:opacity-40 disabled:cursor-not-allowed transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-white"
+                    className="w-full min-h-[42px] px-3 py-2 rounded-lg text-xs font-semibold flex items-center gap-2 text-[var(--tone-text-body)] hover:bg-white/[0.06] hover:text-white disabled:opacity-40 disabled:cursor-not-allowed transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-white"
                   >
-                    <ChevronsRight className="w-3.5 h-3.5 shrink-0 text-[#fca5a5]" />
+                    <ChevronsRight className="w-3.5 h-3.5 shrink-0 text-[var(--tone-red-soft)]" />
                     <span>Last Page ({numPages})</span>
                     <span className="text-white/35">·</span>
                     <span dir="rtl">الصفحة الأخيرة</span>
@@ -684,20 +684,20 @@ export const FullPdfViewerModal: React.FC<FullPdfViewerModalProps> = ({
           onMouseUp={handleMouseUpOrLeave}
           onMouseLeave={handleMouseUpOrLeave}
           style={{ touchAction: 'pan-x pan-y pinch-zoom' }}
-          className={`flex-1 min-h-0 overflow-auto bg-[#070204] relative focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-[#b81d33] ${
+          className={`flex-1 min-h-0 overflow-auto bg-[var(--tone-0)] relative focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-[#b81d33] ${
             isFitScreenUnzoomed ? '' : 'cursor-grab active:cursor-grabbing'
           }`}
         >
           {isLoadingDoc && (
             <div
               id="pdf-viewer-loading"
-              className="absolute inset-0 z-10 flex flex-col items-center justify-center gap-3 px-6 text-center font-body-plex bg-[#070204]/95"
+              className="absolute inset-0 z-10 flex flex-col items-center justify-center gap-3 px-6 text-center font-body-plex bg-[var(--tone-0)]/95"
             >
-              <Loader2 className="w-8 h-8 text-[#ef4444] animate-spin" />
+              <Loader2 className="w-8 h-8 text-[var(--tone-red-accent)] animate-spin" />
               <p dir="rtl" className="text-sm sm:text-base font-semibold text-white">
                 جاري تحميل الملف كاملًا…
               </p>
-              <p className="text-xs text-[#BDB5B5] tabular-nums">
+              <p className="text-xs text-[var(--tone-text-muted)] tabular-nums">
                 {loadProgress !== null
                   ? `Loading original document (${loadProgress}%)`
                   : 'Loading original PDF document…'}
@@ -712,16 +712,16 @@ export const FullPdfViewerModal: React.FC<FullPdfViewerModalProps> = ({
           )}
 
           {errorMessage && !isLoadingDoc && (
-            <div className="absolute inset-0 z-10 flex flex-col items-center justify-center gap-3 px-6 text-center font-body-plex bg-[#070204]">
-              <AlertCircle className="w-8 h-8 text-[#ef4444]" />
+            <div className="absolute inset-0 z-10 flex flex-col items-center justify-center gap-3 px-6 text-center font-body-plex bg-[var(--tone-0)]">
+              <AlertCircle className="w-8 h-8 text-[var(--tone-red-accent)]" />
               <p dir="rtl" className="text-sm sm:text-base font-semibold text-white">
                 تعذّر تحميل ملف الـ PDF حاليًا
               </p>
-              <p className="text-xs text-[#BDB5B5] max-w-md break-words">{errorMessage}</p>
+              <p className="text-xs text-[var(--tone-text-muted)] max-w-md break-words">{errorMessage}</p>
               <button
                 type="button"
                 onClick={() => setReloadNonce((n) => n + 1)}
-                className="mt-1 px-4 py-2 min-h-[40px] rounded-full bg-[#68101C] hover:bg-[#dc2626] text-white text-xs font-bold border border-[#ef4444]/50 transition-colors cursor-pointer"
+                className="mt-1 px-4 py-2 min-h-[40px] rounded-full bg-[#68101C] hover:bg-[#dc2626] on-accent text-xs font-bold border border-[var(--tone-red-accent)]/50 transition-colors cursor-pointer"
               >
                 Retry · إعادة المحاولة
               </button>
@@ -749,8 +749,8 @@ export const FullPdfViewerModal: React.FC<FullPdfViewerModalProps> = ({
                   aria-live="polite"
                   className="pointer-events-none absolute inset-0 flex flex-col items-center justify-center gap-2 text-center font-body-plex"
                 >
-                  <Loader2 className="w-7 h-7 text-[#ef4444] animate-spin" />
-                  <span dir="rtl" className="text-xs sm:text-sm font-semibold text-[#E9DEDE]">
+                  <Loader2 className="w-7 h-7 text-[var(--tone-red-accent)] animate-spin" />
+                  <span dir="rtl" className="text-xs sm:text-sm font-semibold text-[var(--tone-text-body)]">
                     جاري تجهيز الصفحة {currentPage}…
                   </span>
                 </div>
@@ -760,7 +760,7 @@ export const FullPdfViewerModal: React.FC<FullPdfViewerModalProps> = ({
                   aria-hidden="true"
                   className="pointer-events-none absolute top-2.5 right-2.5 px-2.5 py-1 rounded-full bg-black/80 border border-white/15 inline-flex items-center gap-1.5 text-[11px] font-body-plex text-white/90"
                 >
-                  <Loader2 className="w-3 h-3 text-[#ef4444] animate-spin" />
+                  <Loader2 className="w-3 h-3 text-[var(--tone-red-accent)] animate-spin" />
                   <span>{currentPage}</span>
                 </div>
               )}
@@ -771,7 +771,7 @@ export const FullPdfViewerModal: React.FC<FullPdfViewerModalProps> = ({
         {/* Bottom Navigation & Zoom Bar */}
         <div
           id="pdf-viewer-bottom-bar"
-          className="shrink-0 flex items-center justify-between gap-1.5 sm:gap-2 px-2 sm:px-4 py-1.5 sm:py-2 bg-[#140509] border-t border-white/12 font-body-plex"
+          className="shrink-0 flex items-center justify-between gap-1.5 sm:gap-2 px-2 sm:px-4 py-1.5 sm:py-2 bg-[var(--tone-0)] border-t border-white/12 font-body-plex"
         >
           {/* Left: Zoom Controls (+ desktop Fit/Reset shortcuts) */}
           <div className="flex items-center gap-1 sm:gap-1.5 shrink-0">
@@ -786,7 +786,7 @@ export const FullPdfViewerModal: React.FC<FullPdfViewerModalProps> = ({
             </button>
 
             <span
-              className="min-w-[38px] sm:min-w-[44px] text-center text-[11px] sm:text-xs font-bold text-[#F5F2F1] tabular-nums select-none"
+              className="min-w-[38px] sm:min-w-[44px] text-center text-[11px] sm:text-xs font-bold text-[var(--tone-text)] tabular-nums select-none"
               aria-live="polite"
             >
               {zoomPercent}%
@@ -811,8 +811,8 @@ export const FullPdfViewerModal: React.FC<FullPdfViewerModalProps> = ({
                 aria-pressed={fitMode === 'screen' && zoom === 1}
                 className={`min-h-[38px] px-2.5 rounded-lg text-xs font-semibold inline-flex items-center gap-1.5 border transition-colors cursor-pointer whitespace-nowrap disabled:opacity-40 focus-visible:outline-2 focus-visible:outline-white ${
                   fitMode === 'screen' && zoom === 1
-                    ? 'bg-[#68101C]/75 border-[#b81d33] text-white'
-                    : 'bg-white/[0.04] border-white/15 text-[#E9DEDE] hover:text-white hover:border-white/35'
+                    ? 'bg-[#68101C]/75/85 border-[#b81d33] on-accent'
+                    : 'bg-white/[0.04] border-white/15 text-[var(--tone-text-body)] hover:text-white hover:border-white/35'
                 }`}
               >
                 <Maximize className="w-3.5 h-3.5 shrink-0" />
@@ -826,8 +826,8 @@ export const FullPdfViewerModal: React.FC<FullPdfViewerModalProps> = ({
                 aria-pressed={fitMode === 'width' && zoom === 1}
                 className={`min-h-[38px] px-2.5 rounded-lg text-xs font-semibold inline-flex items-center gap-1.5 border transition-colors cursor-pointer whitespace-nowrap disabled:opacity-40 focus-visible:outline-2 focus-visible:outline-white ${
                   fitMode === 'width' && zoom === 1
-                    ? 'bg-[#68101C]/75 border-[#b81d33] text-white'
-                    : 'bg-white/[0.04] border-white/15 text-[#E9DEDE] hover:text-white hover:border-white/35'
+                    ? 'bg-[#68101C]/75/85 border-[#b81d33] on-accent'
+                    : 'bg-white/[0.04] border-white/15 text-[var(--tone-text-body)] hover:text-white hover:border-white/35'
                 }`}
               >
                 <MoveHorizontal className="w-3.5 h-3.5 shrink-0" />
@@ -839,7 +839,7 @@ export const FullPdfViewerModal: React.FC<FullPdfViewerModalProps> = ({
                 onClick={handleReset}
                 disabled={isDefaultState || !pdfDoc}
                 aria-label="Reset zoom | إعادة ضبط"
-                className="min-h-[38px] px-2.5 rounded-lg border border-white/15 bg-white/[0.04] hover:bg-[#68101C]/50 hover:border-[#b81d33] disabled:opacity-40 disabled:cursor-not-allowed text-xs font-semibold text-[#E9DEDE] hover:text-white inline-flex items-center gap-1 transition-colors cursor-pointer whitespace-nowrap focus-visible:outline-2 focus-visible:outline-white"
+                className="min-h-[38px] px-2.5 rounded-lg border border-white/15 bg-white/[0.04] hover:bg-[#68101C]/50 hover:border-[#b81d33] disabled:opacity-40 disabled:cursor-not-allowed text-xs font-semibold text-[var(--tone-text-body)] hover:text-white inline-flex items-center gap-1 transition-colors cursor-pointer whitespace-nowrap focus-visible:outline-2 focus-visible:outline-white"
               >
                 <RotateCcw className="w-3.5 h-3.5 shrink-0" />
                 <span>Reset</span>
@@ -876,7 +876,7 @@ export const FullPdfViewerModal: React.FC<FullPdfViewerModalProps> = ({
                 e.preventDefault();
                 commitPageInput();
               }}
-              className="inline-flex items-center gap-1 px-1.5 sm:px-2 min-h-[40px] rounded-lg bg-black/55 border border-white/15 text-xs font-semibold text-[#F5F2F1] tabular-nums"
+              className="inline-flex items-center gap-1 px-1.5 sm:px-2 min-h-[40px] rounded-lg bg-black/55 border border-white/15 text-xs font-semibold text-[var(--tone-text)] tabular-nums"
             >
               <input
                 id="pdf-page-input"
@@ -891,7 +891,7 @@ export const FullPdfViewerModal: React.FC<FullPdfViewerModalProps> = ({
                 className="w-8 sm:w-10 text-center bg-transparent text-white font-bold focus:outline-none focus:bg-white/10 rounded px-0.5 py-0.5 tabular-nums"
               />
               <span className="text-white/40 select-none">/</span>
-              <span id="pdf-total-pages" className="text-[#E9DEDE] select-none pr-0.5">
+              <span id="pdf-total-pages" className="text-[var(--tone-text-body)] select-none pr-0.5">
                 {numPages > 0 ? numPages : '—'}
               </span>
             </form>
