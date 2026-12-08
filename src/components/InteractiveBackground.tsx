@@ -196,7 +196,7 @@ export const InteractiveBackground: React.FC = () => {
         style={{
           opacity: 0,
           background:
-            'radial-gradient(circle, rgba(184, 24, 48, 0.22) 0%, rgba(104, 16, 28, 0.09) 42%, transparent 70%)',
+            'radial-gradient(circle, var(--glow-1) 0%, var(--glow-2) 42%, transparent 70%)',
           transform: 'translate3d(160px, 60px, 0)',
         }}
       />
