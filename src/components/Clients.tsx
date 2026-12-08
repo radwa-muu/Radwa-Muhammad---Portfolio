@@ -47,7 +47,7 @@ export const Clients: React.FC = () => {
               className="font-amiri font-bold text-white absolute left-1/2 -translate-x-1/2 -bottom-4 sm:-bottom-6 whitespace-nowrap leading-none"
               style={{
                 fontSize: 'clamp(38px, calc(8.6 * var(--vw, 1vw)), 124px)',
-                textShadow: '0 10px 24px rgba(0, 0, 0, 0.9)',
+                textShadow: 'var(--text-shadow-lg)',
               }}
             >
               عمــــــلائي
