@@ -38,7 +38,7 @@ export const Hero: React.FC<HeroProps> = () => {
             dir="rtl"
             style={{
               fontSize: 'clamp(34px, calc(9.2 * var(--vw, 1vw)), 134px)',
-              textShadow: '0 10px 26px rgba(0, 0, 0, 0.85)',
+              textShadow: 'var(--text-shadow-hero)',
             }}
             className="hero-enter-2 font-amiri font-normal text-white tracking-normal leading-[1.02] -mt-[0.38em] sm:-mt-[0.42em] relative z-10 sm:whitespace-nowrap"
           >
@@ -50,12 +50,12 @@ export const Hero: React.FC<HeroProps> = () => {
         <p className="hero-enter-3 font-bodyEn font-normal text-[13px] sm:text-[16px] lg:text-[18px] tracking-[0.06em] uppercase mt-4 text-center leading-normal flex flex-wrap items-center justify-center gap-x-2.5 gap-y-1 cursor-default px-2">
           {hasPipe ? (
             <>
-              <span className="text-[#F5F2F1]">{primarySubtitle}</span>
+              <span className="text-[var(--tone-text)]">{primarySubtitle}</span>
               <span className="text-white/50">|</span>
               <span className="text-white/50">{secondarySubtitle}</span>
             </>
           ) : (
-            <span className="text-[#F5F2F1]">{data.hero.subtitle}</span>
+            <span className="text-[var(--tone-text)]">{data.hero.subtitle}</span>
           )}
         </p>
 
@@ -69,9 +69,9 @@ export const Hero: React.FC<HeroProps> = () => {
             href="/assets/aistudio/Radwa-Muhammad-CV-Arabic.pdf"
             target="_blank"
             rel="noopener noreferrer"
-            className="interactive-btn group inline-flex items-center justify-center gap-1.5 min-h-[38px] px-3.5 sm:px-4 py-1.5 rounded-full bg-[#140509]/95 hover:bg-[#68101C]/45 border border-[#8A1526]/65 hover:border-[#dc2626] text-[#F5F2F1] hover:text-white text-xs sm:text-[12.5px] font-body-plex font-semibold shadow-md whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+            className="interactive-btn group inline-flex items-center justify-center gap-1.5 min-h-[38px] px-3.5 sm:px-4 py-1.5 rounded-full bg-[var(--tone-0)]/95 hover:bg-[#68101C]/45 border border-[#8A1526]/65 hover:border-[#dc2626] text-[var(--tone-text)] hover:text-white text-xs sm:text-[12.5px] font-body-plex font-semibold shadow-md whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
           >
-            <Download className="w-3.5 h-3.5 text-[#ef4444] group-hover:text-[#fca5a5] transition-colors shrink-0" aria-hidden="true" />
+            <Download className="w-3.5 h-3.5 text-[var(--tone-red-accent)] group-hover:text-[var(--tone-red-soft)] transition-colors shrink-0" aria-hidden="true" />
             <span dir="rtl">الـCV بالعربية</span>
           </a>
 
@@ -79,9 +79,9 @@ export const Hero: React.FC<HeroProps> = () => {
             href="/assets/aistudio/Radwa-Muhammad-CV-English.pdf"
             target="_blank"
             rel="noopener noreferrer"
-            className="interactive-btn group inline-flex items-center justify-center gap-1.5 min-h-[38px] px-3.5 sm:px-4 py-1.5 rounded-full bg-[#140509]/95 hover:bg-[#68101C]/45 border border-[#8A1526]/65 hover:border-[#dc2626] text-[#F5F2F1] hover:text-white text-xs sm:text-[12.5px] font-body-plex font-semibold tracking-[0.02em] shadow-md whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+            className="interactive-btn group inline-flex items-center justify-center gap-1.5 min-h-[38px] px-3.5 sm:px-4 py-1.5 rounded-full bg-[var(--tone-0)]/95 hover:bg-[#68101C]/45 border border-[#8A1526]/65 hover:border-[#dc2626] text-[var(--tone-text)] hover:text-white text-xs sm:text-[12.5px] font-body-plex font-semibold tracking-[0.02em] shadow-md whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
           >
-            <Download className="w-3.5 h-3.5 text-[#ef4444] group-hover:text-[#fca5a5] transition-colors shrink-0" aria-hidden="true" />
+            <Download className="w-3.5 h-3.5 text-[var(--tone-red-accent)] group-hover:text-[var(--tone-red-soft)] transition-colors shrink-0" aria-hidden="true" />
             <span>CV in English</span>
           </a>
         </div>
