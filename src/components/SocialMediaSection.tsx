@@ -42,7 +42,7 @@ const CarouselCard: React.FC<{
       aria-label={`View post for ${post.dateBadge}`}
     >
       {/* Visual Cover / Carousel Frame with exact natural aspect ratio & zero cropping */}
-      <div className={`relative ${isPortrait ? 'aspect-[4/5]' : 'aspect-square'} bg-[var(--tone-0)] overflow-hidden flex items-center justify-center p-1.5`}>
+      <div className={`relative ${isPortrait ? 'aspect-[4/5]' : 'aspect-square'} bg-[#0e0306] overflow-hidden flex items-center justify-center p-1.5`}>
         {images.length > 0 ? (
           <img
             key={images[currentSlideIndex]}
@@ -90,7 +90,7 @@ const CarouselCard: React.FC<{
       </div>
 
       {/* Text Hook Area */}
-      <div className="p-4 flex flex-col justify-between flex-grow bg-[var(--tone-0)]/90 border-t border-[rgba(104,16,28,0.35)] space-y-2.5">
+      <div className="p-4 flex flex-col justify-between flex-grow bg-[#120306]/90 border-t border-[rgba(104,16,28,0.35)] space-y-2.5">
         <div className="space-y-1.5">
           <div className="flex justify-between items-center gap-2">
             <span className="text-body-21">{post.dateBadge}</span>
@@ -129,7 +129,7 @@ const MiMiMoPostCard: React.FC<{
         type="button"
         onClick={() => onOpenLightbox(post)}
         aria-label={`View post ${post.dateBadge} — ${post.titleAr}`}
-        className="touch-card relative aspect-square w-full rounded-[4px] overflow-hidden bg-[var(--tone-0)] group cursor-pointer shadow-lg transition-[transform,box-shadow] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover/mm:-translate-y-1.5 group-active/mm:-translate-y-1.5 group-hover/mm:ring-1 group-hover/mm:ring-[#b81d33]/80 group-active/mm:ring-1 group-active/mm:ring-[#dc2626] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+        className="touch-card relative aspect-square w-full rounded-[4px] overflow-hidden bg-[#120306] group cursor-pointer shadow-lg transition-[transform,box-shadow] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover/mm:-translate-y-1.5 group-active/mm:-translate-y-1.5 group-hover/mm:ring-1 group-hover/mm:ring-[#b81d33]/80 group-active/mm:ring-1 group-active/mm:ring-[#dc2626] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
       >
         {imgSrc ? (
           <img
@@ -163,7 +163,7 @@ const MiMiMoPostCard: React.FC<{
       </div>
 
       {/* Date heading in Bebas Neue */}
-      <h4 className="font-displayEn font-normal text-[26px] sm:text-[30px] leading-none text-white group-hover/mm:text-[var(--tone-red-soft)] transition-colors duration-300 ease-out tracking-wide text-center">
+      <h4 className="font-displayEn font-normal text-[26px] sm:text-[30px] leading-none text-white group-hover/mm:text-[#fca5a5] transition-colors duration-300 ease-out tracking-wide text-center">
         {post.dateBadge}
       </h4>
 
@@ -172,7 +172,7 @@ const MiMiMoPostCard: React.FC<{
         <p
           onClick={() => onOpenLightbox(post)}
           dir="rtl"
-          className="cursor-pointer font-body-plex font-normal text-[16px] sm:text-[14.5px] text-[var(--tone-text-body)] group-hover/mm:text-white transition-colors duration-300 ease-out leading-[1.65] text-right"
+          className="cursor-pointer font-body-plex font-normal text-[16px] sm:text-[14.5px] text-[#E9DEDE] group-hover/mm:text-white transition-colors duration-300 ease-out leading-[1.65] text-right"
         >
           {post.hookAr}
         </p>
@@ -181,7 +181,7 @@ const MiMiMoPostCard: React.FC<{
           type="button"
           onClick={() => onOpenLightbox(post)}
           dir="rtl"
-          className="mt-3 pt-2.5 min-h-[44px] w-full border-t border-white/15 hover:border-[#b81d33]/80 text-[var(--tone-red-soft)] hover:text-white font-body-plex text-[14px] sm:text-[13.5px] font-medium leading-snug text-center transition-colors duration-200 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+          className="mt-3 pt-2.5 min-h-[44px] w-full border-t border-white/15 hover:border-[#b81d33]/80 text-[#fca5a5] hover:text-white font-body-plex text-[14px] sm:text-[13.5px] font-medium leading-snug text-center transition-colors duration-200 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
         >
           اضغط على التصميم لقراءة الكابشن والتوجيه الإبداعي
         </button>
@@ -239,7 +239,7 @@ const MedianestaDeckCard: React.FC<{
               return (
                 <div
                   key={layer.offsetIdx}
-                  className={`absolute w-[82%] rounded-[4px] overflow-hidden bg-[var(--tone-0)] shadow-md pointer-events-none transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover/deck:translate-x-1 group-active/deck:translate-x-1 ${layer.z}`}
+                  className={`absolute w-[82%] rounded-[4px] overflow-hidden bg-[#0e0306] shadow-md pointer-events-none transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover/deck:translate-x-1 group-active/deck:translate-x-1 ${layer.z}`}
                   style={{
                     left: layer.leftPct,
                     top: layer.insetPct,
@@ -258,7 +258,7 @@ const MedianestaDeckCard: React.FC<{
             })}
 
           {/* Front active slide */}
-          <div className="relative w-[82%] aspect-square rounded-[4px] overflow-hidden z-30 bg-[var(--tone-0)] shadow-lg transition-[box-shadow,border-color] duration-300 ease-out group-hover/deck:ring-1 group-hover/deck:ring-[#b81d33]/80 group-active/deck:ring-1 group-active/deck:ring-[#dc2626]">
+          <div className="relative w-[82%] aspect-square rounded-[4px] overflow-hidden z-30 bg-[#120306] shadow-lg transition-[box-shadow,border-color] duration-300 ease-out group-hover/deck:ring-1 group-hover/deck:ring-[#b81d33]/80 group-active/deck:ring-1 group-active/deck:ring-[#dc2626]">
             {images.length > 0 ? (
               <img
                 key={images[currentSlideIndex]}
@@ -294,7 +294,7 @@ const MedianestaDeckCard: React.FC<{
             )}
           </div>
 
-          <span className="block font-body-plex text-[14px] text-[var(--tone-text-muted)] mt-1 text-center">
+          <span className="block font-body-plex text-[14px] text-[#BDB5B5] mt-1 text-center">
             {totalSlides} {totalSlides === 1 ? 'slide' : 'slides'}
           </span>
 
@@ -305,7 +305,7 @@ const MedianestaDeckCard: React.FC<{
           >
             <p
               dir="rtl"
-              className="font-body-plex font-normal text-[16px] sm:text-[15px] text-[var(--tone-text-body)] group-hover/deck:text-white transition-colors duration-300 ease-out leading-[1.65] text-right mt-2.5 line-clamp-3"
+              className="font-body-plex font-normal text-[16px] sm:text-[15px] text-[#E9DEDE] group-hover/deck:text-white transition-colors duration-300 ease-out leading-[1.65] text-right mt-2.5 line-clamp-3"
             >
               {post.hookAr}
             </p>
@@ -316,7 +316,7 @@ const MedianestaDeckCard: React.FC<{
           type="button"
           onClick={() => onOpenLightbox(post)}
           dir="rtl"
-          className="mt-3 pt-2.5 min-h-[44px] w-full border-t border-white/15 hover:border-[#b81d33]/80 text-[var(--tone-red-soft)] hover:text-white font-body-plex text-[14px] sm:text-[13.5px] font-medium leading-snug text-center transition-colors duration-200 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+          className="mt-3 pt-2.5 min-h-[44px] w-full border-t border-white/15 hover:border-[#b81d33]/80 text-[#fca5a5] hover:text-white font-body-plex text-[14px] sm:text-[13.5px] font-medium leading-snug text-center transition-colors duration-200 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
         >
           {post.creativeDirectionAr
             ? 'اضغط على التصميم لقراءة الكابشن والتوجيه الإبداعي'
@@ -387,7 +387,7 @@ const BrandShowcaseCard: React.FC<{
                 return (
                   <div
                     key={layer.offsetIdx}
-                    className={`absolute w-[82%] rounded-[4px] overflow-hidden shadow-md bg-[var(--tone-0)] pointer-events-none transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover/showcase:translate-x-1 group-active/showcase:translate-x-1 ${layer.z}`}
+                    className={`absolute w-[82%] rounded-[4px] overflow-hidden shadow-md bg-[#0e0306] pointer-events-none transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover/showcase:translate-x-1 group-active/showcase:translate-x-1 ${layer.z}`}
                     style={{
                       left: layer.leftPct,
                       top: layer.insetPct,
@@ -411,7 +411,7 @@ const BrandShowcaseCard: React.FC<{
                 return (
                   <div
                     key={idx}
-                    className={`absolute w-[82%] rounded-[4px] overflow-hidden shadow-md flex justify-end bg-[var(--tone-0)] pointer-events-none transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover/showcase:translate-x-1 group-active/showcase:translate-x-1 ${layer.z}`}
+                    className={`absolute w-[82%] rounded-[4px] overflow-hidden shadow-md flex justify-end bg-[#0e0306] pointer-events-none transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover/showcase:translate-x-1 group-active/showcase:translate-x-1 ${layer.z}`}
                     style={{
                       left: layer.leftPct,
                       top: layer.insetPct,
@@ -434,7 +434,7 @@ const BrandShowcaseCard: React.FC<{
               post.aspectRatio === 'square' && !hasRealDeck && peekSlices.length === 0
                 ? 'w-full aspect-square'
                 : 'w-[82%] aspect-[4/5]'
-            } rounded-[4px] overflow-hidden z-30 bg-[var(--tone-0)] shadow-lg transition-[box-shadow,border-color] duration-300 ease-out group-hover/showcase:ring-1 group-hover/showcase:ring-[#b81d33]/80 group-active/showcase:ring-1 group-active/showcase:ring-[#dc2626]`}
+            } rounded-[4px] overflow-hidden z-30 bg-[#120306] shadow-lg transition-[box-shadow,border-color] duration-300 ease-out group-hover/showcase:ring-1 group-hover/showcase:ring-[#b81d33]/80 group-active/showcase:ring-1 group-active/showcase:ring-[#dc2626]`}
           >
             {imgSrc ? (
               <img
@@ -485,7 +485,7 @@ const BrandShowcaseCard: React.FC<{
           )}
 
           {!isWorldHunter && post.metaInfoEn && (
-            <span className="block font-body-plex text-[14px] text-[var(--tone-text-muted)] mt-1 text-center">
+            <span className="block font-body-plex text-[14px] text-[#BDB5B5] mt-1 text-center">
               {post.metaInfoEn}
             </span>
           )}
@@ -497,7 +497,7 @@ const BrandShowcaseCard: React.FC<{
           >
             <p
               dir={isHindiScript ? 'ltr' : 'rtl'}
-              className={`font-body-plex font-normal text-[16px] sm:text-[15px] text-[var(--tone-text-body)] group-hover/showcase:text-white transition-colors duration-300 ease-out leading-[1.65] mt-2.5 ${
+              className={`font-body-plex font-normal text-[16px] sm:text-[15px] text-[#E9DEDE] group-hover/showcase:text-white transition-colors duration-300 ease-out leading-[1.65] mt-2.5 ${
                 isHindiScript ? 'text-left' : 'text-right'
               } line-clamp-3`}
             >
@@ -506,7 +506,7 @@ const BrandShowcaseCard: React.FC<{
           </div>
 
           {isWorldHunter && post.engagement && (
-            <span className="block font-body-plex text-[14px] text-[var(--tone-text-muted)] mt-1.5 text-center">
+            <span className="block font-body-plex text-[14px] text-[#BDB5B5] mt-1.5 text-center">
               {post.engagement}
             </span>
           )}
@@ -516,7 +516,7 @@ const BrandShowcaseCard: React.FC<{
           type="button"
           onClick={() => onOpenLightbox(post)}
           dir="rtl"
-          className="mt-3 pt-2.5 min-h-[44px] w-full border-t border-white/15 hover:border-[#b81d33]/80 text-[var(--tone-red-soft)] hover:text-white font-body-plex text-[14px] sm:text-[13.5px] font-medium leading-snug text-center transition-colors duration-200 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+          className="mt-3 pt-2.5 min-h-[44px] w-full border-t border-white/15 hover:border-[#b81d33]/80 text-[#fca5a5] hover:text-white font-body-plex text-[14px] sm:text-[13.5px] font-medium leading-snug text-center transition-colors duration-200 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
         >
           {post.creativeDirectionAr
             ? 'اضغط على التصميم لقراءة الكابشن والتوجيه الإبداعي'
@@ -568,7 +568,7 @@ export const SocialMediaSection: React.FC<SocialMediaSectionProps> = ({ onOpenLi
             className="font-amiri font-bold text-white leading-none text-center -mt-[0.26em] sm:-mt-[0.36em]"
             style={{
               fontSize: 'clamp(28px, calc(6 * var(--vw, 1vw)), 92px)',
-              textShadow: 'var(--text-shadow-lg)',
+              textShadow: '0 10px 24px rgba(0, 0, 0, 0.9)',
             }}
           >
             محتوى السوشيال ميديا
@@ -617,7 +617,7 @@ export const SocialMediaSection: React.FC<SocialMediaSectionProps> = ({ onOpenLi
                           : isMultiWordTitle
                           ? 'clamp(28px, calc(3.6 * var(--vw, 1vw)), 50px)'
                           : 'clamp(30px, calc(4.2 * var(--vw, 1vw)), 58px)',
-                        textShadow: 'var(--text-shadow-md)',
+                        textShadow: '0 8px 20px rgba(0, 0, 0, 0.9)',
                       }}
                       className={`font-amiri font-bold text-white leading-none text-center ${
                         isElHoofy
@@ -642,16 +642,16 @@ export const SocialMediaSection: React.FC<SocialMediaSectionProps> = ({ onOpenLi
                         {camp.campaignLabelEn}
                       </span>
                       <span className="text-white/40">|</span>
-                      <span dir="rtl" className="font-body-plex font-normal text-[var(--tone-text-muted)]">
+                      <span dir="rtl" className="font-body-plex font-normal text-[#BDB5B5]">
                         {camp.campaignLabelAr}
                       </span>
                     </div>
-                    <p className="font-body-plex text-[16px] text-[var(--tone-text)] leading-[1.6] text-left">
+                    <p className="font-body-plex text-[16px] text-[#F5F2F1] leading-[1.6] text-left">
                       {camp.campaignEn}
                     </p>
                     <p
                       dir="rtl"
-                      className="font-body-plex text-[16px] text-[var(--tone-text-body)] leading-[1.7] text-right"
+                      className="font-body-plex text-[16px] text-[#E9DEDE] leading-[1.7] text-right"
                     >
                       {camp.campaignAr}
                     </p>
@@ -663,16 +663,16 @@ export const SocialMediaSection: React.FC<SocialMediaSectionProps> = ({ onOpenLi
                         {camp.roleLabelEn}
                       </span>
                       <span className="text-white/40">|</span>
-                      <span dir="rtl" className="font-body-plex font-normal text-[var(--tone-text-muted)]">
+                      <span dir="rtl" className="font-body-plex font-normal text-[#BDB5B5]">
                         {camp.roleLabelAr}
                       </span>
                     </div>
-                    <p className="font-body-plex text-[16px] text-[var(--tone-text)] leading-[1.6] text-left">
+                    <p className="font-body-plex text-[16px] text-[#F5F2F1] leading-[1.6] text-left">
                       {camp.roleEn}
                     </p>
                     <p
                       dir="rtl"
-                      className="font-body-plex text-[16px] text-[var(--tone-text-body)] leading-[1.7] text-right"
+                      className="font-body-plex text-[16px] text-[#E9DEDE] leading-[1.7] text-right"
                     >
                       {camp.roleAr}
                     </p>
@@ -683,7 +683,7 @@ export const SocialMediaSection: React.FC<SocialMediaSectionProps> = ({ onOpenLi
               {/* Medianesta Carousel Explainer Subtitle Row above Decks */}
               {isMedianesta && camp.subInfoEn && (
                 <div className="mb-7">
-                  <p className="font-body-plex text-[16px] text-[var(--tone-text-body)] text-center leading-[1.65]">
+                  <p className="font-body-plex text-[16px] text-[#E9DEDE] text-center leading-[1.65]">
                     {`${camp.subInfoEn} | ${camp.subInfoAr || ''}`}
                   </p>
                 </div>
@@ -732,21 +732,21 @@ export const SocialMediaSection: React.FC<SocialMediaSectionProps> = ({ onOpenLi
                     href={camp.brandUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="interactive-btn px-6 sm:px-7 py-2.5 min-h-[44px] rounded-full border border-white/55 hover:border-[#b81d33] hover:bg-[#68101C]/45 on-accent/95 cursor-pointer inline-flex flex-wrap items-center justify-center gap-x-2 gap-y-1 font-body-plex text-[14.5px] sm:text-[15px] text-center"
+                    className="interactive-btn px-6 sm:px-7 py-2.5 min-h-[44px] rounded-full border border-white/55 hover:border-[#b81d33] hover:bg-[#68101C]/45 text-white/95 cursor-pointer inline-flex flex-wrap items-center justify-center gap-x-2 gap-y-1 font-body-plex text-[14.5px] sm:text-[15px] text-center"
                   >
                     <span className="text-white">{camp.pageButtonTextEn}</span>
                     <span className="text-white/45">|</span>
-                    <span className="text-[var(--tone-text-body)]">{camp.pageButtonTextAr}</span>
+                    <span className="text-[#E9DEDE]">{camp.pageButtonTextAr}</span>
                     <ExternalLink className="w-4 h-4 text-amber-300 shrink-0 hidden" aria-hidden="true" />
                   </a>
                 ) : (
                   <button
                     onClick={() => onOpenInquiry?.(camp.brandNameEn)}
-                    className="interactive-btn px-6 sm:px-7 py-2.5 min-h-[44px] rounded-full border border-white/55 hover:border-[#b81d33] hover:bg-[#68101C]/45 on-accent/95 cursor-pointer inline-flex flex-wrap items-center justify-center gap-x-2 gap-y-1 font-body-plex text-[14.5px] sm:text-[15px] text-center"
+                    className="interactive-btn px-6 sm:px-7 py-2.5 min-h-[44px] rounded-full border border-white/55 hover:border-[#b81d33] hover:bg-[#68101C]/45 text-white/95 cursor-pointer inline-flex flex-wrap items-center justify-center gap-x-2 gap-y-1 font-body-plex text-[14.5px] sm:text-[15px] text-center"
                   >
                     <span className="text-white">{camp.pageButtonTextEn}</span>
                     <span className="text-white/45">|</span>
-                    <span className="text-[var(--tone-text-body)]">{camp.pageButtonTextAr}</span>
+                    <span className="text-[#E9DEDE]">{camp.pageButtonTextAr}</span>
                   </button>
                 )}
               </div>
