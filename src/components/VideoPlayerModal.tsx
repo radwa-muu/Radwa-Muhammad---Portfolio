@@ -96,7 +96,7 @@ export const VideoPlayerModal: React.FC<VideoPlayerModalProps> = ({ script, onCl
       aria-modal="true"
       aria-labelledby="video-player-title"
     >
-      <div className="relative max-w-xl sm:max-w-2xl w-full bg-[#121212] rounded-3xl p-4 sm:p-7 border border-[#2a2a2a] shadow-2xl flex flex-col my-auto max-h-[92dvh] overflow-y-auto modal-panel-enter">
+      <div className="relative max-w-xl sm:max-w-2xl w-full bg-[var(--tone-0)] rounded-3xl p-4 sm:p-7 border border-[var(--tone-3)] shadow-2xl flex flex-col my-auto max-h-[92dvh] overflow-y-auto modal-panel-enter">
         {/* Close Button */}
         <button
           onClick={onClose}
@@ -109,7 +109,7 @@ export const VideoPlayerModal: React.FC<VideoPlayerModalProps> = ({ script, onCl
         {/* Video Header */}
         <div className="mb-4 px-10 text-center">
           <div className="flex items-center justify-center gap-2 mb-2 flex-wrap font-body-plex">
-            <span className="text-[11px] font-semibold text-[#ef4444] bg-[#dc2626]/10 px-2.5 py-0.5 rounded border border-[#dc2626]/30">
+            <span className="text-[11px] font-semibold text-[var(--tone-red-accent)] bg-[#dc2626]/10 px-2.5 py-0.5 rounded border border-[#dc2626]/30">
               {liveScript.videoNum ? `VIDEO ${liveScript.videoNum}` : 'SCRIPT PREVIEW'}
             </span>
             <span className="text-xs text-stone-400">
@@ -125,7 +125,7 @@ export const VideoPlayerModal: React.FC<VideoPlayerModalProps> = ({ script, onCl
           </h4>
           <p
             dir="rtl"
-            className="font-body-plex text-base sm:text-lg font-bold text-[#E9DEDE]/90 text-center mt-1.5 leading-snug"
+            className="font-body-plex text-base sm:text-lg font-bold text-[var(--tone-text-body)]/90 text-center mt-1.5 leading-snug"
           >
             {liveScript.titleAr}
           </p>
@@ -146,7 +146,7 @@ export const VideoPlayerModal: React.FC<VideoPlayerModalProps> = ({ script, onCl
         {/* Main Real HTML5 Video Frame */}
         <div
           ref={playerContainerRef}
-          className="relative w-full aspect-video sm:aspect-[16/10] bg-black rounded-2xl overflow-hidden border border-[#2a2a2a] flex flex-col justify-between p-4 shadow-2xl group shrink-0"
+          className="relative w-full aspect-video sm:aspect-[16/10] bg-black rounded-2xl overflow-hidden border border-[var(--tone-3)] flex flex-col justify-between p-4 shadow-2xl group shrink-0"
         >
           {hasRealVideo ? (
             <video
@@ -175,7 +175,7 @@ export const VideoPlayerModal: React.FC<VideoPlayerModalProps> = ({ script, onCl
               onEnded={() => setIsPlaying(false)}
             />
           ) : (
-            <div className="absolute inset-0 flex flex-col items-center justify-center p-6 text-center bg-gradient-to-br from-[#160509] via-[#090305] to-black z-0">
+            <div className="absolute inset-0 flex flex-col items-center justify-center p-6 text-center bg-gradient-to-br from-[var(--tone-0)] via-[var(--tone-0)] to-black z-0">
               {liveScript.posterImg && (
                 <img
                   src={liveScript.posterImg}
@@ -184,7 +184,7 @@ export const VideoPlayerModal: React.FC<VideoPlayerModalProps> = ({ script, onCl
                 />
               )}
               <div className="relative z-10 max-w-md space-y-2 bg-black/85 border border-white/10 rounded-2xl p-5 font-body-plex">
-                <FileText className="w-7 h-7 text-[#ef4444] mx-auto" />
+                <FileText className="w-7 h-7 text-[var(--tone-red-accent)] mx-auto" />
                 <p className="text-sm font-semibold text-white">Video Asset Pending Upload</p>
                 <p className="text-xs text-stone-400">Read the full spoken script and visual/editor notes below.</p>
               </div>
@@ -193,7 +193,7 @@ export const VideoPlayerModal: React.FC<VideoPlayerModalProps> = ({ script, onCl
 
           {/* Top Overlay Badge */}
           <div className="flex justify-between items-center text-xs text-white/90 z-10 pointer-events-none font-body-plex">
-            <span className="bg-black/85 px-3 py-1 rounded-full text-[11px] font-semibold text-[#ef4444] border border-white/10 flex items-center gap-1.5">
+            <span className="bg-black/85 px-3 py-1 rounded-full text-[11px] font-semibold text-[var(--tone-red-accent)] border border-white/10 flex items-center gap-1.5">
               <Clapperboard className="w-3.5 h-3.5" />
               <span>{hasRealVideo ? 'Client Video | فيديو العميل' : 'Script Brief'}</span>
             </span>
@@ -299,14 +299,14 @@ export const VideoPlayerModal: React.FC<VideoPlayerModalProps> = ({ script, onCl
 
         {/* Script & Technical Tabs */}
         <div className="mt-5">
-          <div className="flex flex-wrap gap-2 border-b border-[#2a2a2a] pb-2 mb-3">
+          <div className="flex flex-wrap gap-2 border-b border-[var(--tone-3)] pb-2 mb-3">
             <button
               type="button"
               onClick={() => setActiveTab('script')}
               className={`px-3.5 min-h-[40px] py-2 rounded-lg text-xs font-bold transition-colors duration-300 ease-out cursor-pointer ${
                 activeTab === 'script'
-                  ? 'bg-[#dc2626] text-white'
-                  : 'bg-[#1c1917] text-stone-400 hover:text-white'
+                  ? 'bg-[#dc2626] on-accent'
+                  : 'bg-[var(--tone-1)] text-stone-400 hover:text-white'
               }`}
             >
               SPOKEN SCRIPT | النص الكامل
@@ -316,8 +316,8 @@ export const VideoPlayerModal: React.FC<VideoPlayerModalProps> = ({ script, onCl
               onClick={() => setActiveTab('direction')}
               className={`px-3.5 min-h-[40px] py-2 rounded-lg text-xs font-bold transition-colors duration-300 ease-out cursor-pointer ${
                 activeTab === 'direction'
-                  ? 'bg-[#dc2626] text-white'
-                  : 'bg-[#1c1917] text-stone-400 hover:text-white'
+                  ? 'bg-[#dc2626] on-accent'
+                  : 'bg-[var(--tone-1)] text-stone-400 hover:text-white'
               }`}
             >
               CAMERA &amp; EDITOR NOTES | التوجيه والمونتاج
@@ -327,8 +327,8 @@ export const VideoPlayerModal: React.FC<VideoPlayerModalProps> = ({ script, onCl
           {activeTab === 'script' ? (
             <div key="script-tab" className="space-y-3 max-h-56 overflow-y-auto pr-1 font-body-plex slide-fade-enter">
               {liveScript.scriptFullEn && (
-                <div className="bg-[#171717] p-4 rounded-xl border border-[#262626]">
-                  <div className="text-[11px] font-body-plex text-[#ef4444] mb-2 uppercase font-bold tracking-wider">
+                <div className="bg-[var(--tone-1)] p-4 rounded-xl border border-[var(--tone-2)]">
+                  <div className="text-[11px] font-body-plex text-[var(--tone-red-accent)] mb-2 uppercase font-bold tracking-wider">
                     ENGLISH TRANSLATION / SCRIPT
                   </div>
                   <div className="text-xs sm:text-sm text-stone-200 font-body-plex leading-relaxed whitespace-pre-line">
@@ -337,8 +337,8 @@ export const VideoPlayerModal: React.FC<VideoPlayerModalProps> = ({ script, onCl
                 </div>
               )}
 
-              <div className="bg-[#171717] p-4 rounded-xl border border-[#262626]">
-                <div className="text-[11px] font-body-plex text-[#ef4444] mb-2 uppercase font-bold tracking-wider">
+              <div className="bg-[var(--tone-1)] p-4 rounded-xl border border-[var(--tone-2)]">
+                <div className="text-[11px] font-body-plex text-[var(--tone-red-accent)] mb-2 uppercase font-bold tracking-wider">
                   ORIGINAL ARABIC SCRIPT | السكربت العربي
                 </div>
                 <div
@@ -350,7 +350,7 @@ export const VideoPlayerModal: React.FC<VideoPlayerModalProps> = ({ script, onCl
               </div>
             </div>
           ) : (
-            <div key="direction-tab" className="bg-[#171717] p-4 rounded-xl border border-[#262626] space-y-3 text-xs max-h-56 overflow-y-auto font-body-plex slide-fade-enter">
+            <div key="direction-tab" className="bg-[var(--tone-1)] p-4 rounded-xl border border-[var(--tone-2)] space-y-3 text-xs max-h-56 overflow-y-auto font-body-plex slide-fade-enter">
               <div>
                 <strong className="text-stone-300 block font-semibold mb-1 uppercase text-[11px] tracking-wider">
                   CAMERA MOTION &amp; VISUAL DIRECTION | حركة الكاميرا وتوجيه الممثل:
@@ -363,7 +363,7 @@ export const VideoPlayerModal: React.FC<VideoPlayerModalProps> = ({ script, onCl
                 </p>
               </div>
               {liveScript.editorNotesAr && (
-                <div className="pt-2 border-t border-[#262626]">
+                <div className="pt-2 border-t border-[var(--tone-2)]">
                   <strong className="text-amber-400 block font-semibold mb-1 uppercase text-[11px] tracking-wider">
                     EDITOR &amp; AUDIO PACING NOTES | توجيهات المونتير والصوت:
                   </strong>
@@ -380,14 +380,14 @@ export const VideoPlayerModal: React.FC<VideoPlayerModalProps> = ({ script, onCl
         </div>
 
         {/* Modal Actions */}
-        <div className="mt-5 pt-3 border-t border-[#262626] flex flex-wrap items-center justify-between gap-2 text-xs text-stone-400 font-body-plex">
+        <div className="mt-5 pt-3 border-t border-[var(--tone-2)] flex flex-wrap items-center justify-between gap-2 text-xs text-stone-400 font-body-plex">
           <span className="text-[11px] font-medium tracking-wider text-stone-500">
             RADWA MUHAMMAD — SCRIPTWRITING &amp; EDITORIAL
           </span>
           <button
             type="button"
             onClick={onClose}
-            className="px-5 min-h-[40px] py-2 bg-[#262626] hover:bg-[#333333] rounded-full text-white text-xs font-bold transition-colors duration-300 ease-out cursor-pointer"
+            className="px-5 min-h-[40px] py-2 bg-[var(--tone-2)] hover:bg-[var(--tone-3)] rounded-full text-white text-xs font-bold transition-colors duration-300 ease-out cursor-pointer"
           >
             CLOSE | إغلاق
           </button>
