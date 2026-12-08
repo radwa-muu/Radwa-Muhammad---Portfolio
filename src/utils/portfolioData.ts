@@ -580,7 +580,7 @@ export const SOCIAL_CAMPAIGNS: Record<string, SocialCampaign> = {
 #سلسلة_مطاعم_الصياد_العالمي #أسماك #سي_فود #مطاعم_الرياض`,
         imageUrl: '/assets/aistudio/1915590e-ed41-4da8-b79a-4c6672bfe413_2717de62.jpg',
         aspectRatio: 'portrait',
-        gradientBg: 'from-[#7c2d12] via-[#451a03] to-[#292524]',
+        gradientBg: 'from-[#7c2d12] via-[#451a03] to-[var(--tone-2)]',
         emojiIcon: '🥘🏮',
         metaInfoEn: 'SAR 175 • Al-Khaleej Branch',
         metaInfoAr: 'بـ 175 ريال • حي الخليج، شارع الشيخ حسن بن حسين'
@@ -728,7 +728,7 @@ export const SOCIAL_CAMPAIGNS: Record<string, SocialCampaign> = {
 0532731309`,
         imageUrl: '/assets/aistudio/7f3aed8d-f08a-44c1-aebf-1446d7d58672_e7737933.jpg',
         aspectRatio: 'portrait',
-        gradientBg: 'from-[#78350f] via-[#451a03] to-[#292524]',
+        gradientBg: 'from-[#78350f] via-[#451a03] to-[var(--tone-2)]',
         emojiIcon: '🪡✨',
         metaInfoEn: '1 Apr, single post',
         metaInfoAr: '1 أبريل • خصم 30% • التفصيل الخاص'
@@ -1114,7 +1114,7 @@ wa.me/966575270141
 01116844422`,
         imageUrl: '/assets/aistudio/19f17b67-81f0-4a23-9a9e-478168ccd271_357993d9.jpg',
         aspectRatio: 'square',
-        gradientBg: 'from-[#0f5257] via-[#0b3942] to-[#1a0b0f]',
+        gradientBg: 'from-[#0f5257] via-[#0b3942] to-[var(--tone-0)]',
         emojiIcon: '✊💛',
         metaInfoEn: '2 Apr, single post',
         metaInfoAr: '2 أبريل • منشور توعوي'
