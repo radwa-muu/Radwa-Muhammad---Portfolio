@@ -1,4 +1,3 @@
-import './incomingCallWidget.js';
 import React, { useState, useEffect, useRef, useCallback } from 'react';
 import { Analytics } from '@vercel/analytics/react';
 import { ArrowUp } from 'lucide-react';
