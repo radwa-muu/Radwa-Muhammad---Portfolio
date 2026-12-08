@@ -50,12 +50,12 @@ export const LazyVideoPlayer: React.FC<LazyVideoPlayerProps> = ({
           className={`w-full h-full ${objectFit === 'contain' ? 'object-contain bg-black' : 'object-cover'}`}
         />
       ) : (
-        <div className="w-full h-full bg-[var(--tone-0)]" />
+        <div className="w-full h-full bg-[#120608]" />
       )}
 
       {/* Subtle dark vignette + centered Play trigger */}
       <div className="absolute inset-0 bg-black/20 group-hover/play:bg-black/30 group-active/play:bg-black/40 transition-colors duration-300 ease-out flex items-center justify-center">
-        <span className="w-16 h-16 rounded-full bg-[rgba(10,4,7,0.8)] group-hover/play:bg-[#b81d33] group-active/play:bg-[#dc2626] group-active/play:scale-90 border border-white/30 group-hover/play:border-white/80 flex items-center justify-center on-accent shadow-[0_8px_28px_rgba(0,0,0,0.75)] transition-[background-color,border-color,transform] duration-300 ease-out">
+        <span className="w-16 h-16 rounded-full bg-black/80 group-hover/play:bg-[#b81d33] group-active/play:bg-[#dc2626] group-active/play:scale-90 border border-white/30 group-hover/play:border-white/80 flex items-center justify-center text-white shadow-[0_8px_28px_rgba(0,0,0,0.75)] transition-[background-color,border-color,transform] duration-300 ease-out">
           <Play className="w-6 h-6 fill-white translate-x-0.5" />
         </span>
       </div>
