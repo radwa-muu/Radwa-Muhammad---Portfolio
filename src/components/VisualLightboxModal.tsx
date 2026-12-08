@@ -373,7 +373,7 @@ export const VisualLightboxModal: React.FC<VisualLightboxModalProps> = ({ post, 
   return (
     <div
       dir="ltr"
-      className="fixed inset-0 z-50 bg-[var(--tone-0)]/98 sm:bg-black/92 flex items-center justify-center sm:p-4 lg:p-6 modal-backdrop-enter"
+      className="fixed inset-0 z-50 bg-[#090708]/98 sm:bg-black/92 flex items-center justify-center sm:p-4 lg:p-6 modal-backdrop-enter"
       onClick={(e) => {
         if (e.target === e.currentTarget) onClose();
       }}
@@ -383,15 +383,15 @@ export const VisualLightboxModal: React.FC<VisualLightboxModalProps> = ({ post, 
     >
       <div
         ref={dialogRef}
-        className="relative w-full h-[100dvh] sm:h-[94dvh] sm:max-w-6xl bg-[var(--tone-0)] sm:rounded-2xl border-0 sm:border border-[#8A1526]/45 shadow-2xl flex flex-col overflow-hidden modal-panel-enter"
+        className="relative w-full h-[100dvh] sm:h-[94dvh] sm:max-w-6xl bg-[#0e0407] sm:rounded-2xl border-0 sm:border border-[#8A1526]/45 shadow-2xl flex flex-col overflow-hidden modal-panel-enter"
       >
         {/* Compact Single-Row Top Bar: Title + Secondary Tools Menu + Help + Close */}
         <div
           id="lightbox-top-bar"
-          className="shrink-0 relative z-20 flex items-center justify-between gap-2 px-2.5 sm:px-4 py-1.5 sm:py-2 bg-[var(--tone-0)] border-b border-white/12 font-body-plex"
+          className="shrink-0 relative z-20 flex items-center justify-between gap-2 px-2.5 sm:px-4 py-1.5 sm:py-2 bg-[#140509] border-b border-white/12 font-body-plex"
         >
           <div className="min-w-0 flex-1 flex items-center gap-2">
-            <span className="hidden sm:inline text-xs font-semibold text-[var(--tone-red-soft)] tracking-wide whitespace-nowrap shrink-0">
+            <span className="hidden sm:inline text-xs font-semibold text-[#fca5a5] tracking-wide whitespace-nowrap shrink-0">
               {livePost.dateBadge}
             </span>
             <span className="hidden sm:inline text-white/30 shrink-0" aria-hidden="true">
@@ -403,7 +403,7 @@ export const VisualLightboxModal: React.FC<VisualLightboxModalProps> = ({ post, 
             >
               {livePost.titleAr || livePost.titleEn}
               {livePost.titleEn && livePost.titleAr ? (
-                <span className="hidden md:inline font-normal text-[var(--tone-text-muted)]">
+                <span className="hidden md:inline font-normal text-[#BDB5B5]">
                   {' '}
                   — {livePost.titleEn}
                 </span>
@@ -427,8 +427,8 @@ export const VisualLightboxModal: React.FC<VisualLightboxModalProps> = ({ post, 
               title="View options | أدوات العرض"
               className={`min-w-[40px] min-h-[40px] px-2 sm:px-2.5 rounded-lg border text-xs font-semibold inline-flex items-center justify-center gap-1.5 transition-colors cursor-pointer whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-white ${
                 toolsMenuOpen
-                  ? 'bg-[#68101C]/75/85 border-[#b81d33] on-accent'
-                  : 'bg-white/[0.04] border-white/15 text-[var(--tone-text-body)] hover:text-white hover:border-white/35'
+                  ? 'bg-[#68101C]/75 border-[#b81d33] text-white'
+                  : 'bg-white/[0.04] border-white/15 text-[#E9DEDE] hover:text-white hover:border-white/35'
               }`}
             >
               <SlidersHorizontal className="w-4 h-4 shrink-0" />
@@ -449,8 +449,8 @@ export const VisualLightboxModal: React.FC<VisualLightboxModalProps> = ({ post, 
               title="Viewer help | مساعدة العارض"
               className={`min-w-[40px] min-h-[40px] rounded-lg border text-xs font-semibold inline-flex items-center justify-center transition-colors cursor-pointer shrink-0 focus-visible:outline-2 focus-visible:outline-white ${
                 helpOpen
-                  ? 'bg-[#68101C]/75/85 border-[#b81d33] on-accent'
-                  : 'bg-white/[0.04] border-white/15 text-[var(--tone-text-body)] hover:text-white hover:border-white/35'
+                  ? 'bg-[#68101C]/75 border-[#b81d33] text-white'
+                  : 'bg-white/[0.04] border-white/15 text-[#E9DEDE] hover:text-white hover:border-white/35'
               }`}
             >
               <HelpCircle className="w-4 h-4" />
@@ -461,7 +461,7 @@ export const VisualLightboxModal: React.FC<VisualLightboxModalProps> = ({ post, 
               ref={closeBtnRef}
               type="button"
               onClick={onClose}
-              className="shrink-0 min-w-[40px] min-h-[40px] sm:px-3 rounded-full bg-[#68101C] hover:bg-[#dc2626] on-accent border border-[var(--tone-red-accent)]/50 inline-flex items-center justify-center gap-1.5 text-xs font-bold transition-colors duration-200 cursor-pointer whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+              className="shrink-0 min-w-[40px] min-h-[40px] sm:px-3 rounded-full bg-[#68101C] hover:bg-[#dc2626] text-white border border-[#ef4444]/50 inline-flex items-center justify-center gap-1.5 text-xs font-bold transition-colors duration-200 cursor-pointer whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
               aria-label="Close viewer | إغلاق العارض"
             >
               <X className="w-4 h-4" />
@@ -476,7 +476,7 @@ export const VisualLightboxModal: React.FC<VisualLightboxModalProps> = ({ post, 
               id="lightbox-tools-menu"
               role="menu"
               aria-label="View options | أدوات العرض"
-              className="absolute right-2.5 sm:right-4 top-[calc(100%+6px)] z-30 w-64 rounded-xl bg-[var(--tone-0)] border border-white/20 shadow-2xl p-1.5 space-y-1 font-body-plex"
+              className="absolute right-2.5 sm:right-4 top-[calc(100%+6px)] z-30 w-64 rounded-xl bg-[#16050a] border border-white/20 shadow-2xl p-1.5 space-y-1 font-body-plex"
             >
               <button
                 type="button"
@@ -485,12 +485,12 @@ export const VisualLightboxModal: React.FC<VisualLightboxModalProps> = ({ post, 
                 onClick={handleFitScreen}
                 className={`w-full min-h-[42px] px-3 py-2 rounded-lg text-xs font-semibold flex items-center justify-between gap-2 transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-white ${
                   fitMode === 'screen' && zoom === 1
-                    ? 'bg-[#68101C]/70/85 on-accent'
-                    : 'text-[var(--tone-text-body)] hover:bg-white/[0.06] hover:text-white'
+                    ? 'bg-[#68101C]/70 text-white'
+                    : 'text-[#E9DEDE] hover:bg-white/[0.06] hover:text-white'
                 }`}
               >
                 <span className="inline-flex items-center gap-2">
-                  <Maximize className="w-3.5 h-3.5 shrink-0 text-[var(--tone-red-soft)]" />
+                  <Maximize className="w-3.5 h-3.5 shrink-0 text-[#fca5a5]" />
                   <span>Fit Screen</span>
                   <span className="text-white/35">·</span>
                   <span dir="rtl">ملاءمة الشاشة</span>
@@ -505,12 +505,12 @@ export const VisualLightboxModal: React.FC<VisualLightboxModalProps> = ({ post, 
                 onClick={handleFitWidth}
                 className={`w-full min-h-[42px] px-3 py-2 rounded-lg text-xs font-semibold flex items-center justify-between gap-2 transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-white ${
                   fitMode === 'width' && zoom === 1
-                    ? 'bg-[#68101C]/70/85 on-accent'
-                    : 'text-[var(--tone-text-body)] hover:bg-white/[0.06] hover:text-white'
+                    ? 'bg-[#68101C]/70 text-white'
+                    : 'text-[#E9DEDE] hover:bg-white/[0.06] hover:text-white'
                 }`}
               >
                 <span className="inline-flex items-center gap-2">
-                  <MoveHorizontal className="w-3.5 h-3.5 shrink-0 text-[var(--tone-red-soft)]" />
+                  <MoveHorizontal className="w-3.5 h-3.5 shrink-0 text-[#fca5a5]" />
                   <span>Fit Width</span>
                   <span className="text-white/35">·</span>
                   <span dir="rtl">ملاءمة العرض</span>
@@ -523,9 +523,9 @@ export const VisualLightboxModal: React.FC<VisualLightboxModalProps> = ({ post, 
                 role="menuitem"
                 onClick={handleReset}
                 disabled={isDefaultState}
-                className="w-full min-h-[42px] px-3 py-2 rounded-lg text-xs font-semibold flex items-center gap-2 text-[var(--tone-text-body)] hover:bg-white/[0.06] hover:text-white disabled:opacity-40 disabled:cursor-not-allowed transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-white"
+                className="w-full min-h-[42px] px-3 py-2 rounded-lg text-xs font-semibold flex items-center gap-2 text-[#E9DEDE] hover:bg-white/[0.06] hover:text-white disabled:opacity-40 disabled:cursor-not-allowed transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-white"
               >
-                <RotateCcw className="w-3.5 h-3.5 shrink-0 text-[var(--tone-red-soft)]" />
+                <RotateCcw className="w-3.5 h-3.5 shrink-0 text-[#fca5a5]" />
                 <span>Reset</span>
                 <span className="text-white/35">·</span>
                 <span dir="rtl">إعادة ضبط</span>
@@ -538,9 +538,9 @@ export const VisualLightboxModal: React.FC<VisualLightboxModalProps> = ({ post, 
                     type="button"
                     role="menuitem"
                     onClick={scrollToCaption}
-                    className="w-full min-h-[42px] px-3 py-2 rounded-lg text-xs font-semibold flex items-center gap-2 text-[var(--tone-text-body)] hover:bg-white/[0.06] hover:text-white transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-white"
+                    className="w-full min-h-[42px] px-3 py-2 rounded-lg text-xs font-semibold flex items-center gap-2 text-[#E9DEDE] hover:bg-white/[0.06] hover:text-white transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-white"
                   >
-                    <ArrowDown className="w-3.5 h-3.5 shrink-0 text-[var(--tone-red-soft)]" />
+                    <ArrowDown className="w-3.5 h-3.5 shrink-0 text-[#fca5a5]" />
                     <span>Jump to caption</span>
                     <span className="text-white/35">·</span>
                     <span dir="rtl">الانتقال للنص</span>
@@ -557,7 +557,7 @@ export const VisualLightboxModal: React.FC<VisualLightboxModalProps> = ({ post, 
               id="lightbox-help-popover"
               role="region"
               aria-label="Viewer instructions | تعليمات العارض"
-              className="absolute right-2.5 sm:right-4 top-[calc(100%+6px)] z-30 w-[min(320px,calc(100vw-20px))] rounded-xl bg-[var(--tone-0)] border border-white/20 shadow-2xl p-3.5 space-y-2.5 font-body-plex"
+              className="absolute right-2.5 sm:right-4 top-[calc(100%+6px)] z-30 w-[min(320px,calc(100vw-20px))] rounded-xl bg-[#16050a] border border-white/20 shadow-2xl p-3.5 space-y-2.5 font-body-plex"
             >
               <div className="flex items-center justify-between gap-2 border-b border-white/10 pb-2">
                 <span className="text-xs font-bold text-white">
@@ -568,15 +568,15 @@ export const VisualLightboxModal: React.FC<VisualLightboxModalProps> = ({ post, 
                   type="button"
                   onClick={() => setHelpOpen(false)}
                   aria-label="Close help | إغلاق المساعدة"
-                  className="w-7 h-7 rounded-md hover:bg-white/10 text-[var(--tone-text-muted)] hover:text-white inline-flex items-center justify-center cursor-pointer"
+                  className="w-7 h-7 rounded-md hover:bg-white/10 text-[#BDB5B5] hover:text-white inline-flex items-center justify-center cursor-pointer"
                 >
                   <X className="w-3.5 h-3.5" />
                 </button>
               </div>
-              <p dir="rtl" className="text-[13.5px] text-[var(--tone-text-body)] leading-[1.65] text-right">
+              <p dir="rtl" className="text-[13.5px] text-[#E9DEDE] leading-[1.65] text-right">
                 استخدم «ملاءمة الشاشة» لعرض الصورة كاملة، و«ملاءمة العرض» لقراءة الشرائح الطويلة بالتمرير، أو أزرار + / − وتكبير المتصفح لتفحص التفاصيل. مرّر أفقيًا ورأسيًا للوصول لكل الأطراف، ومرّر لأسفل لقراءة الكابشن والتوجيه الإبداعي كاملًا.
               </p>
-              <p className="text-[12.5px] text-[var(--tone-text-muted)] leading-[1.55] border-t border-white/10 pt-2">
+              <p className="text-[12.5px] text-[#BDB5B5] leading-[1.55] border-t border-white/10 pt-2">
                 Use Fit Screen, Fit Width, + / −, or native browser zoom. Scroll vertically and horizontally when zoomed. Keys: Esc, +, −, 0, PageUp / PageDown.
               </p>
             </div>
@@ -594,7 +594,7 @@ export const VisualLightboxModal: React.FC<VisualLightboxModalProps> = ({ post, 
           onMouseUp={handleMouseUpOrLeave}
           onMouseLeave={handleMouseUpOrLeave}
           style={{ touchAction: 'pan-x pan-y pinch-zoom' }}
-          className={`flex-1 min-h-0 overflow-auto bg-[var(--tone-0)] relative focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-[#b81d33] ${
+          className={`flex-1 min-h-0 overflow-auto bg-[#070204] relative focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-[#b81d33] ${
             isFitScreenUnzoomed ? '' : 'cursor-grab active:cursor-grabbing'
           }`}
         >
@@ -630,30 +630,30 @@ export const VisualLightboxModal: React.FC<VisualLightboxModalProps> = ({ post, 
               ref={captionSectionRef}
               id="lightbox-caption-section"
               style={{ width: viewportSize.width > 0 ? `${viewportSize.width}px` : '100%' }}
-              className="sticky left-0 px-3 sm:px-6 pt-3 pb-8 bg-[var(--tone-0)] border-t border-white/10 font-body-plex cursor-auto"
+              className="sticky left-0 px-3 sm:px-6 pt-3 pb-8 bg-[#0e0407] border-t border-white/10 font-body-plex cursor-auto"
             >
               <div className="max-w-3xl mx-auto space-y-4">
                 {currentSlide && (
-                  <div className="bg-[var(--tone-0)] p-4 rounded-xl border border-white/10 space-y-1.5">
-                    <span className="text-xs text-[var(--tone-red-soft)] tracking-wider block font-bold tabular-nums">
+                  <div className="bg-[#17060b] p-4 rounded-xl border border-white/10 space-y-1.5">
+                    <span className="text-xs text-[#fca5a5] tracking-wider block font-bold tabular-nums">
                       SLIDE {currentSlide.slideNumber} · الشريحة {currentSlide.slideNumber}
                     </span>
                     <h4 className="text-base font-bold text-white leading-snug">
                       {currentSlide.title}
                     </h4>
-                    <p className="text-[16px] text-[var(--tone-text-body)] leading-[1.7] whitespace-pre-line break-words">
+                    <p className="text-[16px] text-[#E9DEDE] leading-[1.7] whitespace-pre-line break-words">
                       {currentSlide.description}
                     </p>
                   </div>
                 )}
 
                 {(fullOriginalCaption || livePost.hookEn) && (
-                  <div className="bg-[var(--tone-0)] p-4 sm:p-5 rounded-xl border border-white/10 space-y-3">
+                  <div className="bg-[#15050a] p-4 sm:p-5 rounded-xl border border-white/10 space-y-3">
                     <div className="flex flex-wrap items-center justify-between gap-2 border-b border-white/10 pb-2">
-                      <span dir="rtl" className="text-xs font-bold text-[var(--tone-red-soft)]">
+                      <span dir="rtl" className="text-xs font-bold text-[#fca5a5]">
                         الكابشن الكامل
                       </span>
-                      <span className="text-xs font-semibold text-[var(--tone-text-muted)]">
+                      <span className="text-xs font-semibold text-[#BDB5B5]">
                         {livePost.dateBadge}
                       </span>
                     </div>
@@ -662,7 +662,7 @@ export const VisualLightboxModal: React.FC<VisualLightboxModalProps> = ({ post, 
                       <p
                         id="lightbox-full-caption"
                         dir={isHindiCaption ? 'ltr' : 'rtl'}
-                        className={`text-[16px] text-[var(--tone-text)] leading-[1.8] whitespace-pre-line break-words ${
+                        className={`text-[16px] text-[#F5F2F1] leading-[1.8] whitespace-pre-line break-words ${
                           isHindiCaption ? 'text-left' : 'text-right'
                         }`}
                       >
@@ -671,7 +671,7 @@ export const VisualLightboxModal: React.FC<VisualLightboxModalProps> = ({ post, 
                     )}
 
                     {livePost.hookEn && (
-                      <p className="text-[15px] text-[var(--tone-text-muted)] leading-[1.65] whitespace-pre-line break-words pt-3 border-t border-white/10 text-left">
+                      <p className="text-[15px] text-[#BDB5B5] leading-[1.65] whitespace-pre-line break-words pt-3 border-t border-white/10 text-left">
                         {livePost.hookEn}
                       </p>
                     )}
@@ -681,17 +681,17 @@ export const VisualLightboxModal: React.FC<VisualLightboxModalProps> = ({ post, 
                 {livePost.creativeDirectionAr && (
                   <div
                     id="lightbox-creative-direction"
-                    className="bg-[var(--tone-0)] p-4 sm:p-5 rounded-xl border border-white/10 space-y-2"
+                    className="bg-[#15050a] p-4 sm:p-5 rounded-xl border border-white/10 space-y-2"
                   >
                     <span
                       dir="rtl"
-                      className="text-xs text-[var(--tone-red-soft)] block font-bold text-right"
+                      className="text-xs text-[#fca5a5] block font-bold text-right"
                     >
                       التوجيه الإبداعي للمصمم · Creative Direction
                     </span>
                     <p
                       dir="rtl"
-                      className="text-[16px] text-[var(--tone-text-body)] leading-[1.75] text-right whitespace-pre-line break-words"
+                      className="text-[16px] text-[#E9DEDE] leading-[1.75] text-right whitespace-pre-line break-words"
                     >
                       {livePost.creativeDirectionAr}
                     </p>
@@ -705,7 +705,7 @@ export const VisualLightboxModal: React.FC<VisualLightboxModalProps> = ({ post, 
         {/* Slim Single-Row Bottom Action Bar: Always-Accessible Zoom + Slide Navigation */}
         <div
           id="lightbox-bottom-bar"
-          className="shrink-0 flex items-center justify-between gap-2 px-2.5 sm:px-4 py-1.5 sm:py-2 bg-[var(--tone-0)] border-t border-white/12 font-body-plex"
+          className="shrink-0 flex items-center justify-between gap-2 px-2.5 sm:px-4 py-1.5 sm:py-2 bg-[#140509] border-t border-white/12 font-body-plex"
         >
           {/* Zoom Controls (+ inline Fit controls on md+ desktop) */}
           <div className="flex items-center gap-1 sm:gap-1.5 shrink-0">
@@ -720,7 +720,7 @@ export const VisualLightboxModal: React.FC<VisualLightboxModalProps> = ({ post, 
             </button>
 
             <span
-              className="min-w-[44px] text-center text-xs font-bold text-[var(--tone-text)] tabular-nums select-none"
+              className="min-w-[44px] text-center text-xs font-bold text-[#F5F2F1] tabular-nums select-none"
               aria-live="polite"
             >
               {zoomPercent}%
@@ -744,8 +744,8 @@ export const VisualLightboxModal: React.FC<VisualLightboxModalProps> = ({ post, 
                 aria-pressed={fitMode === 'screen' && zoom === 1}
                 className={`min-h-[38px] px-2.5 rounded-lg text-xs font-semibold inline-flex items-center gap-1.5 border transition-colors cursor-pointer whitespace-nowrap focus-visible:outline-2 focus-visible:outline-white ${
                   fitMode === 'screen' && zoom === 1
-                    ? 'bg-[#68101C]/75/85 border-[#b81d33] on-accent'
-                    : 'bg-white/[0.04] border-white/15 text-[var(--tone-text-body)] hover:text-white hover:border-white/35'
+                    ? 'bg-[#68101C]/75 border-[#b81d33] text-white'
+                    : 'bg-white/[0.04] border-white/15 text-[#E9DEDE] hover:text-white hover:border-white/35'
                 }`}
               >
                 <Maximize className="w-3.5 h-3.5 shrink-0" />
@@ -758,8 +758,8 @@ export const VisualLightboxModal: React.FC<VisualLightboxModalProps> = ({ post, 
                 aria-pressed={fitMode === 'width' && zoom === 1}
                 className={`min-h-[38px] px-2.5 rounded-lg text-xs font-semibold inline-flex items-center gap-1.5 border transition-colors cursor-pointer whitespace-nowrap focus-visible:outline-2 focus-visible:outline-white ${
                   fitMode === 'width' && zoom === 1
-                    ? 'bg-[#68101C]/75/85 border-[#b81d33] on-accent'
-                    : 'bg-white/[0.04] border-white/15 text-[var(--tone-text-body)] hover:text-white hover:border-white/35'
+                    ? 'bg-[#68101C]/75 border-[#b81d33] text-white'
+                    : 'bg-white/[0.04] border-white/15 text-[#E9DEDE] hover:text-white hover:border-white/35'
                 }`}
               >
                 <MoveHorizontal className="w-3.5 h-3.5 shrink-0" />
@@ -771,7 +771,7 @@ export const VisualLightboxModal: React.FC<VisualLightboxModalProps> = ({ post, 
                 onClick={handleReset}
                 disabled={isDefaultState}
                 aria-label="Reset zoom | إعادة ضبط"
-                className="min-h-[38px] px-2.5 rounded-lg border border-white/15 bg-white/[0.04] hover:bg-[#68101C]/50 hover:border-[#b81d33] disabled:opacity-40 disabled:cursor-not-allowed text-xs font-semibold text-[var(--tone-text-body)] hover:text-white inline-flex items-center gap-1 transition-colors cursor-pointer whitespace-nowrap focus-visible:outline-2 focus-visible:outline-white"
+                className="min-h-[38px] px-2.5 rounded-lg border border-white/15 bg-white/[0.04] hover:bg-[#68101C]/50 hover:border-[#b81d33] disabled:opacity-40 disabled:cursor-not-allowed text-xs font-semibold text-[#E9DEDE] hover:text-white inline-flex items-center gap-1 transition-colors cursor-pointer whitespace-nowrap focus-visible:outline-2 focus-visible:outline-white"
               >
                 <RotateCcw className="w-3.5 h-3.5 shrink-0" />
                 <span>Reset</span>
@@ -793,7 +793,7 @@ export const VisualLightboxModal: React.FC<VisualLightboxModalProps> = ({ post, 
                 <span className="hidden sm:inline">Prev</span>
               </button>
 
-              <span className="min-w-[44px] text-center text-xs font-semibold text-[var(--tone-text)] tabular-nums select-none">
+              <span className="min-w-[44px] text-center text-xs font-semibold text-[#F5F2F1] tabular-nums select-none">
                 {activeSlideIndex + 1} / {totalSlides}
               </span>
 
@@ -813,10 +813,10 @@ export const VisualLightboxModal: React.FC<VisualLightboxModalProps> = ({ post, 
               type="button"
               onClick={scrollToCaption}
               aria-label="Scroll to caption | قراءة الكابشن"
-              className="min-h-[40px] px-2.5 sm:px-3 rounded-lg border border-white/15 bg-white/[0.04] hover:bg-[#68101C]/50 hover:border-[#b81d33] text-xs font-semibold text-[var(--tone-text-body)] hover:text-white inline-flex items-center gap-1.5 transition-colors cursor-pointer whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-white"
+              className="min-h-[40px] px-2.5 sm:px-3 rounded-lg border border-white/15 bg-white/[0.04] hover:bg-[#68101C]/50 hover:border-[#b81d33] text-xs font-semibold text-[#E9DEDE] hover:text-white inline-flex items-center gap-1.5 transition-colors cursor-pointer whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-white"
             >
               <span dir="rtl">الكابشن</span>
-              <ArrowDown className="w-3.5 h-3.5 shrink-0 text-[var(--tone-red-soft)]" />
+              <ArrowDown className="w-3.5 h-3.5 shrink-0 text-[#fca5a5]" />
             </button>
           ) : null}
         </div>
