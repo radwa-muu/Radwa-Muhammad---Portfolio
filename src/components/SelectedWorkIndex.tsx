@@ -295,16 +295,16 @@ export const SelectedWorkIndex: React.FC<SelectedWorkIndexProps> = ({
               className="font-amiri font-bold text-white absolute left-1/2 -translate-x-1/2 -bottom-4 sm:-bottom-6 whitespace-nowrap leading-none"
               style={{
                 fontSize: 'clamp(30px, calc(7.4 * var(--vw, 1vw)), 112px)',
-                textShadow: '0 10px 24px rgba(0, 0, 0, 0.9)',
+                textShadow: 'var(--text-shadow-lg)',
               }}
             >
               نماذج من أعمالي
             </p>
           </div>
 
-          <p className="mt-9 sm:mt-11 font-body-plex text-[16px] text-[#E9DEDE] leading-[1.6] text-center max-w-2xl mx-auto">
+          <p className="mt-9 sm:mt-11 font-body-plex text-[16px] text-[var(--tone-text-body)] leading-[1.6] text-center max-w-2xl mx-auto">
             Select a category to jump directly to any project, or browse the complete archive below.{' '}
-            <span dir="rtl" className="inline-block text-[#BDB5B5]">
+            <span dir="rtl" className="inline-block text-[var(--tone-text-muted)]">
               اختر قسمًا لاستعراض مشاريعه بروابط مباشرة، أو تصفح الأرشيف الكامل بالأسفل.
             </span>
           </p>
@@ -323,7 +323,7 @@ export const SelectedWorkIndex: React.FC<SelectedWorkIndexProps> = ({
                 className={`rounded-2xl border transition-[border-color,background-color,transform] duration-200 overflow-hidden flex flex-col justify-between ${
                   isSelected
                     ? 'bg-[#1a050b] border-[#b81d33] shadow-[0_0_24px_rgba(184,29,51,0.22)]'
-                    : 'bg-[#120306]/85 border-white/15 hover:border-[#8A1526]/80'
+                    : 'bg-[var(--tone-0)]/85 border-white/15 hover:border-[#8A1526]/80'
                 }`}
               >
                 <button
@@ -351,10 +351,10 @@ export const SelectedWorkIndex: React.FC<SelectedWorkIndexProps> = ({
                   {/* Category Number & Exact Titles */}
                   <div className="min-w-0 flex-1">
                     <div className="flex items-center justify-between gap-2">
-                      <span className="font-displayEn text-xl leading-none text-[#fca5a5] tracking-wider">
+                      <span className="font-displayEn text-xl leading-none text-[var(--tone-red-soft)] tracking-wider">
                         {item.number}
                       </span>
-                      <span className="font-body-plex text-xs font-semibold text-[#BDB5B5] tabular-nums">
+                      <span className="font-body-plex text-xs font-semibold text-[var(--tone-text-muted)] tabular-nums">
                         {categoryProjects.length} projects
                       </span>
                     </div>
@@ -363,7 +363,7 @@ export const SelectedWorkIndex: React.FC<SelectedWorkIndexProps> = ({
                     </h3>
                     <p
                       dir="rtl"
-                      className="font-body-plex text-[15px] text-[#E9DEDE] leading-snug mt-0.5 text-right"
+                      className="font-body-plex text-[15px] text-[var(--tone-text-body)] leading-snug mt-0.5 text-right"
                     >
                       {item.titleAr}
                     </p>
@@ -375,7 +375,7 @@ export const SelectedWorkIndex: React.FC<SelectedWorkIndexProps> = ({
                   <button
                     type="button"
                     onClick={() => handleToggleCategory(item.targetId)}
-                    className="min-h-[36px] inline-flex items-center gap-1 font-semibold text-[#F5F2F1] hover:text-[#fca5a5] cursor-pointer focus-visible:outline-2 focus-visible:outline-white rounded px-1"
+                    className="min-h-[36px] inline-flex items-center gap-1 font-semibold text-[var(--tone-text)] hover:text-[var(--tone-red-soft)] cursor-pointer focus-visible:outline-2 focus-visible:outline-white rounded px-1"
                   >
                     <span>{isSelected ? 'Hide projects' : 'Show projects'}</span>
                     {isSelected ? <ChevronUp className="w-4 h-4" /> : <ChevronDown className="w-4 h-4" />}
@@ -384,10 +384,10 @@ export const SelectedWorkIndex: React.FC<SelectedWorkIndexProps> = ({
                   <a
                     href={`#${item.targetId}`}
                     onClick={(e) => handleJump(e, item.targetId, `${item.titleEn} | ${item.titleAr}`)}
-                    className="min-h-[36px] inline-flex items-center gap-1 font-semibold text-[#E9DEDE] hover:text-white cursor-pointer focus-visible:outline-2 focus-visible:outline-white rounded px-1.5"
+                    className="min-h-[36px] inline-flex items-center gap-1 font-semibold text-[var(--tone-text-body)] hover:text-white cursor-pointer focus-visible:outline-2 focus-visible:outline-white rounded px-1.5"
                   >
                     <span>View section</span>
-                    <ArrowDownRight className="w-3.5 h-3.5 text-[#ef4444]" />
+                    <ArrowDownRight className="w-3.5 h-3.5 text-[var(--tone-red-accent)]" />
                   </a>
                 </div>
 
@@ -395,7 +395,7 @@ export const SelectedWorkIndex: React.FC<SelectedWorkIndexProps> = ({
                 {!isDesktopGrid && isSelected && categoryProjects.length > 0 && (
                   <div
                     id="selected-work-projects-panel"
-                    className="border-t border-[#8A1526]/55 bg-[#0d0205]/95 p-3 space-y-2 slide-fade-enter"
+                    className="border-t border-[#8A1526]/55 bg-[var(--tone-0)]/95 p-3 space-y-2 slide-fade-enter"
                   >
                     {categoryProjects.map((project, idx) => (
                       <a
@@ -415,21 +415,21 @@ export const SelectedWorkIndex: React.FC<SelectedWorkIndexProps> = ({
                         </div>
                         <div className="min-w-0 flex-1">
                           <div className="flex items-center gap-1.5">
-                            <span className="text-[11px] font-body-plex font-bold text-[#fca5a5] tabular-nums">
+                            <span className="text-[11px] font-body-plex font-bold text-[var(--tone-red-soft)] tabular-nums">
                               {String(idx + 1).padStart(2, '0')}
                             </span>
-                            <span className="font-body-plex font-bold text-[14.5px] text-white group-hover:text-[#fca5a5] truncate transition-colors">
+                            <span className="font-body-plex font-bold text-[14.5px] text-white group-hover:text-[var(--tone-red-soft)] truncate transition-colors">
                               {project.titleEn}
                             </span>
                           </div>
                           <p
                             dir="rtl"
-                            className="font-body-plex text-[14px] text-[#E9DEDE] truncate text-right mt-0.5"
+                            className="font-body-plex text-[14px] text-[var(--tone-text-body)] truncate text-right mt-0.5"
                           >
                             {project.titleAr}
                           </p>
                         </div>
-                        <ArrowDownRight className="w-4 h-4 text-[#BDB5B5] group-hover:text-white shrink-0 transition-colors" />
+                        <ArrowDownRight className="w-4 h-4 text-[var(--tone-text-muted)] group-hover:text-white shrink-0 transition-colors" />
                       </a>
                     ))}
                   </div>
@@ -443,19 +443,19 @@ export const SelectedWorkIndex: React.FC<SelectedWorkIndexProps> = ({
         {isDesktopGrid && selectedCategoryMeta && selectedProjects.length > 0 && (
           <div
             id="selected-work-projects-panel"
-            className="mt-6 rounded-2xl border border-[#8A1526]/65 bg-[#120306]/95 p-4 sm:p-6 shadow-2xl slide-fade-enter"
+            className="mt-6 rounded-2xl border border-[#8A1526]/65 bg-[var(--tone-0)]/95 p-4 sm:p-6 shadow-2xl slide-fade-enter"
           >
             <div className="flex flex-wrap items-center justify-between gap-3 pb-4 mb-4 border-b border-white/12">
               <div className="min-w-0">
                 <div className="flex items-center gap-2 flex-wrap">
-                  <span className="font-displayEn text-2xl text-[#ef4444] leading-none">
+                  <span className="font-displayEn text-2xl text-[var(--tone-red-accent)] leading-none">
                     {selectedCategoryMeta.number}
                   </span>
                   <h3 className="font-body-plex font-bold text-[17px] sm:text-[19px] text-white leading-snug">
                     {selectedCategoryMeta.titleEn}
                   </h3>
                   <span className="text-white/35">|</span>
-                  <span dir="rtl" className="font-body-plex font-bold text-[16px] sm:text-[18px] text-[#E9DEDE]">
+                  <span dir="rtl" className="font-body-plex font-bold text-[16px] sm:text-[18px] text-[var(--tone-text-body)]">
                     {selectedCategoryMeta.titleAr}
                   </span>
                 </div>
@@ -465,7 +465,7 @@ export const SelectedWorkIndex: React.FC<SelectedWorkIndexProps> = ({
                 <a
                   href={`#${selectedCategoryMeta.targetId}`}
                   onClick={(e) => handleJump(e, selectedCategoryMeta.targetId)}
-                  className="min-h-[40px] px-3.5 py-1.5 rounded-full bg-[#68101C]/65 hover:bg-[#8A1526] border border-[#b81d33]/70 text-xs font-body-plex font-semibold text-white inline-flex items-center gap-1.5 transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-white"
+                  className="min-h-[40px] px-3.5 py-1.5 rounded-full bg-[#68101C]/65 hover:bg-[#8A1526] border border-[#b81d33]/70 text-xs font-body-plex font-semibold on-accent inline-flex items-center gap-1.5 transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-white"
                 >
                   <span>Full section</span>
                   <ArrowDownRight className="w-3.5 h-3.5" />
@@ -475,7 +475,7 @@ export const SelectedWorkIndex: React.FC<SelectedWorkIndexProps> = ({
                   type="button"
                   onClick={() => setSelectedCategoryId(null)}
                   aria-label="Close category projects | إغلاق قائمة المشاريع"
-                  className="min-w-[40px] min-h-[40px] rounded-full bg-white/[0.06] hover:bg-white/[0.14] text-[#F5F2F1] border border-white/15 inline-flex items-center justify-center transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-white"
+                  className="min-w-[40px] min-h-[40px] rounded-full bg-white/[0.06] hover:bg-white/[0.14] text-[var(--tone-text)] border border-white/15 inline-flex items-center justify-center transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-white"
                 >
                   <X className="w-4 h-4" />
                 </button>
@@ -502,21 +502,21 @@ export const SelectedWorkIndex: React.FC<SelectedWorkIndexProps> = ({
                   </div>
                   <div className="min-w-0 flex-1">
                     <div className="flex items-center gap-1.5">
-                      <span className="text-[11px] font-body-plex font-bold text-[#fca5a5] tabular-nums">
+                      <span className="text-[11px] font-body-plex font-bold text-[var(--tone-red-soft)] tabular-nums">
                         {String(idx + 1).padStart(2, '0')}
                       </span>
-                      <span className="font-body-plex font-bold text-[15px] text-white group-hover:text-[#fca5a5] truncate transition-colors">
+                      <span className="font-body-plex font-bold text-[15px] text-white group-hover:text-[var(--tone-red-soft)] truncate transition-colors">
                         {project.titleEn}
                       </span>
                     </div>
                     <p
                       dir="rtl"
-                      className="font-body-plex text-[14.5px] text-[#E9DEDE] truncate text-right mt-0.5"
+                      className="font-body-plex text-[14.5px] text-[var(--tone-text-body)] truncate text-right mt-0.5"
                     >
                       {project.titleAr}
                     </p>
                   </div>
-                  <ArrowDownRight className="w-4 h-4 text-[#BDB5B5] group-hover:text-white shrink-0 transition-colors" />
+                  <ArrowDownRight className="w-4 h-4 text-[var(--tone-text-muted)] group-hover:text-white shrink-0 transition-colors" />
                 </a>
               ))}
             </div>
