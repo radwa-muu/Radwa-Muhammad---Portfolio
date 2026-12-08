@@ -64,7 +64,7 @@ export const Services: React.FC<ServicesProps> = () => {
 
               const renderDesktopCard = (marginClass: string) => (
                 <div
-                  className={`w-[206px] xl:w-[244px] text-center ${marginClass} relative z-10 rounded-lg border border-transparent touch-card group-hover:bg-white/[0.03] group-data-[open=true]:bg-[var(--tone-0)]/75 group-data-[open=true]:border-[#8A1526]/55 transition-[transform,background-color,border-color] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)]`}
+                  className={`w-[206px] xl:w-[244px] text-center ${marginClass} relative z-10 rounded-lg border border-transparent touch-card group-hover:bg-white/[0.03] group-data-[open=true]:bg-[#170409]/75 group-data-[open=true]:border-[#8A1526]/55 transition-[transform,background-color,border-color] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)]`}
                 >
                   <button
                     type="button"
@@ -75,12 +75,12 @@ export const Services: React.FC<ServicesProps> = () => {
                   >
                     <span className="w-2.5 xl:w-3.5 shrink-0" aria-hidden="true" />
                     <div className="flex-1 min-w-0">
-                      <h3 className="font-body-plex font-bold text-[15.5px] leading-[1.3] text-white group-hover:text-[var(--tone-red-soft)] group-data-[open=true]:text-[var(--tone-red-soft)] transition-colors duration-300 ease-out whitespace-pre-line tracking-normal">
+                      <h3 className="font-body-plex font-bold text-[15.5px] leading-[1.3] text-white group-hover:text-[#fca5a5] group-data-[open=true]:text-[#fca5a5] transition-colors duration-300 ease-out whitespace-pre-line tracking-normal">
                         {srv.titleEn}
                       </h3>
                       <p
                         dir="rtl"
-                        className="font-body-plex font-normal text-[14.5px] leading-[1.4] text-[var(--tone-text-body)] group-hover:text-white group-data-[open=true]:text-white transition-colors duration-300 ease-out whitespace-pre-line mt-1"
+                        className="font-body-plex font-normal text-[14.5px] leading-[1.4] text-[#E9DEDE] group-hover:text-white group-data-[open=true]:text-white transition-colors duration-300 ease-out whitespace-pre-line mt-1"
                       >
                         {srv.titleAr}
                       </p>
@@ -89,8 +89,8 @@ export const Services: React.FC<ServicesProps> = () => {
                       aria-hidden="true"
                       className={`w-3.5 h-3.5 xl:w-4 xl:h-4 shrink-0 transition-[transform,color] duration-200 ease-out ${
                         isOpen
-                          ? 'rotate-180 text-[var(--tone-red-soft)]'
-                          : 'text-[var(--tone-text-muted)]/80 group-hover:text-[var(--tone-red-soft)]'
+                          ? 'rotate-180 text-[#fca5a5]'
+                          : 'text-[#BDB5B5]/80 group-hover:text-[#fca5a5]'
                       }`}
                     />
                   </button>
@@ -106,13 +106,13 @@ export const Services: React.FC<ServicesProps> = () => {
                       <div className="px-2 pb-2 pt-1.5 border-t border-white/10">
                         <p
                           dir="rtl"
-                          className="font-body-plex font-normal text-[11.5px] leading-[1.5] text-[var(--tone-text-muted)]"
+                          className="font-body-plex font-normal text-[11.5px] leading-[1.5] text-[#BDB5B5]"
                         >
                           {srv.descAr}
                         </p>
                         <p
                           dir="ltr"
-                          className="font-body-plex font-normal text-[11px] leading-[1.45] text-[var(--tone-text-muted)]/85 mt-1"
+                          className="font-body-plex font-normal text-[11px] leading-[1.45] text-[#BDB5B5]/85 mt-1"
                         >
                           {srv.descEn}
                         </p>
@@ -140,7 +140,7 @@ export const Services: React.FC<ServicesProps> = () => {
                           viewBox="0 0 12 54"
                           fill="none"
                           aria-hidden="true"
-                          className="text-white/45 group-hover:text-[var(--tone-red-accent)] group-data-[open=true]:text-[var(--tone-red-accent)] transition-colors duration-300 ease-out shrink-0"
+                          className="text-white/45 group-hover:text-[#ef4444] group-data-[open=true]:text-[#ef4444] transition-colors duration-300 ease-out shrink-0"
                         >
                           <line x1="6" y1="54" x2="6" y2="2" stroke="currentColor" strokeWidth="1.2" />
                           <polyline
@@ -158,7 +158,7 @@ export const Services: React.FC<ServicesProps> = () => {
                   {/* Center Axis Dot */}
                   <div
                     aria-hidden="true"
-                    className="w-[10px] h-[10px] rounded-full bg-[var(--tone-plate)] group-hover:bg-[#dc2626] group-data-[open=true]:bg-[#dc2626] group-hover:scale-125 group-data-[open=true]:scale-125 transition-[transform,background-color] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] relative z-10 shadow-[0_0_8px_rgba(255,255,255,0.28)]"
+                    className="w-[10px] h-[10px] rounded-full bg-[#D9D9D9] group-hover:bg-[#dc2626] group-data-[open=true]:bg-[#dc2626] group-hover:scale-125 group-data-[open=true]:scale-125 transition-[transform,background-color] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] relative z-10 shadow-[0_0_8px_rgba(255,255,255,0.28)]"
                   />
 
                   {/* Lower Half */}
@@ -171,7 +171,7 @@ export const Services: React.FC<ServicesProps> = () => {
                           viewBox="0 0 12 54"
                           fill="none"
                           aria-hidden="true"
-                          className="text-white/45 group-hover:text-[var(--tone-red-accent)] group-data-[open=true]:text-[var(--tone-red-accent)] transition-colors duration-300 ease-out shrink-0"
+                          className="text-white/45 group-hover:text-[#ef4444] group-data-[open=true]:text-[#ef4444] transition-colors duration-300 ease-out shrink-0"
                         >
                           <line x1="6" y1="0" x2="6" y2="52" stroke="currentColor" strokeWidth="1.2" />
                           <polyline
@@ -213,16 +213,16 @@ export const Services: React.FC<ServicesProps> = () => {
                 <div
                   key={srv.id}
                   data-open={isOpen ? 'true' : 'false'}
-                  className="touch-card relative w-full group rounded-xl border border-white/15 bg-[var(--tone-0)]/75 hover:border-[#b81d33]/75 data-[open=true]:border-[#b81d33]/75 data-[open=true]:bg-[var(--tone-0)]/85 transition-[transform,border-color,background-color] duration-300 ease-out"
+                  className="touch-card relative w-full group rounded-xl border border-white/15 bg-[#120306]/75 hover:border-[#b81d33]/75 data-[open=true]:border-[#b81d33]/75 data-[open=true]:bg-[#170409]/85 transition-[transform,border-color,background-color] duration-300 ease-out"
                 >
                   {/* Vertical Axis Node Dot & Horizontal Stem */}
                   <span
                     aria-hidden="true"
-                    className="absolute -left-[26px] sm:-left-[32px] top-1/2 -translate-y-1/2 w-[10px] h-[10px] rounded-full bg-[var(--tone-plate)] group-hover:bg-[#dc2626] group-data-[open=true]:bg-[#dc2626] shadow-[0_0_8px_rgba(255,255,255,0.3)] transition-colors duration-200"
+                    className="absolute -left-[26px] sm:-left-[32px] top-1/2 -translate-y-1/2 w-[10px] h-[10px] rounded-full bg-[#D9D9D9] group-hover:bg-[#dc2626] group-data-[open=true]:bg-[#dc2626] shadow-[0_0_8px_rgba(255,255,255,0.3)] transition-colors duration-200"
                   />
                   <span
                     aria-hidden="true"
-                    className="absolute -left-[16px] sm:-left-[22px] top-1/2 -translate-y-1/2 w-4 sm:w-5 h-[1px] bg-white/30 group-hover:bg-[var(--tone-red-accent)]/80 group-data-[open=true]:bg-[var(--tone-red-accent)]/80 transition-colors duration-200"
+                    className="absolute -left-[16px] sm:-left-[22px] top-1/2 -translate-y-1/2 w-4 sm:w-5 h-[1px] bg-white/30 group-hover:bg-[#ef4444]/80 group-data-[open=true]:bg-[#ef4444]/80 transition-colors duration-200"
                   />
 
                   <button
@@ -236,14 +236,14 @@ export const Services: React.FC<ServicesProps> = () => {
                     <div className="flex-1 min-w-0 space-y-1 text-center">
                       <h3
                         className={`font-body-plex font-bold text-[16px] leading-snug transition-colors duration-200 ${
-                          isOpen ? 'text-[var(--tone-red-soft)]' : 'text-white group-hover:text-[var(--tone-red-soft)]'
+                          isOpen ? 'text-[#fca5a5]' : 'text-white group-hover:text-[#fca5a5]'
                         }`}
                       >
                         {cleanEn}
                       </h3>
                       <p
                         dir="rtl"
-                        className="font-body-plex font-normal text-[16px] leading-[1.55] text-[var(--tone-text-body)] text-center"
+                        className="font-body-plex font-normal text-[16px] leading-[1.55] text-[#E9DEDE] text-center"
                       >
                         {cleanAr}
                       </p>
@@ -252,8 +252,8 @@ export const Services: React.FC<ServicesProps> = () => {
                       aria-hidden="true"
                       className={`w-5 h-5 shrink-0 transition-[transform,color] duration-200 ease-out ${
                         isOpen
-                          ? 'rotate-180 text-[var(--tone-red-soft)]'
-                          : 'text-[var(--tone-text-muted)] group-hover:text-[var(--tone-red-soft)]'
+                          ? 'rotate-180 text-[#fca5a5]'
+                          : 'text-[#BDB5B5] group-hover:text-[#fca5a5]'
                       }`}
                     />
                   </button>
@@ -269,13 +269,13 @@ export const Services: React.FC<ServicesProps> = () => {
                       <div className="px-4 pb-4 pt-2.5 border-t border-white/10 space-y-1.5 text-center">
                         <p
                           dir="rtl"
-                          className="font-body-plex font-normal text-[13px] leading-[1.55] text-[var(--tone-text-muted)] text-center"
+                          className="font-body-plex font-normal text-[13px] leading-[1.55] text-[#BDB5B5] text-center"
                         >
                           {srv.descAr}
                         </p>
                         <p
                           dir="ltr"
-                          className="font-body-plex font-normal text-[12px] leading-[1.5] text-[var(--tone-text-muted)]/85 text-center"
+                          className="font-body-plex font-normal text-[12px] leading-[1.5] text-[#BDB5B5]/85 text-center"
                         >
                           {srv.descEn}
                         </p>
