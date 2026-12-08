@@ -691,7 +691,7 @@ const MarketingPlanCaseStudyBlock: React.FC<{
         description: `${s.descEn}\n${s.descAr}`,
         imageUrl: s.imageUrl,
       })),
-      gradientBg: 'from-[#292524] via-[#1c1917] to-[#0c0a09]',
+      gradientBg: 'from-[var(--tone-2)] via-[var(--tone-1)] to-[var(--tone-0)]',
       emojiIcon: '📈',
       metaInfoEn: `${plan.totalSlidesCount} Slides Deck • Key Excerpts`,
       metaInfoAr: `عرض تقديمي ${plan.totalSlidesCount} شريحة`,
@@ -730,7 +730,7 @@ const MarketingPlanCaseStudyBlock: React.FC<{
                 dir="rtl"
                 style={{
                   fontSize: 'clamp(22px, calc(3.1 * var(--vw, 1vw)), 44px)',
-                  textShadow: '0 8px 20px rgba(0, 0, 0, 0.9)',
+                  textShadow: 'var(--text-shadow-md)',
                 }}
                 className="font-amiri font-bold text-white leading-none text-center -mt-[0.30em] sm:-mt-[0.38em]"
               >
@@ -744,16 +744,16 @@ const MarketingPlanCaseStudyBlock: React.FC<{
               <div className="flex flex-wrap items-baseline gap-1.5 text-[16px]">
                 <span className="font-body-plex font-bold text-white">The brand</span>
                 <span className="text-white/40">|</span>
-                <span dir="rtl" className="font-body-plex font-normal text-[#BDB5B5]">
+                <span dir="rtl" className="font-body-plex font-normal text-[var(--tone-text-muted)]">
                   العلامة
                 </span>
               </div>
-              <p className="font-body-plex text-[16px] text-[#F5F2F1] leading-[1.6] text-left">
+              <p className="font-body-plex text-[16px] text-[var(--tone-text)] leading-[1.6] text-left">
                 {plan.aboutEn}
               </p>
               <p
                 dir="rtl"
-                className="font-body-plex text-[16px] text-[#E9DEDE] leading-[1.7] text-right"
+                className="font-body-plex text-[16px] text-[var(--tone-text-body)] leading-[1.7] text-right"
               >
                 {plan.aboutAr}
               </p>
@@ -763,16 +763,16 @@ const MarketingPlanCaseStudyBlock: React.FC<{
               <div className="flex flex-wrap items-baseline gap-1.5 text-[16px]">
                 <span className="font-body-plex font-bold text-white">Plan scope</span>
                 <span className="text-white/40">|</span>
-                <span dir="rtl" className="font-body-plex font-normal text-[#BDB5B5]">
+                <span dir="rtl" className="font-body-plex font-normal text-[var(--tone-text-muted)]">
                   نطاق العمل
                 </span>
               </div>
-              <p className="font-body-plex text-[16px] text-[#F5F2F1] leading-[1.6] text-left">
+              <p className="font-body-plex text-[16px] text-[var(--tone-text)] leading-[1.6] text-left">
                 {plan.scopeEn}
               </p>
               <p
                 dir="rtl"
-                className="font-body-plex text-[16px] text-[#E9DEDE] leading-[1.7] text-right"
+                className="font-body-plex text-[16px] text-[var(--tone-text-body)] leading-[1.7] text-right"
               >
                 {plan.scopeAr}
               </p>
@@ -787,16 +787,16 @@ const MarketingPlanCaseStudyBlock: React.FC<{
               key={idx}
               className="border-t border-white/15 hover:border-[#b81d33]/65 active:border-[#dc2626] hover:-translate-y-1 active:-translate-y-1 transition-[transform,border-color] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] pt-3.5 space-y-1.5 text-center"
             >
-              <div className="flex items-center justify-between gap-2 text-[11px] font-body-plex font-semibold tabular-nums tracking-[0.12em] uppercase text-[#BDB5B5]">
+              <div className="flex items-center justify-between gap-2 text-[11px] font-body-plex font-semibold tabular-nums tracking-[0.12em] uppercase text-[var(--tone-text-muted)]">
                 <span>{item.tag}</span>
-                <span className="text-[#ef4444] font-bold">0{idx + 1}</span>
+                <span className="text-[var(--tone-red-accent)] font-bold">0{idx + 1}</span>
               </div>
               <h4 className="font-body-plex font-semibold text-[16px] sm:text-[15px] text-white leading-snug text-center">
                 {item.titleEn}
               </h4>
               <p
                 dir="rtl"
-                className="font-body-plex text-[15px] text-[#E9DEDE] leading-[1.65] text-center"
+                className="font-body-plex text-[15px] text-[var(--tone-text-body)] leading-[1.65] text-center"
               >
                 {item.titleAr}
               </p>
@@ -806,25 +806,25 @@ const MarketingPlanCaseStudyBlock: React.FC<{
 
         {/* Stepper Bar above Slide Deck Stage */}
         <div className="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3 sm:gap-4 mb-5">
-          <p className="font-body-plex text-[16px] sm:text-[15px] text-[#F5F2F1] leading-[1.55] text-center sm:text-left">
+          <p className="font-body-plex text-[16px] sm:text-[15px] text-[var(--tone-text)] leading-[1.55] text-center sm:text-left">
             Explore key plan chapters or click slide to zoom <span className="text-white/45">|</span>{' '}
-            <span className="text-[#E9DEDE]">تصفح محاور الخطة التسويقية أو اضغط للتكبير</span>
+            <span className="text-[var(--tone-text-body)]">تصفح محاور الخطة التسويقية أو اضغط للتكبير</span>
           </p>
 
           <div className="flex items-center gap-2 shrink-0">
             <button
               type="button"
               onClick={() => setSlideIdx((prev) => (prev - 1 + totalShown) % totalShown)}
-              className="w-11 h-11 sm:w-9 sm:h-9 rounded-full border border-white/25 hover:border-[#b81d33] hover:bg-[#68101C]/45 flex items-center justify-center text-white transition-colors duration-300 ease-out cursor-pointer"
+              className="w-11 h-11 sm:w-9 sm:h-9 rounded-full border border-white/25 hover:border-[#b81d33] hover:bg-[#68101C]/45 flex items-center justify-center on-accent transition-colors duration-300 ease-out cursor-pointer"
               aria-label={`Previous slide in ${plan.clientEn}`}
             >
               <ChevronLeft className="w-4 h-4" />
             </button>
 
             <div className="px-4 py-1.5 rounded-lg border border-white/15 bg-black/50 text-xs font-body-plex tabular-nums text-white/95 flex items-center gap-2">
-              <span className="text-[#ef4444] font-bold">{paddedIndex}</span>
+              <span className="text-[var(--tone-red-accent)] font-bold">{paddedIndex}</span>
               <span className="text-white/40">/</span>
-              <span className="text-[#BDB5B5]">{paddedTotal}</span>
+              <span className="text-[var(--tone-text-muted)]">{paddedTotal}</span>
               <span className="text-white/40">•</span>
               <span className="text-white/95">{current.labelEn}</span>
             </div>
@@ -832,7 +832,7 @@ const MarketingPlanCaseStudyBlock: React.FC<{
             <button
               type="button"
               onClick={() => setSlideIdx((prev) => (prev + 1) % totalShown)}
-              className="w-11 h-11 sm:w-9 sm:h-9 rounded-full border border-white/25 hover:border-[#b81d33] hover:bg-[#68101C]/45 flex items-center justify-center text-white transition-colors duration-300 ease-out cursor-pointer"
+              className="w-11 h-11 sm:w-9 sm:h-9 rounded-full border border-white/25 hover:border-[#b81d33] hover:bg-[#68101C]/45 flex items-center justify-center on-accent transition-colors duration-300 ease-out cursor-pointer"
               aria-label={`Next slide in ${plan.clientEn}`}
             >
               <ChevronRight className="w-4 h-4" />
@@ -850,7 +850,7 @@ const MarketingPlanCaseStudyBlock: React.FC<{
               }}
               onTouchStart={swipe.onTouchStart}
               onTouchEnd={swipe.onTouchEnd}
-              className="swipe-deck touch-card w-full min-h-[220px] rounded-[8px] overflow-hidden bg-[#0c0908] shadow-lg ring-1 ring-white/12 group-hover/deck:ring-[#b81d33]/80 active:ring-[#dc2626] group-hover/deck:-translate-y-1.5 group-active/deck:-translate-y-1.5 transition-[transform,border-color,background-color] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] cursor-pointer relative flex items-center justify-center"
+              className="swipe-deck touch-card w-full min-h-[220px] rounded-[8px] overflow-hidden bg-[var(--tone-0)] shadow-lg ring-1 ring-white/12 group-hover/deck:ring-[#b81d33]/80 active:ring-[#dc2626] group-hover/deck:-translate-y-1.5 group-active/deck:-translate-y-1.5 transition-[transform,border-color,background-color] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] cursor-pointer relative flex items-center justify-center"
               aria-label={`Zoom ${current.titleEn}`}
             >
               <img
@@ -860,7 +860,7 @@ const MarketingPlanCaseStudyBlock: React.FC<{
                 loading="lazy"
                 decoding="async"
                 referrerPolicy="no-referrer"
-                className="w-full h-auto max-h-[70vh] object-contain bg-[#0c0908] slide-fade-enter"
+                className="w-full h-auto max-h-[70vh] object-contain bg-[var(--tone-0)] slide-fade-enter"
               />
 
               <div className="absolute top-3 inset-x-3 flex items-center justify-between pointer-events-none">
@@ -879,13 +879,13 @@ const MarketingPlanCaseStudyBlock: React.FC<{
               <p className="font-displayEn text-[20px] sm:text-[22px] text-white tracking-wide leading-none">
                 {current.num}. {current.titleEn}
               </p>
-              <p className="font-body-plex text-[16px] sm:text-[15px] text-[#E9DEDE] leading-[1.6]">{current.descEn}</p>
+              <p className="font-body-plex text-[16px] sm:text-[15px] text-[var(--tone-text-body)] leading-[1.6]">{current.descEn}</p>
             </div>
             <div dir="rtl" className="space-y-1 text-right">
               <p className="font-body-plex font-bold text-[17px] text-white leading-snug">
                 {current.titleAr}
               </p>
-              <p className="font-body-plex text-[16px] sm:text-[15px] text-[#E9DEDE] leading-[1.7]">{current.descAr}</p>
+              <p className="font-body-plex text-[16px] sm:text-[15px] text-[var(--tone-text-body)] leading-[1.7]">{current.descAr}</p>
             </div>
           </div>
 
@@ -899,8 +899,8 @@ const MarketingPlanCaseStudyBlock: React.FC<{
                   onClick={() => setSlideIdx(idx)}
                   className={`px-3.5 py-2 min-h-[40px] rounded-lg border text-xs font-body-plex transition-[transform,background-color,border-color,color,box-shadow] duration-300 ease-out cursor-pointer inline-flex items-center gap-1.5 whitespace-nowrap shrink-0 ${
                     isActive
-                      ? 'border-[#b81d33] bg-[#68101C]/55 text-white shadow-[0_0_16px_rgba(184,29,51,0.35)]'
-                      : 'border-white/15 bg-white/[0.03] text-[#BDB5B5] hover:text-white hover:border-white/40'
+                      ? 'border-[#b81d33] bg-[#68101C]/55 on-accent shadow-[0_0_16px_rgba(184,29,51,0.35)]'
+                      : 'border-white/15 bg-white/[0.03] text-[var(--tone-text-muted)] hover:text-white hover:border-white/40'
                   }`}
                 >
                   <span className="font-body-plex tabular-nums font-bold text-[11.5px]">{slide.num}</span>
@@ -918,13 +918,13 @@ const MarketingPlanCaseStudyBlock: React.FC<{
           <button
             type="button"
             onClick={handleOpenFullPlanPdf}
-            className="interactive-btn px-5 sm:px-6 py-2.5 min-h-[44px] rounded-full border border-white/55 hover:border-[#b81d33] hover:bg-[#68101C]/45 text-white/95 cursor-pointer inline-flex flex-wrap items-center justify-center gap-x-2 gap-y-1 font-body-plex text-[14px] sm:text-[14.5px] sm:whitespace-nowrap text-center"
+            className="interactive-btn px-5 sm:px-6 py-2.5 min-h-[44px] rounded-full border border-white/55 hover:border-[#b81d33] hover:bg-[#68101C]/45 on-accent/95 cursor-pointer inline-flex flex-wrap items-center justify-center gap-x-2 gap-y-1 font-body-plex text-[14px] sm:text-[14.5px] sm:whitespace-nowrap text-center"
           >
             <span>
               Browse Full {plan.deckType} ({plan.totalSlidesCount} Slides)
             </span>
             <span className="text-white/45">|</span>
-            <span dir="rtl" className="text-[#E9DEDE]">
+            <span dir="rtl" className="text-[var(--tone-text-body)]">
               {plan.deckType === 'Marketing Strategy'
                 ? 'تصفح الاستراتيجية كاملة'
                 : 'تصفح الخطة التسويقية كاملة'}
@@ -970,7 +970,7 @@ export const MarketingPlanSection: React.FC<MarketingPlanSectionProps> = ({
             className="font-amiri font-bold text-white leading-none text-center -mt-[0.24em] sm:-mt-[0.36em]"
             style={{
               fontSize: 'clamp(22px, calc(4.4 * var(--vw, 1vw)), 66px)',
-              textShadow: '0 10px 24px rgba(0, 0, 0, 0.9)',
+              textShadow: 'var(--text-shadow-lg)',
             }}
           >
             الخطط والاستراتيجيات التسويقية
