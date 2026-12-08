@@ -168,7 +168,7 @@ export const MotionScriptsSection: React.FC<MotionScriptsSectionProps> = () => {
             className="font-amiri font-bold text-white leading-none text-center -mt-[0.26em] sm:-mt-[0.36em]"
             style={{
               fontSize: 'clamp(26px, calc(5.2 * var(--vw, 1vw)), 78px)',
-              textShadow: '0 10px 24px rgba(0, 0, 0, 0.9)',
+              textShadow: 'var(--text-shadow-lg)',
             }}
           >
             سكربتات فيديوهات الموشن
@@ -216,7 +216,7 @@ export const MotionScriptsSection: React.FC<MotionScriptsSectionProps> = () => {
                         fontSize: isMultiWordTitle
                           ? 'clamp(26px, calc(3.6 * var(--vw, 1vw)), 50px)'
                           : 'clamp(30px, calc(4.2 * var(--vw, 1vw)), 58px)',
-                        textShadow: '0 8px 20px rgba(0, 0, 0, 0.9)',
+                        textShadow: 'var(--text-shadow-md)',
                       }}
                       className={`font-amiri font-bold text-white leading-none text-center ${
                         isMultiWordTitle ? '-mt-[0.36em] sm:-mt-[0.46em]' : '-mt-[0.34em] sm:-mt-[0.42em]'
@@ -233,16 +233,16 @@ export const MotionScriptsSection: React.FC<MotionScriptsSectionProps> = () => {
                     <div className="flex flex-wrap items-baseline gap-1.5 text-[16px]">
                       <span className="font-body-plex font-bold text-white">{client.clientLabelEn}</span>
                       <span className="text-white/40">|</span>
-                      <span dir="rtl" className="font-body-plex font-normal text-[#BDB5B5]">
+                      <span dir="rtl" className="font-body-plex font-normal text-[var(--tone-text-muted)]">
                         {client.clientLabelAr}
                       </span>
                     </div>
-                    <p className="font-body-plex text-[16px] text-[#F5F2F1] leading-[1.6] text-left">
+                    <p className="font-body-plex text-[16px] text-[var(--tone-text)] leading-[1.6] text-left">
                       {client.clientDescEn}
                     </p>
                     <p
                       dir="rtl"
-                      className="font-body-plex text-[16px] text-[#E9DEDE] leading-[1.7] text-right"
+                      className="font-body-plex text-[16px] text-[var(--tone-text-body)] leading-[1.7] text-right"
                     >
                       {client.clientDescAr}
                     </p>
@@ -252,16 +252,16 @@ export const MotionScriptsSection: React.FC<MotionScriptsSectionProps> = () => {
                     <div className="flex flex-wrap items-baseline gap-1.5 text-[16px]">
                       <span className="font-body-plex font-bold text-white">{client.roleLabelEn}</span>
                       <span className="text-white/40">|</span>
-                      <span dir="rtl" className="font-body-plex font-normal text-[#BDB5B5]">
+                      <span dir="rtl" className="font-body-plex font-normal text-[var(--tone-text-muted)]">
                         {client.roleLabelAr}
                       </span>
                     </div>
-                    <p className="font-body-plex text-[16px] text-[#F5F2F1] leading-[1.6] text-left">
+                    <p className="font-body-plex text-[16px] text-[var(--tone-text)] leading-[1.6] text-left">
                       {client.roleDescEn}
                     </p>
                     <p
                       dir="rtl"
-                      className="font-body-plex text-[16px] text-[#E9DEDE] leading-[1.7] text-right"
+                      className="font-body-plex text-[16px] text-[var(--tone-text-body)] leading-[1.7] text-right"
                     >
                       {client.roleDescAr}
                     </p>
@@ -270,9 +270,9 @@ export const MotionScriptsSection: React.FC<MotionScriptsSectionProps> = () => {
               </div>
 
               {/* Instruction line above videos */}
-              <p className="font-body-plex text-[16px] text-[#F5F2F1] mb-6 text-center leading-[1.6]">
+              <p className="font-body-plex text-[16px] text-[var(--tone-text)] mb-6 text-center leading-[1.6]">
                 Press play on any video <span className="text-white/45">|</span>{' '}
-                <span className="text-[#E9DEDE]">اضغط للتشغيل</span>
+                <span className="text-[var(--tone-text-body)]">اضغط للتشغيل</span>
               </p>
 
               {/* Video Players Grid: responsive 1 -> 2 -> 3 columns or centered large 16:9 showcase */}
@@ -332,11 +332,11 @@ export const MotionScriptsSection: React.FC<MotionScriptsSectionProps> = () => {
                   href={client.socialUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="interactive-btn px-6 sm:px-7 py-2.5 min-h-[44px] rounded-full border border-white/55 hover:border-[#b81d33] hover:bg-[#68101C]/45 text-white/95 cursor-pointer inline-flex flex-wrap items-center justify-center gap-x-2 gap-y-1 font-body-plex text-[14.5px] sm:text-[15px] text-center"
+                  className="interactive-btn px-6 sm:px-7 py-2.5 min-h-[44px] rounded-full border border-white/55 hover:border-[#b81d33] hover:bg-[#68101C]/45 on-accent/95 cursor-pointer inline-flex flex-wrap items-center justify-center gap-x-2 gap-y-1 font-body-plex text-[14.5px] sm:text-[15px] text-center"
                 >
                   <span className="text-white">{client.buttonEn}</span>
                   <span className="text-white/45">|</span>
-                  <span className="text-[#E9DEDE]">{client.buttonAr}</span>
+                  <span className="text-[var(--tone-text-body)]">{client.buttonAr}</span>
                 </a>
               </div>
             </div>
