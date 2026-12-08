@@ -423,7 +423,7 @@ export const CompanyProfileSection: React.FC<CompanyProfileSectionProps> = ({ on
         description: isAr ? p.copyAr : p.copyEn,
         imageUrl: isAr ? p.arImg : p.enImg,
       })),
-      gradientBg: 'from-[var(--tone-2)] via-[var(--tone-1)] to-[var(--tone-0)]',
+      gradientBg: 'from-[#292524] via-[#1c1917] to-[#0c0a09]',
       emojiIcon: '📄',
       metaInfoEn: `${pages.length} Pages • ${isAr ? 'Arabic Copy' : 'English Copy'}`,
       metaInfoAr: `${pages.length} صفحات • ${isAr ? 'النسخة العربية' : 'النسخة الإنجليزية'}`,
@@ -460,7 +460,7 @@ export const CompanyProfileSection: React.FC<CompanyProfileSectionProps> = ({ on
         description: `${p.copyEn}\n${p.copyAr}`,
         imageUrl: p.imageUrl,
       })),
-      gradientBg: 'from-[var(--tone-2)] via-[var(--tone-1)] to-[var(--tone-0)]',
+      gradientBg: 'from-[#292524] via-[#1c1917] to-[#0c0a09]',
       emojiIcon: '📄',
       metaInfoEn: `${pages.length} Pages Profile`,
       metaInfoAr: `ملف تعريفي من ${pages.length} صفحات`,
@@ -497,7 +497,7 @@ export const CompanyProfileSection: React.FC<CompanyProfileSectionProps> = ({ on
             className="font-amiri font-bold text-white leading-none text-center -mt-[0.24em] sm:-mt-[0.36em]"
             style={{
               fontSize: 'clamp(22px, calc(4.4 * var(--vw, 1vw)), 66px)',
-              textShadow: 'var(--text-shadow-lg)',
+              textShadow: '0 10px 24px rgba(0, 0, 0, 0.9)',
             }}
           >
             محتوى الملف التعريفي للشركات
@@ -523,7 +523,7 @@ export const CompanyProfileSection: React.FC<CompanyProfileSectionProps> = ({ on
                   dir="rtl"
                   style={{
                     fontSize: 'clamp(24px, calc(3.4 * var(--vw, 1vw)), 48px)',
-                    textShadow: 'var(--text-shadow-md)',
+                    textShadow: '0 8px 20px rgba(0, 0, 0, 0.9)',
                   }}
                   className="font-amiri font-bold text-white leading-none text-center -mt-[0.34em] sm:-mt-[0.42em]"
                 >
@@ -537,16 +537,16 @@ export const CompanyProfileSection: React.FC<CompanyProfileSectionProps> = ({ on
                 <div className="flex flex-wrap items-baseline gap-1.5 text-[16px]">
                   <span className="font-body-plex font-bold text-white">The studio</span>
                   <span className="text-white/40">|</span>
-                  <span dir="rtl" className="font-body-plex font-normal text-[var(--tone-text-muted)]">
+                  <span dir="rtl" className="font-body-plex font-normal text-[#BDB5B5]">
                     الاستوديو
                   </span>
                 </div>
-                <p className="font-body-plex text-[16px] text-[var(--tone-text)] leading-[1.6] text-left">
+                <p className="font-body-plex text-[16px] text-[#F5F2F1] leading-[1.6] text-left">
                   A creative and technical behind-the-scenes studio empowering marketing agencies across design, UX, copy, and development.
                 </p>
                 <p
                   dir="rtl"
-                  className="font-body-plex text-[16px] text-[var(--tone-text-body)] leading-[1.7] text-right"
+                  className="font-body-plex text-[16px] text-[#E9DEDE] leading-[1.7] text-right"
                 >
                   ستوديو إبداعي وبرمجي يعمل في الكواليس لدعم شركات التسويق في التصميم الجرافيكي وتجربة المستخدم والمحتوى والبرمجة.
                 </p>
@@ -556,16 +556,16 @@ export const CompanyProfileSection: React.FC<CompanyProfileSectionProps> = ({ on
                 <div className="flex flex-wrap items-baseline gap-1.5 text-[16px]">
                   <span className="font-body-plex font-bold text-white">My role</span>
                   <span className="text-white/40">|</span>
-                  <span dir="rtl" className="font-body-plex font-normal text-[var(--tone-text-muted)]">
+                  <span dir="rtl" className="font-body-plex font-normal text-[#BDB5B5]">
                     دوري
                   </span>
                 </div>
-                <p className="font-body-plex text-[16px] text-[var(--tone-text)] leading-[1.6] text-left">
+                <p className="font-body-plex text-[16px] text-[#F5F2F1] leading-[1.6] text-left">
                   Wrote the complete company profile in both Arabic and English—shaping brand story, vision, mission, values, and services.
                 </p>
                 <p
                   dir="rtl"
-                  className="font-body-plex text-[16px] text-[var(--tone-text-body)] leading-[1.7] text-right"
+                  className="font-body-plex text-[16px] text-[#E9DEDE] leading-[1.7] text-right"
                 >
                   كتابة محتوى الملف التعريفي للشركة بالكامل باللغتين العربية والإنجليزية، وصياغة القصة والرؤية والرسالة والقيم والخدمات.
                 </p>
@@ -574,25 +574,25 @@ export const CompanyProfileSection: React.FC<CompanyProfileSectionProps> = ({ on
           </div>
 
           <div className="flex flex-col sm:flex-row items-center justify-between gap-3 sm:gap-4 mb-6">
-            <p className="font-body-plex text-[16px] sm:text-[15px] text-[var(--tone-text)] leading-[1.55] text-center sm:text-left">
+            <p className="font-body-plex text-[16px] sm:text-[15px] text-[#F5F2F1] leading-[1.55] text-center sm:text-left">
               Click any page to zoom in or flip through both editions <span className="text-white/45">|</span>{' '}
-              <span className="text-[var(--tone-text-body)]">اضغط للتكبير أو تصفح النسختين</span>
+              <span className="text-[#E9DEDE]">اضغط للتكبير أو تصفح النسختين</span>
             </p>
 
             <div className="flex items-center gap-2 shrink-0">
               <button
                 type="button"
                 onClick={() => setCaravaggioIdx((prev) => (prev - 1 + CARAVAGGIO_PAGES.length) % CARAVAGGIO_PAGES.length)}
-                className="w-11 h-11 sm:w-9 sm:h-9 rounded-full border border-white/25 hover:border-[#b81d33] hover:bg-[#68101C]/45 flex items-center justify-center on-accent transition-colors duration-300 ease-out cursor-pointer"
+                className="w-11 h-11 sm:w-9 sm:h-9 rounded-full border border-white/25 hover:border-[#b81d33] hover:bg-[#68101C]/45 flex items-center justify-center text-white transition-colors duration-300 ease-out cursor-pointer"
                 aria-label="Previous Caravaggio profile page"
               >
                 <ChevronLeft className="w-4 h-4" />
               </button>
 
               <div className="px-4 py-1.5 rounded-lg border border-white/15 bg-black/50 text-xs font-body-plex tabular-nums text-white/95 flex items-center gap-2">
-                <span className="text-[var(--tone-red-accent)] font-bold">{caravaggioCurrent.num}</span>
+                <span className="text-[#ef4444] font-bold">{caravaggioCurrent.num}</span>
                 <span className="text-white/40">/</span>
-                <span className="text-[var(--tone-text-muted)]">07</span>
+                <span className="text-[#BDB5B5]">07</span>
                 <span className="text-white/40">•</span>
                 <span className="text-white/95">{caravaggioCurrent.labelEn}</span>
               </div>
@@ -600,7 +600,7 @@ export const CompanyProfileSection: React.FC<CompanyProfileSectionProps> = ({ on
               <button
                 type="button"
                 onClick={() => setCaravaggioIdx((prev) => (prev + 1) % CARAVAGGIO_PAGES.length)}
-                className="w-11 h-11 sm:w-9 sm:h-9 rounded-full border border-white/25 hover:border-[#b81d33] hover:bg-[#68101C]/45 flex items-center justify-center on-accent transition-colors duration-300 ease-out cursor-pointer"
+                className="w-11 h-11 sm:w-9 sm:h-9 rounded-full border border-white/25 hover:border-[#b81d33] hover:bg-[#68101C]/45 flex items-center justify-center text-white transition-colors duration-300 ease-out cursor-pointer"
                 aria-label="Next Caravaggio profile page"
               >
                 <ChevronRight className="w-4 h-4" />
@@ -626,7 +626,7 @@ export const CompanyProfileSection: React.FC<CompanyProfileSectionProps> = ({ on
                 }}
                 onTouchStart={caravaggioSwipe.onTouchStart}
                 onTouchEnd={caravaggioSwipe.onTouchEnd}
-                className="swipe-deck touch-card relative aspect-[1/1.414] rounded-[6px] overflow-hidden bg-[var(--tone-0)] shadow-lg ring-1 ring-white/10 group-hover/prof:ring-[#b81d33]/80 active:ring-[#dc2626] group-hover/prof:-translate-y-1.5 group-active/prof:-translate-y-1.5 transition-[transform,border-color,background-color] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] cursor-pointer text-left"
+                className="swipe-deck touch-card relative aspect-[1/1.414] rounded-[6px] overflow-hidden bg-[#0e0a09] shadow-lg ring-1 ring-white/10 group-hover/prof:ring-[#b81d33]/80 active:ring-[#dc2626] group-hover/prof:-translate-y-1.5 group-active/prof:-translate-y-1.5 transition-[transform,border-color,background-color] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] cursor-pointer text-left"
                 aria-label={`Open English Profile — ${caravaggioCurrent.titleEn}`}
               >
                 <img
@@ -636,7 +636,7 @@ export const CompanyProfileSection: React.FC<CompanyProfileSectionProps> = ({ on
                   loading="lazy"
                   decoding="async"
                   referrerPolicy="no-referrer"
-                  className="w-full h-full object-contain bg-[var(--tone-0)] slide-fade-enter"
+                  className="w-full h-full object-contain bg-[#0c0908] slide-fade-enter"
                 />
                 <div className="absolute top-3 inset-x-3 flex items-center justify-between pointer-events-none">
                   <span className="px-3 py-1 rounded-md bg-black/85 border border-white/15 font-body-plex tabular-nums text-[11px] font-bold text-white tracking-wider">
@@ -653,7 +653,7 @@ export const CompanyProfileSection: React.FC<CompanyProfileSectionProps> = ({ on
                   ENGLISH VERSION
                 </span>
                 <span className="text-white/40">|</span>
-                <span className="font-body-plex text-[15px] text-[var(--tone-text-body)]">
+                <span className="font-body-plex text-[15px] text-[#E9DEDE]">
                   {caravaggioCurrent.titleEn}
                 </span>
               </div>
@@ -676,7 +676,7 @@ export const CompanyProfileSection: React.FC<CompanyProfileSectionProps> = ({ on
                 }}
                 onTouchStart={caravaggioSwipe.onTouchStart}
                 onTouchEnd={caravaggioSwipe.onTouchEnd}
-                className="swipe-deck touch-card relative aspect-[1/1.414] rounded-[6px] overflow-hidden bg-[var(--tone-0)] shadow-lg ring-1 ring-white/10 group-hover/prof:ring-[#b81d33]/80 active:ring-[#dc2626] group-hover/prof:-translate-y-1.5 group-active/prof:-translate-y-1.5 transition-[transform,border-color,background-color] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] cursor-pointer text-left"
+                className="swipe-deck touch-card relative aspect-[1/1.414] rounded-[6px] overflow-hidden bg-[#0e0a09] shadow-lg ring-1 ring-white/10 group-hover/prof:ring-[#b81d33]/80 active:ring-[#dc2626] group-hover/prof:-translate-y-1.5 group-active/prof:-translate-y-1.5 transition-[transform,border-color,background-color] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] cursor-pointer text-left"
                 aria-label={`Open Arabic Profile — ${caravaggioCurrent.titleAr}`}
               >
                 <img
@@ -686,7 +686,7 @@ export const CompanyProfileSection: React.FC<CompanyProfileSectionProps> = ({ on
                   loading="lazy"
                   decoding="async"
                   referrerPolicy="no-referrer"
-                  className="w-full h-full object-contain bg-[var(--tone-0)] slide-fade-enter"
+                  className="w-full h-full object-contain bg-[#0c0908] slide-fade-enter"
                 />
                 <div className="absolute top-3 inset-x-3 flex items-center justify-between pointer-events-none">
                   <span className="px-3 py-1 rounded-md bg-black/85 border border-white/15 font-body-plex tabular-nums text-[11px] font-bold text-white tracking-wider">
@@ -703,7 +703,7 @@ export const CompanyProfileSection: React.FC<CompanyProfileSectionProps> = ({ on
                   النسخة العربية
                 </span>
                 <span className="text-white/40">|</span>
-                <span dir="rtl" className="font-body-plex text-[15px] text-[var(--tone-text-body)]">
+                <span dir="rtl" className="font-body-plex text-[15px] text-[#E9DEDE]">
                   {caravaggioCurrent.titleAr}
                 </span>
               </div>
@@ -720,8 +720,8 @@ export const CompanyProfileSection: React.FC<CompanyProfileSectionProps> = ({ on
                   onClick={() => setCaravaggioIdx(idx)}
                   className={`px-3.5 py-2 min-h-[40px] rounded-lg border text-xs font-body-plex transition-[transform,background-color,border-color,color,box-shadow] duration-300 ease-out cursor-pointer inline-flex items-center gap-1.5 whitespace-nowrap shrink-0 ${
                     isActive
-                      ? 'border-[#b81d33] bg-[#68101C]/55 on-accent shadow-[0_0_16px_rgba(184,29,51,0.35)]'
-                      : 'border-white/15 bg-white/[0.03] text-[var(--tone-text-muted)] hover:text-white hover:border-white/40'
+                      ? 'border-[#b81d33] bg-[#68101C]/55 text-white shadow-[0_0_16px_rgba(184,29,51,0.35)]'
+                      : 'border-white/15 bg-white/[0.03] text-[#BDB5B5] hover:text-white hover:border-white/40'
                   }`}
                 >
                   <span className="font-body-plex tabular-nums font-bold text-[11px]">{page.num}</span>
@@ -747,11 +747,11 @@ export const CompanyProfileSection: React.FC<CompanyProfileSectionProps> = ({ on
                   'ستوديو كارافاجيو'
                 )
               }
-              className="interactive-btn px-5 sm:px-6 py-2.5 min-h-[44px] rounded-full border border-white/55 hover:border-[#b81d33] hover:bg-[#68101C]/45 on-accent/95 cursor-pointer inline-flex flex-wrap items-center justify-center gap-x-2 gap-y-1 font-body-plex text-[14px] sm:text-[14.5px] sm:whitespace-nowrap text-center"
+              className="interactive-btn px-5 sm:px-6 py-2.5 min-h-[44px] rounded-full border border-white/55 hover:border-[#b81d33] hover:bg-[#68101C]/45 text-white/95 cursor-pointer inline-flex flex-wrap items-center justify-center gap-x-2 gap-y-1 font-body-plex text-[14px] sm:text-[14.5px] sm:whitespace-nowrap text-center"
             >
               <span>Browse English Deck</span>
               <span className="text-white/45">|</span>
-              <span dir="rtl" className="text-[var(--tone-text-body)]">تصفح النسخة الإنجليزية</span>
+              <span dir="rtl" className="text-[#E9DEDE]">تصفح النسخة الإنجليزية</span>
               <Maximize2 className="w-3.5 h-3.5 text-white/70" />
             </button>
 
@@ -768,11 +768,11 @@ export const CompanyProfileSection: React.FC<CompanyProfileSectionProps> = ({ on
                   'ستوديو كارافاجيو'
                 )
               }
-              className="interactive-btn px-5 sm:px-6 py-2.5 min-h-[44px] rounded-full border border-white/55 hover:border-[#b81d33] hover:bg-[#68101C]/45 on-accent/95 cursor-pointer inline-flex flex-wrap items-center justify-center gap-x-2 gap-y-1 font-body-plex text-[14px] sm:text-[14.5px] sm:whitespace-nowrap text-center"
+              className="interactive-btn px-5 sm:px-6 py-2.5 min-h-[44px] rounded-full border border-white/55 hover:border-[#b81d33] hover:bg-[#68101C]/45 text-white/95 cursor-pointer inline-flex flex-wrap items-center justify-center gap-x-2 gap-y-1 font-body-plex text-[14px] sm:text-[14.5px] sm:whitespace-nowrap text-center"
             >
               <span>Browse Arabic Deck</span>
               <span className="text-white/45">|</span>
-              <span dir="rtl" className="text-[var(--tone-text-body)]">تصفح النسخة العربية</span>
+              <span dir="rtl" className="text-[#E9DEDE]">تصفح النسخة العربية</span>
               <Maximize2 className="w-3.5 h-3.5 text-white/70" />
             </button>
           </div>
@@ -797,7 +797,7 @@ export const CompanyProfileSection: React.FC<CompanyProfileSectionProps> = ({ on
                   dir="rtl"
                   style={{
                     fontSize: 'clamp(22px, calc(3.1 * var(--vw, 1vw)), 44px)',
-                    textShadow: 'var(--text-shadow-md)',
+                    textShadow: '0 8px 20px rgba(0, 0, 0, 0.9)',
                   }}
                   className="font-amiri font-bold text-white leading-none text-center -mt-[0.30em] sm:-mt-[0.38em]"
                 >
@@ -811,16 +811,16 @@ export const CompanyProfileSection: React.FC<CompanyProfileSectionProps> = ({ on
                 <div className="flex flex-wrap items-baseline gap-1.5 text-[16px]">
                   <span className="font-body-plex font-bold text-white">The company</span>
                   <span className="text-white/40">|</span>
-                  <span dir="rtl" className="font-body-plex font-normal text-[var(--tone-text-muted)]">
+                  <span dir="rtl" className="font-body-plex font-normal text-[#BDB5B5]">
                     الشركة
                   </span>
                 </div>
-                <p className="font-body-plex text-[16px] text-[var(--tone-text)] leading-[1.6] text-left">
+                <p className="font-body-plex text-[16px] text-[#F5F2F1] leading-[1.6] text-left">
                   A foreign-investment trading firm founded in 2001 specializing in vehicles and heavy truck spare parts across KSA, Egypt, Yemen, and Oman.
                 </p>
                 <p
                   dir="rtl"
-                  className="font-body-plex text-[16px] text-[var(--tone-text-body)] leading-[1.7] text-right"
+                  className="font-body-plex text-[16px] text-[#E9DEDE] leading-[1.7] text-right"
                 >
                   شركة تجارية منذ 2001 متخصصة في بيع وشراء المركبات وتوريد قطع غيار الشاحنات مع توسع إقليمي يشمل السعودية ومصر واليمن وعُمان.
                 </p>
@@ -830,16 +830,16 @@ export const CompanyProfileSection: React.FC<CompanyProfileSectionProps> = ({ on
                 <div className="flex flex-wrap items-baseline gap-1.5 text-[16px]">
                   <span className="font-body-plex font-bold text-white">My role</span>
                   <span className="text-white/40">|</span>
-                  <span dir="rtl" className="font-body-plex font-normal text-[var(--tone-text-muted)]">
+                  <span dir="rtl" className="font-body-plex font-normal text-[#BDB5B5]">
                     دوري
                   </span>
                 </div>
-                <p className="font-body-plex text-[16px] text-[var(--tone-text)] leading-[1.6] text-left">
+                <p className="font-body-plex text-[16px] text-[#F5F2F1] leading-[1.6] text-left">
                   Authored the complete corporate profile in Arabic and English, structuring company history, vision, mission, core values, and B2B trust messaging.
                 </p>
                 <p
                   dir="rtl"
-                  className="font-body-plex text-[16px] text-[var(--tone-text-body)] leading-[1.7] text-right"
+                  className="font-body-plex text-[16px] text-[#E9DEDE] leading-[1.7] text-right"
                 >
                   كتابة المحتوى التعريفي الكامل باللغتين العربية والإنجليزية، وصياغة القصة التأسيسية والرؤية والرسالة والقيم الجوهرية للثقة المؤسسية.
                 </p>
@@ -848,25 +848,25 @@ export const CompanyProfileSection: React.FC<CompanyProfileSectionProps> = ({ on
           </div>
 
           <div className="flex flex-col sm:flex-row items-center justify-between gap-3 sm:gap-4 mb-6">
-            <p className="font-body-plex text-[16px] sm:text-[15px] text-[var(--tone-text)] leading-[1.55] text-center sm:text-left">
+            <p className="font-body-plex text-[16px] sm:text-[15px] text-[#F5F2F1] leading-[1.55] text-center sm:text-left">
               Flip through both Arabic & English profile decks <span className="text-white/45">|</span>{' '}
-              <span className="text-[var(--tone-text-body)]">تصفح النسختين العربية والإنجليزية بالتزامن</span>
+              <span className="text-[#E9DEDE]">تصفح النسختين العربية والإنجليزية بالتزامن</span>
             </p>
 
             <div className="flex items-center gap-2 shrink-0">
               <button
                 type="button"
                 onClick={() => setDroobIdx((prev) => (prev - 1 + DROOB_PAGES.length) % DROOB_PAGES.length)}
-                className="w-11 h-11 sm:w-9 sm:h-9 rounded-full border border-white/25 hover:border-[#b81d33] hover:bg-[#68101C]/45 flex items-center justify-center on-accent transition-colors duration-300 ease-out cursor-pointer"
+                className="w-11 h-11 sm:w-9 sm:h-9 rounded-full border border-white/25 hover:border-[#b81d33] hover:bg-[#68101C]/45 flex items-center justify-center text-white transition-colors duration-300 ease-out cursor-pointer"
                 aria-label="Previous Droob profile page"
               >
                 <ChevronLeft className="w-4 h-4" />
               </button>
 
               <div className="px-4 py-1.5 rounded-lg border border-white/15 bg-black/50 text-xs font-body-plex tabular-nums text-white/95 flex items-center gap-2">
-                <span className="text-[var(--tone-red-accent)] font-bold">{droobCurrent.num}</span>
+                <span className="text-[#ef4444] font-bold">{droobCurrent.num}</span>
                 <span className="text-white/40">/</span>
-                <span className="text-[var(--tone-text-muted)]">08</span>
+                <span className="text-[#BDB5B5]">08</span>
                 <span className="text-white/40">•</span>
                 <span className="text-white/95">{droobCurrent.labelEn}</span>
               </div>
@@ -874,7 +874,7 @@ export const CompanyProfileSection: React.FC<CompanyProfileSectionProps> = ({ on
               <button
                 type="button"
                 onClick={() => setDroobIdx((prev) => (prev + 1) % DROOB_PAGES.length)}
-                className="w-11 h-11 sm:w-9 sm:h-9 rounded-full border border-white/25 hover:border-[#b81d33] hover:bg-[#68101C]/45 flex items-center justify-center on-accent transition-colors duration-300 ease-out cursor-pointer"
+                className="w-11 h-11 sm:w-9 sm:h-9 rounded-full border border-white/25 hover:border-[#b81d33] hover:bg-[#68101C]/45 flex items-center justify-center text-white transition-colors duration-300 ease-out cursor-pointer"
                 aria-label="Next Droob profile page"
               >
                 <ChevronRight className="w-4 h-4" />
@@ -900,7 +900,7 @@ export const CompanyProfileSection: React.FC<CompanyProfileSectionProps> = ({ on
                 }}
                 onTouchStart={droobSwipe.onTouchStart}
                 onTouchEnd={droobSwipe.onTouchEnd}
-                className="swipe-deck touch-card relative aspect-[4/3] rounded-[6px] overflow-hidden bg-[var(--tone-0)] shadow-lg ring-1 ring-white/10 group-hover/prof:ring-[#b81d33]/80 active:ring-[#dc2626] group-hover/prof:-translate-y-1.5 group-active/prof:-translate-y-1.5 transition-[transform,border-color,background-color] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] cursor-pointer text-left"
+                className="swipe-deck touch-card relative aspect-[4/3] rounded-[6px] overflow-hidden bg-[#0e0a09] shadow-lg ring-1 ring-white/10 group-hover/prof:ring-[#b81d33]/80 active:ring-[#dc2626] group-hover/prof:-translate-y-1.5 group-active/prof:-translate-y-1.5 transition-[transform,border-color,background-color] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] cursor-pointer text-left"
                 aria-label={`Open Droob English Profile — ${droobCurrent.titleEn}`}
               >
                 <img
@@ -910,7 +910,7 @@ export const CompanyProfileSection: React.FC<CompanyProfileSectionProps> = ({ on
                   loading="lazy"
                   decoding="async"
                   referrerPolicy="no-referrer"
-                  className="w-full h-full object-contain bg-[var(--tone-0)] slide-fade-enter"
+                  className="w-full h-full object-contain bg-[#0c0908] slide-fade-enter"
                 />
                 <div className="absolute top-3 inset-x-3 flex items-center justify-between pointer-events-none">
                   <span className="px-3 py-1 rounded-md bg-black/85 border border-white/15 font-body-plex tabular-nums text-[11px] font-bold text-white tracking-wider">
@@ -927,7 +927,7 @@ export const CompanyProfileSection: React.FC<CompanyProfileSectionProps> = ({ on
                   ENGLISH VERSION
                 </span>
                 <span className="text-white/40">|</span>
-                <span className="font-body-plex text-[15px] text-[var(--tone-text-body)]">
+                <span className="font-body-plex text-[15px] text-[#E9DEDE]">
                   {droobCurrent.titleEn}
                 </span>
               </div>
@@ -950,7 +950,7 @@ export const CompanyProfileSection: React.FC<CompanyProfileSectionProps> = ({ on
                 }}
                 onTouchStart={droobSwipe.onTouchStart}
                 onTouchEnd={droobSwipe.onTouchEnd}
-                className="swipe-deck touch-card relative aspect-[4/3] rounded-[6px] overflow-hidden bg-[var(--tone-0)] shadow-lg ring-1 ring-white/10 group-hover/prof:ring-[#b81d33]/80 active:ring-[#dc2626] group-hover/prof:-translate-y-1.5 group-active/prof:-translate-y-1.5 transition-[transform,border-color,background-color] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] cursor-pointer text-left"
+                className="swipe-deck touch-card relative aspect-[4/3] rounded-[6px] overflow-hidden bg-[#0e0a09] shadow-lg ring-1 ring-white/10 group-hover/prof:ring-[#b81d33]/80 active:ring-[#dc2626] group-hover/prof:-translate-y-1.5 group-active/prof:-translate-y-1.5 transition-[transform,border-color,background-color] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] cursor-pointer text-left"
                 aria-label={`Open Droob Arabic Profile — ${droobCurrent.titleAr}`}
               >
                 <img
@@ -960,7 +960,7 @@ export const CompanyProfileSection: React.FC<CompanyProfileSectionProps> = ({ on
                   loading="lazy"
                   decoding="async"
                   referrerPolicy="no-referrer"
-                  className="w-full h-full object-contain bg-[var(--tone-0)] slide-fade-enter"
+                  className="w-full h-full object-contain bg-[#0c0908] slide-fade-enter"
                 />
                 <div className="absolute top-3 inset-x-3 flex items-center justify-between pointer-events-none">
                   <span className="px-3 py-1 rounded-md bg-black/85 border border-white/15 font-body-plex tabular-nums text-[11px] font-bold text-white tracking-wider">
@@ -977,7 +977,7 @@ export const CompanyProfileSection: React.FC<CompanyProfileSectionProps> = ({ on
                   النسخة العربية
                 </span>
                 <span className="text-white/40">|</span>
-                <span dir="rtl" className="font-body-plex text-[15px] text-[var(--tone-text-body)]">
+                <span dir="rtl" className="font-body-plex text-[15px] text-[#E9DEDE]">
                   {droobCurrent.titleAr}
                 </span>
               </div>
@@ -994,8 +994,8 @@ export const CompanyProfileSection: React.FC<CompanyProfileSectionProps> = ({ on
                   onClick={() => setDroobIdx(idx)}
                   className={`px-3.5 py-2 min-h-[40px] rounded-lg border text-xs font-body-plex transition-[transform,background-color,border-color,color,box-shadow] duration-300 ease-out cursor-pointer inline-flex items-center gap-1.5 whitespace-nowrap shrink-0 ${
                     isActive
-                      ? 'border-[#b81d33] bg-[#68101C]/55 on-accent shadow-[0_0_16px_rgba(184,29,51,0.35)]'
-                      : 'border-white/15 bg-white/[0.03] text-[var(--tone-text-muted)] hover:text-white hover:border-white/40'
+                      ? 'border-[#b81d33] bg-[#68101C]/55 text-white shadow-[0_0_16px_rgba(184,29,51,0.35)]'
+                      : 'border-white/15 bg-white/[0.03] text-[#BDB5B5] hover:text-white hover:border-white/40'
                   }`}
                 >
                   <span className="font-body-plex tabular-nums font-bold text-[11px]">{page.num}</span>
@@ -1021,11 +1021,11 @@ export const CompanyProfileSection: React.FC<CompanyProfileSectionProps> = ({ on
                   'شركة الدروب الذهبية للتجارة'
                 )
               }
-              className="interactive-btn px-5 sm:px-6 py-2.5 min-h-[44px] rounded-full border border-white/55 hover:border-[#b81d33] hover:bg-[#68101C]/45 on-accent/95 cursor-pointer inline-flex flex-wrap items-center justify-center gap-x-2 gap-y-1 font-body-plex text-[14px] sm:text-[14.5px] sm:whitespace-nowrap text-center"
+              className="interactive-btn px-5 sm:px-6 py-2.5 min-h-[44px] rounded-full border border-white/55 hover:border-[#b81d33] hover:bg-[#68101C]/45 text-white/95 cursor-pointer inline-flex flex-wrap items-center justify-center gap-x-2 gap-y-1 font-body-plex text-[14px] sm:text-[14.5px] sm:whitespace-nowrap text-center"
             >
               <span>Browse English Deck</span>
               <span className="text-white/45">|</span>
-              <span dir="rtl" className="text-[var(--tone-text-body)]">تصفح النسخة الإنجليزية</span>
+              <span dir="rtl" className="text-[#E9DEDE]">تصفح النسخة الإنجليزية</span>
               <Maximize2 className="w-3.5 h-3.5 text-white/70" />
             </button>
 
@@ -1042,11 +1042,11 @@ export const CompanyProfileSection: React.FC<CompanyProfileSectionProps> = ({ on
                   'شركة الدروب الذهبية للتجارة'
                 )
               }
-              className="interactive-btn px-5 sm:px-6 py-2.5 min-h-[44px] rounded-full border border-white/55 hover:border-[#b81d33] hover:bg-[#68101C]/45 on-accent/95 cursor-pointer inline-flex flex-wrap items-center justify-center gap-x-2 gap-y-1 font-body-plex text-[14px] sm:text-[14.5px] sm:whitespace-nowrap text-center"
+              className="interactive-btn px-5 sm:px-6 py-2.5 min-h-[44px] rounded-full border border-white/55 hover:border-[#b81d33] hover:bg-[#68101C]/45 text-white/95 cursor-pointer inline-flex flex-wrap items-center justify-center gap-x-2 gap-y-1 font-body-plex text-[14px] sm:text-[14.5px] sm:whitespace-nowrap text-center"
             >
               <span>Browse Arabic Deck</span>
               <span className="text-white/45">|</span>
-              <span dir="rtl" className="text-[var(--tone-text-body)]">تصفح النسخة العربية</span>
+              <span dir="rtl" className="text-[#E9DEDE]">تصفح النسخة العربية</span>
               <Maximize2 className="w-3.5 h-3.5 text-white/70" />
             </button>
           </div>
@@ -1071,7 +1071,7 @@ export const CompanyProfileSection: React.FC<CompanyProfileSectionProps> = ({ on
                   dir="rtl"
                   style={{
                     fontSize: 'clamp(22px, calc(3 * var(--vw, 1vw)), 42px)',
-                    textShadow: 'var(--text-shadow-md)',
+                    textShadow: '0 8px 20px rgba(0, 0, 0, 0.9)',
                   }}
                   className="font-amiri font-bold text-white leading-none text-center -mt-[0.30em] sm:-mt-[0.38em]"
                 >
@@ -1085,16 +1085,16 @@ export const CompanyProfileSection: React.FC<CompanyProfileSectionProps> = ({ on
                 <div className="flex flex-wrap items-baseline gap-1.5 text-[16px]">
                   <span className="font-body-plex font-bold text-white">The brand</span>
                   <span className="text-white/40">|</span>
-                  <span dir="rtl" className="font-body-plex font-normal text-[var(--tone-text-muted)]">
+                  <span dir="rtl" className="font-body-plex font-normal text-[#BDB5B5]">
                     العلامة
                   </span>
                 </div>
-                <p className="font-body-plex text-[16px] text-[var(--tone-text)] leading-[1.6] text-left">
+                <p className="font-body-plex text-[16px] text-[#F5F2F1] leading-[1.6] text-left">
                   A Riyadh-based mobile fine catering brand founded in 2021 by Chef Rabbeah Makwar, serving private events, corporates, and private aviation.
                 </p>
                 <p
                   dir="rtl"
-                  className="font-body-plex text-[16px] text-[var(--tone-text-body)] leading-[1.7] text-right"
+                  className="font-body-plex text-[16px] text-[#E9DEDE] leading-[1.7] text-right"
                 >
                   مطعم وخدمة ضيافة متنقلة تأسس في الرياض عام 2021 بقيادة الشيف ربيعة مكوار لتجهيز الحفلات الخاصة والشركات والطيران الخاص.
                 </p>
@@ -1104,16 +1104,16 @@ export const CompanyProfileSection: React.FC<CompanyProfileSectionProps> = ({ on
                 <div className="flex flex-wrap items-baseline gap-1.5 text-[16px]">
                   <span className="font-body-plex font-bold text-white">My role</span>
                   <span className="text-white/40">|</span>
-                  <span dir="rtl" className="font-body-plex font-normal text-[var(--tone-text-muted)]">
+                  <span dir="rtl" className="font-body-plex font-normal text-[#BDB5B5]">
                     دوري
                   </span>
                 </div>
-                <p className="font-body-plex text-[16px] text-[var(--tone-text)] leading-[1.6] text-left">
+                <p className="font-body-plex text-[16px] text-[#F5F2F1] leading-[1.6] text-left">
                   Authored the complete company profile in both Arabic and English—crafting Chef Rabbeah’s vision, 5 core values, and 6 specialized services.
                 </p>
                 <p
                   dir="rtl"
-                  className="font-body-plex text-[16px] text-[var(--tone-text-body)] leading-[1.7] text-right"
+                  className="font-body-plex text-[16px] text-[#E9DEDE] leading-[1.7] text-right"
                 >
                   كتابة الملف التعريفي الكامل باللغتين العربية والإنجليزية، وإبراز فلسفة الشيف والقيم الخمس للضيافة والخدمات الست المتخصصة.
                 </p>
@@ -1122,25 +1122,25 @@ export const CompanyProfileSection: React.FC<CompanyProfileSectionProps> = ({ on
           </div>
 
           <div className="flex flex-col sm:flex-row items-center justify-between gap-3 sm:gap-4 mb-6">
-            <p className="font-body-plex text-[16px] sm:text-[15px] text-[var(--tone-text)] leading-[1.55] text-center sm:text-left">
+            <p className="font-body-plex text-[16px] sm:text-[15px] text-[#F5F2F1] leading-[1.55] text-center sm:text-left">
               Flip through both English & Arabic profile decks <span className="text-white/45">|</span>{' '}
-              <span className="text-[var(--tone-text-body)]">تصفح النسختين الإنجليزية والعربية بالتزامن</span>
+              <span className="text-[#E9DEDE]">تصفح النسختين الإنجليزية والعربية بالتزامن</span>
             </p>
 
             <div className="flex items-center gap-2 shrink-0">
               <button
                 type="button"
                 onClick={() => setRomarinIdx((prev) => (prev - 1 + ROMARIN_PAGES.length) % ROMARIN_PAGES.length)}
-                className="w-11 h-11 sm:w-9 sm:h-9 rounded-full border border-white/25 hover:border-[#b81d33] hover:bg-[#68101C]/45 flex items-center justify-center on-accent transition-colors duration-300 ease-out cursor-pointer"
+                className="w-11 h-11 sm:w-9 sm:h-9 rounded-full border border-white/25 hover:border-[#b81d33] hover:bg-[#68101C]/45 flex items-center justify-center text-white transition-colors duration-300 ease-out cursor-pointer"
                 aria-label="Previous Romarin profile page"
               >
                 <ChevronLeft className="w-4 h-4" />
               </button>
 
               <div className="px-4 py-1.5 rounded-lg border border-white/15 bg-black/50 text-xs font-body-plex tabular-nums text-white/95 flex items-center gap-2">
-                <span className="text-[var(--tone-red-accent)] font-bold">{romarinCurrent.num}</span>
+                <span className="text-[#ef4444] font-bold">{romarinCurrent.num}</span>
                 <span className="text-white/40">/</span>
-                <span className="text-[var(--tone-text-muted)]">06</span>
+                <span className="text-[#BDB5B5]">06</span>
                 <span className="text-white/40">•</span>
                 <span className="text-white/95">{romarinCurrent.labelEn}</span>
               </div>
@@ -1148,7 +1148,7 @@ export const CompanyProfileSection: React.FC<CompanyProfileSectionProps> = ({ on
               <button
                 type="button"
                 onClick={() => setRomarinIdx((prev) => (prev + 1) % ROMARIN_PAGES.length)}
-                className="w-11 h-11 sm:w-9 sm:h-9 rounded-full border border-white/25 hover:border-[#b81d33] hover:bg-[#68101C]/45 flex items-center justify-center on-accent transition-colors duration-300 ease-out cursor-pointer"
+                className="w-11 h-11 sm:w-9 sm:h-9 rounded-full border border-white/25 hover:border-[#b81d33] hover:bg-[#68101C]/45 flex items-center justify-center text-white transition-colors duration-300 ease-out cursor-pointer"
                 aria-label="Next Romarin profile page"
               >
                 <ChevronRight className="w-4 h-4" />
@@ -1174,7 +1174,7 @@ export const CompanyProfileSection: React.FC<CompanyProfileSectionProps> = ({ on
                 }}
                 onTouchStart={romarinSwipe.onTouchStart}
                 onTouchEnd={romarinSwipe.onTouchEnd}
-                className="swipe-deck touch-card relative aspect-[4/3] rounded-[6px] overflow-hidden bg-[var(--tone-0)] shadow-lg ring-1 ring-white/10 group-hover/prof:ring-[#b81d33]/80 active:ring-[#dc2626] group-hover/prof:-translate-y-1.5 group-active/prof:-translate-y-1.5 transition-[transform,border-color,background-color] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] cursor-pointer text-left"
+                className="swipe-deck touch-card relative aspect-[4/3] rounded-[6px] overflow-hidden bg-[#0e0a09] shadow-lg ring-1 ring-white/10 group-hover/prof:ring-[#b81d33]/80 active:ring-[#dc2626] group-hover/prof:-translate-y-1.5 group-active/prof:-translate-y-1.5 transition-[transform,border-color,background-color] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] cursor-pointer text-left"
                 aria-label={`Open Romarin English Profile — ${romarinCurrent.titleEn}`}
               >
                 <img
@@ -1184,7 +1184,7 @@ export const CompanyProfileSection: React.FC<CompanyProfileSectionProps> = ({ on
                   loading="lazy"
                   decoding="async"
                   referrerPolicy="no-referrer"
-                  className="w-full h-full object-contain bg-[var(--tone-0)] slide-fade-enter"
+                  className="w-full h-full object-contain bg-[#0c0908] slide-fade-enter"
                 />
                 <div className="absolute top-3 inset-x-3 flex items-center justify-between pointer-events-none">
                   <span className="px-3 py-1 rounded-md bg-black/85 border border-white/15 font-body-plex tabular-nums text-[11px] font-bold text-white tracking-wider">
@@ -1201,7 +1201,7 @@ export const CompanyProfileSection: React.FC<CompanyProfileSectionProps> = ({ on
                   ENGLISH VERSION
                 </span>
                 <span className="text-white/40">|</span>
-                <span className="font-body-plex text-[15px] text-[var(--tone-text-body)]">
+                <span className="font-body-plex text-[15px] text-[#E9DEDE]">
                   {romarinCurrent.titleEn}
                 </span>
               </div>
@@ -1224,7 +1224,7 @@ export const CompanyProfileSection: React.FC<CompanyProfileSectionProps> = ({ on
                 }}
                 onTouchStart={romarinSwipe.onTouchStart}
                 onTouchEnd={romarinSwipe.onTouchEnd}
-                className="swipe-deck touch-card relative aspect-[4/3] rounded-[6px] overflow-hidden bg-[var(--tone-0)] shadow-lg ring-1 ring-white/10 group-hover/prof:ring-[#b81d33]/80 active:ring-[#dc2626] group-hover/prof:-translate-y-1.5 group-active/prof:-translate-y-1.5 transition-[transform,border-color,background-color] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] cursor-pointer text-left"
+                className="swipe-deck touch-card relative aspect-[4/3] rounded-[6px] overflow-hidden bg-[#0e0a09] shadow-lg ring-1 ring-white/10 group-hover/prof:ring-[#b81d33]/80 active:ring-[#dc2626] group-hover/prof:-translate-y-1.5 group-active/prof:-translate-y-1.5 transition-[transform,border-color,background-color] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] cursor-pointer text-left"
                 aria-label={`Open Romarin Arabic Profile — ${romarinCurrent.titleAr}`}
               >
                 <img
@@ -1234,7 +1234,7 @@ export const CompanyProfileSection: React.FC<CompanyProfileSectionProps> = ({ on
                   loading="lazy"
                   decoding="async"
                   referrerPolicy="no-referrer"
-                  className="w-full h-full object-contain bg-[var(--tone-0)] slide-fade-enter"
+                  className="w-full h-full object-contain bg-[#0c0908] slide-fade-enter"
                 />
                 <div className="absolute top-3 inset-x-3 flex items-center justify-between pointer-events-none">
                   <span className="px-3 py-1 rounded-md bg-black/85 border border-white/15 font-body-plex tabular-nums text-[11px] font-bold text-white tracking-wider">
@@ -1251,7 +1251,7 @@ export const CompanyProfileSection: React.FC<CompanyProfileSectionProps> = ({ on
                   النسخة العربية
                 </span>
                 <span className="text-white/40">|</span>
-                <span dir="rtl" className="font-body-plex text-[15px] text-[var(--tone-text-body)]">
+                <span dir="rtl" className="font-body-plex text-[15px] text-[#E9DEDE]">
                   {romarinCurrent.titleAr}
                 </span>
               </div>
@@ -1268,8 +1268,8 @@ export const CompanyProfileSection: React.FC<CompanyProfileSectionProps> = ({ on
                   onClick={() => setRomarinIdx(idx)}
                   className={`px-3.5 py-2 min-h-[40px] rounded-lg border text-xs font-body-plex transition-[transform,background-color,border-color,color,box-shadow] duration-300 ease-out cursor-pointer inline-flex items-center gap-1.5 whitespace-nowrap shrink-0 ${
                     isActive
-                      ? 'border-[#b81d33] bg-[#68101C]/55 on-accent shadow-[0_0_16px_rgba(184,29,51,0.35)]'
-                      : 'border-white/15 bg-white/[0.03] text-[var(--tone-text-muted)] hover:text-white hover:border-white/40'
+                      ? 'border-[#b81d33] bg-[#68101C]/55 text-white shadow-[0_0_16px_rgba(184,29,51,0.35)]'
+                      : 'border-white/15 bg-white/[0.03] text-[#BDB5B5] hover:text-white hover:border-white/40'
                   }`}
                 >
                   <span className="font-body-plex tabular-nums font-bold text-[11px]">{page.num}</span>
@@ -1295,11 +1295,11 @@ export const CompanyProfileSection: React.FC<CompanyProfileSectionProps> = ({ on
                   'مطعم رومارين للشيف ربيعة'
                 )
               }
-              className="interactive-btn px-5 sm:px-6 py-2.5 min-h-[44px] rounded-full border border-white/55 hover:border-[#b81d33] hover:bg-[#68101C]/45 on-accent/95 cursor-pointer inline-flex flex-wrap items-center justify-center gap-x-2 gap-y-1 font-body-plex text-[14px] sm:text-[14.5px] sm:whitespace-nowrap text-center"
+              className="interactive-btn px-5 sm:px-6 py-2.5 min-h-[44px] rounded-full border border-white/55 hover:border-[#b81d33] hover:bg-[#68101C]/45 text-white/95 cursor-pointer inline-flex flex-wrap items-center justify-center gap-x-2 gap-y-1 font-body-plex text-[14px] sm:text-[14.5px] sm:whitespace-nowrap text-center"
             >
               <span>Browse English Deck</span>
               <span className="text-white/45">|</span>
-              <span dir="rtl" className="text-[var(--tone-text-body)]">تصفح النسخة الإنجليزية</span>
+              <span dir="rtl" className="text-[#E9DEDE]">تصفح النسخة الإنجليزية</span>
               <Maximize2 className="w-3.5 h-3.5 text-white/70" />
             </button>
 
@@ -1316,11 +1316,11 @@ export const CompanyProfileSection: React.FC<CompanyProfileSectionProps> = ({ on
                   'مطعم رومارين للشيف ربيعة'
                 )
               }
-              className="interactive-btn px-5 sm:px-6 py-2.5 min-h-[44px] rounded-full border border-white/55 hover:border-[#b81d33] hover:bg-[#68101C]/45 on-accent/95 cursor-pointer inline-flex flex-wrap items-center justify-center gap-x-2 gap-y-1 font-body-plex text-[14px] sm:text-[14.5px] sm:whitespace-nowrap text-center"
+              className="interactive-btn px-5 sm:px-6 py-2.5 min-h-[44px] rounded-full border border-white/55 hover:border-[#b81d33] hover:bg-[#68101C]/45 text-white/95 cursor-pointer inline-flex flex-wrap items-center justify-center gap-x-2 gap-y-1 font-body-plex text-[14px] sm:text-[14.5px] sm:whitespace-nowrap text-center"
             >
               <span>Browse Arabic Deck</span>
               <span className="text-white/45">|</span>
-              <span dir="rtl" className="text-[var(--tone-text-body)]">تصفح النسخة العربية</span>
+              <span dir="rtl" className="text-[#E9DEDE]">تصفح النسخة العربية</span>
               <Maximize2 className="w-3.5 h-3.5 text-white/70" />
             </button>
           </div>
@@ -1345,7 +1345,7 @@ export const CompanyProfileSection: React.FC<CompanyProfileSectionProps> = ({ on
                   dir="rtl"
                   style={{
                     fontSize: 'clamp(22px, calc(3.1 * var(--vw, 1vw)), 44px)',
-                    textShadow: 'var(--text-shadow-md)',
+                    textShadow: '0 8px 20px rgba(0, 0, 0, 0.9)',
                   }}
                   className="font-amiri font-bold text-white leading-none text-center -mt-[0.30em] sm:-mt-[0.38em]"
                 >
@@ -1359,16 +1359,16 @@ export const CompanyProfileSection: React.FC<CompanyProfileSectionProps> = ({ on
                 <div className="flex flex-wrap items-baseline gap-1.5 text-[16px]">
                   <span className="font-body-plex font-bold text-white">The project</span>
                   <span className="text-white/40">|</span>
-                  <span dir="rtl" className="font-body-plex font-normal text-[var(--tone-text-muted)]">
+                  <span dir="rtl" className="font-body-plex font-normal text-[#BDB5B5]">
                     المشروع
                   </span>
                 </div>
-                <p className="font-body-plex text-[16px] text-[var(--tone-text)] leading-[1.6] text-left">
+                <p className="font-body-plex text-[16px] text-[#F5F2F1] leading-[1.6] text-left">
                   A Sudanese humanitarian and entrepreneurship podcast spotlighting resilient business builders and supporting emerging small projects.
                 </p>
                 <p
                   dir="rtl"
-                  className="font-body-plex text-[16px] text-[var(--tone-text-body)] leading-[1.7] text-right"
+                  className="font-body-plex text-[16px] text-[#E9DEDE] leading-[1.7] text-right"
                 >
                   مبادرة إعلامية وإنسانية سودانية تنقل قصص الصمود والنجاح في ريادة الأعمال وتدعم المشاريع الصغيرة والناشئة.
                 </p>
@@ -1378,16 +1378,16 @@ export const CompanyProfileSection: React.FC<CompanyProfileSectionProps> = ({ on
                 <div className="flex flex-wrap items-baseline gap-1.5 text-[16px]">
                   <span className="font-body-plex font-bold text-white">My role</span>
                   <span className="text-white/40">|</span>
-                  <span dir="rtl" className="font-body-plex font-normal text-[var(--tone-text-muted)]">
+                  <span dir="rtl" className="font-body-plex font-normal text-[#BDB5B5]">
                     دوري
                   </span>
                 </div>
-                <p className="font-body-plex text-[16px] text-[var(--tone-text)] leading-[1.6] text-left">
+                <p className="font-body-plex text-[16px] text-[#F5F2F1] leading-[1.6] text-left">
                   Crafted the 9-slide Arabic pitch deck—defining brand voice, two-phase roadmap, and financial/in-kind/media sponsorship packages.
                 </p>
                 <p
                   dir="rtl"
-                  className="font-body-plex text-[16px] text-[var(--tone-text-body)] leading-[1.7] text-right"
+                  className="font-body-plex text-[16px] text-[#E9DEDE] leading-[1.7] text-right"
                 >
                   كتابة الملف التعريفي والرعائي الكامل في 9 شرائح، وصياغة الرؤية والقيم ومرحلتي الدعم وباقات الرعاية المالية والعينية والإعلامية.
                 </p>
@@ -1396,25 +1396,25 @@ export const CompanyProfileSection: React.FC<CompanyProfileSectionProps> = ({ on
           </div>
 
           <div className="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3 sm:gap-4 mb-5">
-            <p className="font-body-plex text-[16px] sm:text-[15px] text-[var(--tone-text)] leading-[1.55] text-center sm:text-left">
+            <p className="font-body-plex text-[16px] sm:text-[15px] text-[#F5F2F1] leading-[1.55] text-center sm:text-left">
               Browse all 9 sponsorship deck slides or click to zoom <span className="text-white/45">|</span>{' '}
-              <span className="text-[var(--tone-text-body)]">تصفح شرائح البودكاست التسع أو اضغط للتكبير</span>
+              <span className="text-[#E9DEDE]">تصفح شرائح البودكاست التسع أو اضغط للتكبير</span>
             </p>
 
             <div className="flex items-center gap-2 shrink-0">
               <button
                 type="button"
                 onClick={() => setHayamIdx((prev) => (prev - 1 + HAYAM_PAGES.length) % HAYAM_PAGES.length)}
-                className="w-11 h-11 sm:w-9 sm:h-9 rounded-full border border-white/25 hover:border-[#b81d33] hover:bg-[#68101C]/45 flex items-center justify-center on-accent transition-colors duration-300 ease-out cursor-pointer"
+                className="w-11 h-11 sm:w-9 sm:h-9 rounded-full border border-white/25 hover:border-[#b81d33] hover:bg-[#68101C]/45 flex items-center justify-center text-white transition-colors duration-300 ease-out cursor-pointer"
                 aria-label="Previous Hayam slide"
               >
                 <ChevronLeft className="w-4 h-4" />
               </button>
 
               <div className="px-4 py-1.5 rounded-lg border border-white/15 bg-black/50 text-xs font-body-plex tabular-nums text-white/95 flex items-center gap-2">
-                <span className="text-[var(--tone-red-accent)] font-bold">{hayamCurrent.num}</span>
+                <span className="text-[#ef4444] font-bold">{hayamCurrent.num}</span>
                 <span className="text-white/40">/</span>
-                <span className="text-[var(--tone-text-muted)]">09</span>
+                <span className="text-[#BDB5B5]">09</span>
                 <span className="text-white/40">•</span>
                 <span className="text-white/95">{hayamCurrent.labelEn}</span>
               </div>
@@ -1422,7 +1422,7 @@ export const CompanyProfileSection: React.FC<CompanyProfileSectionProps> = ({ on
               <button
                 type="button"
                 onClick={() => setHayamIdx((prev) => (prev + 1) % HAYAM_PAGES.length)}
-                className="w-11 h-11 sm:w-9 sm:h-9 rounded-full border border-white/25 hover:border-[#b81d33] hover:bg-[#68101C]/45 flex items-center justify-center on-accent transition-colors duration-300 ease-out cursor-pointer"
+                className="w-11 h-11 sm:w-9 sm:h-9 rounded-full border border-white/25 hover:border-[#b81d33] hover:bg-[#68101C]/45 flex items-center justify-center text-white transition-colors duration-300 ease-out cursor-pointer"
                 aria-label="Next Hayam slide"
               >
                 <ChevronRight className="w-4 h-4" />
@@ -1446,7 +1446,7 @@ export const CompanyProfileSection: React.FC<CompanyProfileSectionProps> = ({ on
                 }}
                 onTouchStart={hayamSwipe.onTouchStart}
                 onTouchEnd={hayamSwipe.onTouchEnd}
-                className="swipe-deck touch-card w-full aspect-video rounded-[8px] overflow-hidden bg-[var(--tone-0)] shadow-lg ring-1 ring-white/12 group-hover/deck:ring-[#b81d33]/80 active:ring-[#dc2626] group-hover/deck:-translate-y-1.5 group-active/deck:-translate-y-1.5 transition-[transform,border-color,background-color] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] cursor-pointer relative flex items-center justify-center"
+                className="swipe-deck touch-card w-full aspect-video rounded-[8px] overflow-hidden bg-[#0e0a09] shadow-lg ring-1 ring-white/12 group-hover/deck:ring-[#b81d33]/80 active:ring-[#dc2626] group-hover/deck:-translate-y-1.5 group-active/deck:-translate-y-1.5 transition-[transform,border-color,background-color] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] cursor-pointer relative flex items-center justify-center"
                 aria-label={`Zoom ${hayamCurrent.titleEn}`}
               >
                 <img
@@ -1456,7 +1456,7 @@ export const CompanyProfileSection: React.FC<CompanyProfileSectionProps> = ({ on
                   loading="lazy"
                   decoding="async"
                   referrerPolicy="no-referrer"
-                  className="w-full h-full object-contain bg-[var(--tone-0)] slide-fade-enter"
+                  className="w-full h-full object-contain bg-[#0c0908] slide-fade-enter"
                 />
                 <div className="absolute top-3 inset-x-3 flex items-center justify-between pointer-events-none">
                   <span className="px-3 py-1 rounded-md bg-black/85 border border-white/15 font-body-plex tabular-nums text-[11px] font-bold text-white tracking-wider">
@@ -1474,13 +1474,13 @@ export const CompanyProfileSection: React.FC<CompanyProfileSectionProps> = ({ on
                 <p className="font-displayEn text-[20px] sm:text-[22px] text-white tracking-wide leading-none">
                   {hayamCurrent.num}. {hayamCurrent.titleEn}
                 </p>
-                <p className="font-body-plex text-[16px] sm:text-[15px] text-[var(--tone-text-body)] leading-[1.6]">{hayamCurrent.copyEn}</p>
+                <p className="font-body-plex text-[16px] sm:text-[15px] text-[#E9DEDE] leading-[1.6]">{hayamCurrent.copyEn}</p>
               </div>
               <div dir="rtl" className="space-y-1 text-right">
                 <p className="font-body-plex font-bold text-[17px] text-white leading-snug">
                   {hayamCurrent.titleAr}
                 </p>
-                <p className="font-body-plex text-[16px] sm:text-[15px] text-[var(--tone-text-body)] leading-[1.7]">{hayamCurrent.copyAr}</p>
+                <p className="font-body-plex text-[16px] sm:text-[15px] text-[#E9DEDE] leading-[1.7]">{hayamCurrent.copyAr}</p>
               </div>
             </div>
 
@@ -1494,8 +1494,8 @@ export const CompanyProfileSection: React.FC<CompanyProfileSectionProps> = ({ on
                     onClick={() => setHayamIdx(idx)}
                     className={`px-3.5 py-2 min-h-[40px] rounded-lg border text-xs font-body-plex transition-[transform,background-color,border-color,color,box-shadow] duration-300 ease-out cursor-pointer inline-flex items-center gap-1.5 whitespace-nowrap shrink-0 ${
                       isActive
-                        ? 'border-[#b81d33] bg-[#68101C]/55 on-accent shadow-[0_0_16px_rgba(184,29,51,0.35)]'
-                        : 'border-white/15 bg-white/[0.03] text-[var(--tone-text-muted)] hover:text-white hover:border-white/40'
+                        ? 'border-[#b81d33] bg-[#68101C]/55 text-white shadow-[0_0_16px_rgba(184,29,51,0.35)]'
+                        : 'border-white/15 bg-white/[0.03] text-[#BDB5B5] hover:text-white hover:border-white/40'
                     }`}
                   >
                     <span className="font-body-plex tabular-nums font-bold text-[11px]">{page.num}</span>
@@ -1520,11 +1520,11 @@ export const CompanyProfileSection: React.FC<CompanyProfileSectionProps> = ({ on
                   hayamIdx
                 )
               }
-              className="interactive-btn px-5 sm:px-6 py-2.5 min-h-[44px] rounded-full border border-white/55 hover:border-[#b81d33] hover:bg-[#68101C]/45 on-accent/95 cursor-pointer inline-flex flex-wrap items-center justify-center gap-x-2 gap-y-1 font-body-plex text-[14px] sm:text-[14.5px] sm:whitespace-nowrap text-center"
+              className="interactive-btn px-5 sm:px-6 py-2.5 min-h-[44px] rounded-full border border-white/55 hover:border-[#b81d33] hover:bg-[#68101C]/45 text-white/95 cursor-pointer inline-flex flex-wrap items-center justify-center gap-x-2 gap-y-1 font-body-plex text-[14px] sm:text-[14.5px] sm:whitespace-nowrap text-center"
             >
               <span>Browse Full Deck (9 Slides)</span>
               <span className="text-white/45">|</span>
-              <span dir="rtl" className="text-[var(--tone-text-body)]">تصفح العرض كاملًا</span>
+              <span dir="rtl" className="text-[#E9DEDE]">تصفح العرض كاملًا</span>
               <Maximize2 className="w-3.5 h-3.5 text-white/70" />
             </button>
           </div>
