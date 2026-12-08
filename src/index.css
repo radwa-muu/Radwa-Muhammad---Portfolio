@@ -40,12 +40,12 @@
   font-weight: 400;
   font-size: clamp(16px, calc(2 * var(--vw, 1vw)), 21px);
   line-height: 1.55;
-  color: var(--tone-text-body);
+  color: #E9DEDE;
 }
 
 /* Heading14: Bebas Neue, Regular (400), 140px on desktop, Linear white-to-translucent gradient */
 .text-heading-linear {
-  background: linear-gradient(180deg, var(--wordmark-a) 0%, var(--wordmark-b) 42%, var(--wordmark-c) 100%);
+  background: linear-gradient(180deg, #FFFFFF 0%, #F5F2F1 42%, rgba(255, 255, 255, 0.35) 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -66,9 +66,8 @@ h1, h2, h3, h4 {
 
 html,
 body {
-  background-color: var(--tone-0);
-  color: var(--tone-text);
-  transition: background-color 0.45s ease, color 0.45s ease;
+  background-color: #070204;
+  color: #F5F2F1;
   overflow-x: clip;
   font-family: 'IBM Plex Sans', 'IBM Plex Sans Arabic', sans-serif;
   -webkit-text-size-adjust: 100%;
@@ -125,11 +124,11 @@ main > footer {
 
 /* Unified seamless cinematic canvas base with static atmospheric glow (zero fixed-layer overhead) */
 .bg-cinema-unified {
-  background-color: var(--canvas-bg);
+  background-color: #070204;
   background-image:
-    radial-gradient(620px circle at 12% 16%, var(--canvas-g1), transparent 72%),
-    radial-gradient(620px circle at 88% 58%, var(--canvas-g2), transparent 74%),
-    radial-gradient(560px circle at 20% 88%, var(--canvas-g3), transparent 74%);
+    radial-gradient(620px circle at 12% 16%, rgba(104, 16, 28, 0.2), transparent 72%),
+    radial-gradient(620px circle at 88% 58%, rgba(88, 12, 24, 0.16), transparent 74%),
+    radial-gradient(560px circle at 20% 88%, rgba(104, 16, 28, 0.16), transparent 74%);
 }
 
 /* Hero initial staggered silky entrance */
@@ -276,8 +275,8 @@ main > footer {
 }
 .interactive-btn:active {
   transform: translate3d(0, -2px, 0) scale(0.96);
-  border-color: var(--btn-active-border);
-  background-color: var(--btn-active-bg);
+  border-color: rgba(220, 38, 64, 0.85);
+  background-color: rgba(138, 21, 38, 0.45);
 }
 
 /* Subtle interactive text/info panel highlight */
@@ -287,23 +286,23 @@ main > footer {
 .interactive-panel:hover,
 .interactive-panel:active {
   transform: translate3d(0, -2px, 0);
-  border-color: var(--panel-hover-border);
-  background-color: var(--panel-hover-bg);
+  border-color: rgba(184, 29, 51, 0.65);
+  background-color: rgba(138, 21, 38, 0.08);
 }
 
 /* Luxury card styles: GPU-composited smooth upward lift on hover + gentle tap lift & crimson border on mobile */
 .card-luxury {
-  background: linear-gradient(180deg, var(--card-g1) 0%, var(--card-g2) 100%);
-  border: 1px solid var(--card-border);
+  background: linear-gradient(180deg, rgba(24, 6, 11, 0.88) 0%, rgba(12, 3, 6, 0.94) 100%);
+  border: 1px solid rgba(138, 21, 38, 0.28);
   transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.32s ease;
 }
 .card-luxury:hover {
   transform: translate3d(0, -5px, 0);
-  border-color: var(--card-border-hover);
+  border-color: rgba(184, 29, 51, 0.65);
 }
 .card-luxury:active {
   transform: translate3d(0, -4px, 0) scale(0.985);
-  border-color: var(--card-border-hover);
+  border-color: rgba(220, 38, 64, 0.9);
 }
 
 /* Shared tactile touch feedback for cards, service nodes, client logos, video frames, contact tiles */
@@ -328,13 +327,13 @@ main > footer {
 
 /* Lightweight opaque glass pill nav (no costly backdrop-filter re-blur on scroll) */
 .glass-nav {
-  background: var(--nav-bg);
-  border: 1px solid var(--nav-border);
+  background: rgba(16, 4, 7, 0.94);
+  border: 1px solid rgba(104, 16, 28, 0.45);
   transition: border-color 0.32s ease;
 }
 
 .glass-nav:hover {
-  border-color: var(--nav-border-hover);
+  border-color: rgba(184, 29, 51, 0.65);
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -365,262 +364,12 @@ main > footer {
   width: 6px;
 }
 ::-webkit-scrollbar-track {
-  background: var(--tone-0);
+  background: #090708;
 }
 ::-webkit-scrollbar-thumb {
-  background: var(--scroll-thumb);
+  background: #2b0810;
   border-radius: 3px;
 }
 ::-webkit-scrollbar-thumb:hover {
   background: #68101C;
-}
-
-/* ------------------------------------------------------------------
-   Theme tokens: dark is the default brand look, light is warm paper.
-   Every neutral resolves through these, so both themes stay in sync
-   and the burgundy / red identity never changes.
------------------------------------------------------------------- */
-:root {
-  --tone-0: #070204;
-  --tone-1: #140509;
-  --tone-2: #1c1917;
-  --tone-3: #2a2a2a;
-  --tone-text: #f5f2f1;
-  --tone-text-body: #e9dede;
-  --tone-text-muted: #bdb5b5;
-  --tone-text-faint: #9c9393;
-  --tone-red-soft: #fca5a5;
-  --tone-red-soft2: #e86677;
-  --tone-red-soft3: #f87171;
-  --tone-red-accent: #ef4444;
-  --tone-plate: #d9d9d9;
-
-  --wordmark-a: #ffffff;
-  --wordmark-b: #f5f2f1;
-  --wordmark-c: rgba(255, 255, 255, 0.35);
-
-  --canvas-bg: #070204;
-  --canvas-g1: rgba(104, 16, 28, 0.2);
-  --canvas-g2: rgba(88, 12, 24, 0.16);
-  --canvas-g3: rgba(104, 16, 28, 0.16);
-
-  --glow-1: rgba(184, 24, 48, 0.22);
-  --glow-2: rgba(104, 16, 28, 0.09);
-
-  --btn-active-border: rgba(220, 38, 64, 0.85);
-  --btn-active-bg: rgba(138, 21, 38, 0.45);
-  --panel-hover-border: rgba(184, 29, 51, 0.65);
-  --panel-hover-bg: rgba(138, 21, 38, 0.08);
-
-  --card-g1: rgba(24, 6, 11, 0.88);
-  --card-g2: rgba(12, 3, 6, 0.94);
-  --card-border: rgba(138, 21, 38, 0.28);
-  --card-border-hover: rgba(184, 29, 51, 0.65);
-  --card-shadow: none;
-
-  --nav-bg: rgba(16, 4, 7, 0.94);
-  --nav-border: rgba(104, 16, 28, 0.45);
-  --nav-border-hover: rgba(184, 29, 51, 0.65);
-  --nav-shadow: none;
-
-  --scroll-thumb: #2b0810;
-
-  --text-shadow-hero: 0 10px 26px rgba(0, 0, 0, 0.88);
-  --text-shadow-lg: 0 10px 24px rgba(0, 0, 0, 0.9);
-  --text-shadow-md: 0 8px 20px rgba(0, 0, 0, 0.9);
-
-  color-scheme: dark;
-}
-
-html[data-theme="light"] {
-  /* Tailwind neutral utilities flip here: text-white -> ink, bg-black -> paper */
-  --color-white: #2a1418;
-  --color-black: #fffcf6;
-
-  --tone-0: #f6eee3;
-  --tone-1: #fffcf6;
-  --tone-2: #fffdf9;
-  --tone-3: #e3d2c0;
-  --tone-text: #2a1418;
-  --tone-text-body: #3b2427;
-  --tone-text-muted: #54403d;
-  --tone-text-faint: #6f5b58;
-  --tone-red-soft: #a3162b;
-  --tone-red-soft2: #a81b2e;
-  --tone-red-soft3: #b02234;
-  --tone-red-accent: #b02234;
-  --tone-plate: #efe3d5;
-
-  --wordmark-a: #3a0f18;
-  --wordmark-b: #68101c;
-  --wordmark-c: rgba(104, 16, 28, 0.5);
-
-  --canvas-bg: #f6eee3;
-  --canvas-g1: rgba(184, 29, 51, 0.07);
-  --canvas-g2: rgba(104, 16, 28, 0.05);
-  --canvas-g3: rgba(104, 16, 28, 0.05);
-
-  --glow-1: rgba(184, 24, 48, 0.14);
-  --glow-2: rgba(104, 16, 28, 0.06);
-
-  --btn-active-border: rgba(184, 29, 51, 0.85);
-  --btn-active-bg: rgba(104, 16, 28, 0.08);
-  --panel-hover-border: rgba(184, 29, 51, 0.5);
-  --panel-hover-bg: rgba(104, 16, 28, 0.05);
-
-  --card-g1: rgba(255, 253, 248, 0.97);
-  --card-g2: rgba(255, 249, 241, 0.99);
-  --card-border: rgba(104, 16, 28, 0.16);
-  --card-border-hover: rgba(184, 29, 51, 0.45);
-  --card-shadow: 0 12px 30px -18px rgba(104, 16, 28, 0.45);
-
-  --nav-bg: rgba(255, 252, 246, 0.975);
-  --nav-border: rgba(104, 16, 28, 0.18);
-  --nav-border-hover: rgba(184, 29, 51, 0.45);
-  --nav-shadow: 0 10px 30px -18px rgba(104, 16, 28, 0.5);
-
-  --scroll-thumb: #d8c3af;
-
-  --text-shadow-hero: 0 8px 22px rgba(104, 16, 28, 0.1);
-  --text-shadow-lg: 0 8px 22px rgba(104, 16, 28, 0.1);
-  --text-shadow-md: 0 6px 16px rgba(104, 16, 28, 0.08);
-
-  color-scheme: light;
-}
-
-html[data-theme="light"] .card-luxury {
-  box-shadow: var(--card-shadow);
-}
-
-html[data-theme="light"] .glass-nav {
-  box-shadow: var(--nav-shadow);
-}
-
-/* Project artwork is dark by nature; a warm hairline keeps it seated on paper */
-html[data-theme="light"] .card-luxury img,
-html[data-theme="light"] .touch-card img {
-  box-shadow: 0 0 0 1px rgba(104, 16, 28, 0.1);
-}
-
-/* Theme switch control */
-.theme-toggle {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 36px;
-  height: 36px;
-  border-radius: 999px;
-  border: 1px solid var(--nav-border);
-  background: transparent;
-  color: var(--tone-text-body);
-  cursor: pointer;
-  transition: background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease, transform 0.2s ease;
-}
-
-.theme-toggle:hover {
-  border-color: var(--nav-border-hover);
-  color: var(--tone-text);
-  background: var(--panel-hover-bg);
-}
-
-.theme-toggle:active {
-  transform: scale(0.94);
-}
-
-.theme-toggle:focus-visible {
-  outline: 2px solid var(--tone-red-soft);
-  outline-offset: 2px;
-}
-
-@media (min-width: 640px) {
-  .theme-toggle {
-    width: 40px;
-    height: 40px;
-  }
-}
-
-/* Text that sits on a burgundy/red fill stays warm white in both themes */
-.on-accent {
-  color: #fff7f1;
-}
-
-.hover-on-accent:hover {
-  color: #fff7f1;
-}
-
-/* Translucent burgundy washes stay washes on paper, so their labels switch to
-   deep ink instead of the warm white used on solid burgundy fills. */
-html[data-theme="light"] [class*="bg-[#68101C]/2"],
-html[data-theme="light"] [class*="bg-[#68101C]/2"] *,
-html[data-theme="light"] [class*="bg-[#68101C]/3"],
-html[data-theme="light"] [class*="bg-[#68101C]/3"] *,
-html[data-theme="light"] [class*="bg-[#68101C]/4"],
-html[data-theme="light"] [class*="bg-[#68101C]/4"] *,
-html[data-theme="light"] [class*="bg-[#68101C]/5"],
-html[data-theme="light"] [class*="bg-[#68101C]/5"] *,
-html[data-theme="light"] [class*="bg-[#8A1526]/2"],
-html[data-theme="light"] [class*="bg-[#8A1526]/2"] *,
-html[data-theme="light"] [class*="bg-[#8A1526]/3"],
-html[data-theme="light"] [class*="bg-[#8A1526]/3"] * {
-  color: #2a050b;
-}
-
-/* Theme switch control */
-.theme-toggle {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 36px;
-  height: 36px;
-  border-radius: 999px;
-  border: 1px solid var(--nav-border);
-  background: transparent;
-  color: var(--tone-text-body);
-  cursor: pointer;
-  transition: background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease, transform 0.2s ease;
-}
-
-.theme-toggle:hover {
-  border-color: var(--nav-border-hover);
-  color: var(--tone-text);
-  background: var(--panel-hover-bg);
-}
-
-.theme-toggle:active {
-  transform: scale(0.94);
-}
-
-.theme-toggle:focus-visible {
-  outline: 2px solid var(--tone-red-soft);
-  outline-offset: 2px;
-}
-
-@media (min-width: 640px) {
-  .theme-toggle {
-    width: 40px;
-    height: 40px;
-  }
-}
-
-/* Text that sits on a burgundy/red fill stays warm white in both themes */
-.on-accent {
-  color: #fff7f1;
-}
-
-.hover-on-accent:hover {
-  color: #fff7f1;
-}
-
-/* Translucent burgundy washes stay washes on paper, so their labels switch to
-   deep ink instead of the warm white used on solid burgundy fills. */
-html[data-theme="light"] [class*="bg-[#68101C]/"],
-html[data-theme="light"] [class*="bg-[#68101C]/"] *,
-html[data-theme="light"] [class*="bg-[#8A1526]/"],
-html[data-theme="light"] [class*="bg-[#8A1526]/"] * {
-  color: #2a050b;
-}
-
-/* The mobile drawer sits over the hero wordmark; on paper it reads as a solid sheet */
-html[data-theme="light"] #mobile-nav-drawer {
-  background-color: #fffcf6;
 }
