@@ -183,7 +183,7 @@ const PortfolioContent: React.FC = () => {
   }, []);
 
   return (
-    <div className="min-h-screen w-full bg-cinema-unified text-[var(--tone-text)] relative overflow-x-clip selection:bg-[#dc2626] selection:text-white">
+    <div className="min-h-screen w-full bg-cinema-unified text-[#F5F2F1] relative overflow-x-clip selection:bg-[#dc2626] selection:text-white">
       <InteractiveBackground />
 
       {/* Top Floating Glass Pill Navigation */}
@@ -263,7 +263,7 @@ const PortfolioContent: React.FC = () => {
           onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
           aria-label="Back to top | العودة للأعلى"
           title="Back to top | العودة للأعلى"
-          className="hidden xl:inline-flex fixed bottom-6 right-5 z-40 w-11 h-11 rounded-full bg-[var(--tone-0)]/95 hover:bg-[#68101C] text-[var(--tone-text)] hover-on-accent border border-[#8A1526]/65 shadow-xl items-center justify-center transition-[background-color,border-color,transform] duration-200 active:scale-95 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+          className="hidden xl:inline-flex fixed bottom-6 right-5 z-40 w-11 h-11 rounded-full bg-[#160409]/95 hover:bg-[#68101C] text-[#F5F2F1] hover:text-white border border-[#8A1526]/65 shadow-xl items-center justify-center transition-[background-color,border-color,transform] duration-200 active:scale-95 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
         >
           <ArrowUp className="w-5 h-5" />
         </button>
