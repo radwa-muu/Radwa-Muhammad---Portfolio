@@ -4,7 +4,6 @@ import { scrollToSectionId } from '../hooks/useDesktopScale';
 import { useScrollProgressAndActiveSection } from '../hooks/useScrollAnimations';
 import { usePortfolio } from '../context/PortfolioContext';
 import { SocialLinkItem } from '../utils/portfolioData';
-import { ThemeToggle } from './ThemeToggle';
 
 interface NavbarProps {
   onOpenInquiry?: (defaultService?: string) => void;
@@ -238,8 +237,8 @@ export const Navbar: React.FC<NavbarProps> = ({ showBackToTop = false }) => {
                   title={soc.labelEn}
                   className={
                     isWhatsApp
-                      ? 'w-9 h-9 rounded-full inline-flex items-center justify-center bg-[#dc2626] hover:bg-[#b91c1c] on-accent border border-[var(--tone-red-accent)]/60 shadow-md active:scale-95 transition-[background-color,transform] duration-200 focus-visible:outline-2 focus-visible:outline-white mr-0.5'
-                      : 'w-8 h-8 sm:w-9 sm:h-9 rounded-full inline-flex items-center justify-center text-[var(--tone-text-body)]/85 hover:text-white hover:bg-white/[0.08] active:scale-95 transition-[background-color,color,transform] duration-200 focus-visible:outline-2 focus-visible:outline-white'
+                      ? 'w-9 h-9 rounded-full inline-flex items-center justify-center bg-[#dc2626] hover:bg-[#b91c1c] text-white border border-[#ef4444]/60 shadow-md active:scale-95 transition-[background-color,transform] duration-200 focus-visible:outline-2 focus-visible:outline-white mr-0.5'
+                      : 'w-8 h-8 sm:w-9 sm:h-9 rounded-full inline-flex items-center justify-center text-[#E9DEDE]/85 hover:text-white hover:bg-white/[0.08] active:scale-95 transition-[background-color,color,transform] duration-200 focus-visible:outline-2 focus-visible:outline-white'
                   }
                 >
                   <HeaderSocialIcon platform={soc.platform} />
@@ -251,7 +250,7 @@ export const Navbar: React.FC<NavbarProps> = ({ showBackToTop = false }) => {
           {/* Desktop Navigation Links - Centered Inline */}
           <nav
             aria-label="Main Navigation"
-            className="hidden xl:flex items-center justify-center gap-7 text-[var(--tone-text-body)] justify-self-center"
+            className="hidden xl:flex items-center justify-center gap-7 text-[#E9DEDE] justify-self-center"
           >
             {desktopPrimaryBeforeWork.map((link) => (
               <a
@@ -262,7 +261,7 @@ export const Navbar: React.FC<NavbarProps> = ({ showBackToTop = false }) => {
                 onClick={(e) => handleNavClick(e, link.href)}
                 className="relative flex items-center group py-1.5 text-center whitespace-nowrap shrink-0 active:scale-95 transition-transform duration-300 ease-out focus-visible:outline-2 focus-visible:outline-white rounded"
               >
-                <span className="text-[11px] font-body-plex font-semibold tracking-[0.05em] transition-colors duration-300 whitespace-nowrap text-[var(--tone-text-body)]/90 group-hover:text-white group-active:text-white group-data-[active=true]:text-white">
+                <span className="text-[11px] font-body-plex font-semibold tracking-[0.05em] transition-colors duration-300 whitespace-nowrap text-[#E9DEDE]/90 group-hover:text-white group-active:text-white group-data-[active=true]:text-white">
                   {link.en}
                 </span>
                 <span
@@ -303,7 +302,7 @@ export const Navbar: React.FC<NavbarProps> = ({ showBackToTop = false }) => {
                   onKeyDown={handleWorkTriggerKeyDown}
                   className="relative flex items-center group py-1.5 text-center whitespace-nowrap shrink-0 active:scale-95 transition-transform duration-300 ease-out focus-visible:outline-2 focus-visible:outline-white rounded"
                 >
-                  <span className="text-[11px] font-body-plex font-semibold tracking-[0.05em] transition-colors duration-300 whitespace-nowrap text-[var(--tone-text-body)]/90 group-hover:text-white group-active:text-white group-data-[active=true]:text-white">
+                  <span className="text-[11px] font-body-plex font-semibold tracking-[0.05em] transition-colors duration-300 whitespace-nowrap text-[#E9DEDE]/90 group-hover:text-white group-active:text-white group-data-[active=true]:text-white">
                     WORK
                   </span>
                   <span
@@ -353,11 +352,11 @@ export const Navbar: React.FC<NavbarProps> = ({ showBackToTop = false }) => {
                     setWorkMenuOpen((prev) => !prev);
                   }}
                   onKeyDown={handleWorkTriggerKeyDown}
-                  className="p-1 rounded text-[var(--tone-text-body)]/80 hover:text-[var(--tone-red-soft)] transition-colors duration-200 cursor-pointer focus-visible:outline-2 focus-visible:outline-white"
+                  className="p-1 rounded text-[#E9DEDE]/80 hover:text-[#fca5a5] transition-colors duration-200 cursor-pointer focus-visible:outline-2 focus-visible:outline-white"
                 >
                   <ChevronDown
                     className={`w-3.5 h-3.5 transition-transform duration-200 ${
-                      workMenuOpen ? 'rotate-180 text-[var(--tone-red-soft)]' : ''
+                      workMenuOpen ? 'rotate-180 text-[#fca5a5]' : ''
                     }`}
                     aria-hidden="true"
                   />
@@ -374,7 +373,7 @@ export const Navbar: React.FC<NavbarProps> = ({ showBackToTop = false }) => {
                     : 'opacity-0 -translate-y-1 pointer-events-none invisible'
                 }`}
               >
-                <div className="min-w-[216px] rounded-2xl bg-[var(--tone-0)]/96 backdrop-blur-xl border border-[#8A1526]/55 shadow-[0_20px_50px_rgba(0,0,0,0.82),0_0_24px_rgba(138,21,38,0.24)] p-2 flex flex-col gap-0.5">
+                <div className="min-w-[216px] rounded-2xl bg-[#140509]/96 backdrop-blur-xl border border-[#8A1526]/55 shadow-[0_20px_50px_rgba(0,0,0,0.82),0_0_24px_rgba(138,21,38,0.24)] p-2 flex flex-col gap-0.5">
                   {workDropdownLinks.map((subLink, idx) => (
                     <a
                       key={subLink.href}
@@ -387,12 +386,12 @@ export const Navbar: React.FC<NavbarProps> = ({ showBackToTop = false }) => {
                       tabIndex={workMenuOpen ? 0 : -1}
                       onClick={(e) => handleNavClick(e, subLink.href)}
                       onKeyDown={(e) => handleWorkItemKeyDown(e, idx)}
-                      className="group/item px-3.5 py-2.5 rounded-xl flex items-center justify-between gap-3 text-[11px] font-body-plex font-semibold tracking-[0.06em] uppercase text-[var(--tone-text-body)] hover:text-white hover:bg-[#68101C]/50 border border-transparent hover:border-[#8A1526]/60 data-[active=true]:bg-[#68101C]/65 data-[active=true]:border-[#dc2626]/65 data-[active=true]:text-white transition-[background-color,border-color,color] duration-200 whitespace-nowrap focus-visible:outline-2 focus-visible:outline-white"
+                      className="group/item px-3.5 py-2.5 rounded-xl flex items-center justify-between gap-3 text-[11px] font-body-plex font-semibold tracking-[0.06em] uppercase text-[#E9DEDE] hover:text-white hover:bg-[#68101C]/50 border border-transparent hover:border-[#8A1526]/60 data-[active=true]:bg-[#68101C]/65 data-[active=true]:border-[#dc2626]/65 data-[active=true]:text-white transition-[background-color,border-color,color] duration-200 whitespace-nowrap focus-visible:outline-2 focus-visible:outline-white"
                     >
                       <span>{subLink.en}</span>
                       <span
                         aria-hidden="true"
-                        className="w-1.5 h-1.5 rounded-full bg-[var(--tone-red-soft2)]/45 group-hover/item:bg-[var(--tone-red-soft)] group-data-[active=true]/item:bg-[var(--tone-red-accent)] transition-colors duration-200 shrink-0"
+                        className="w-1.5 h-1.5 rounded-full bg-[#E86677]/45 group-hover/item:bg-[#fca5a5] group-data-[active=true]/item:bg-[#ef4444] transition-colors duration-200 shrink-0"
                       />
                     </a>
                   ))}
@@ -408,7 +407,7 @@ export const Navbar: React.FC<NavbarProps> = ({ showBackToTop = false }) => {
               onClick={(e) => handleNavClick(e, '#contact')}
               className="relative flex items-center group py-1.5 text-center whitespace-nowrap shrink-0 active:scale-95 transition-transform duration-300 ease-out focus-visible:outline-2 focus-visible:outline-white rounded"
             >
-              <span className="text-[11px] font-body-plex font-semibold tracking-[0.05em] transition-colors duration-300 whitespace-nowrap text-[var(--tone-text-body)]/90 group-hover:text-white group-active:text-white group-data-[active=true]:text-white">
+              <span className="text-[11px] font-body-plex font-semibold tracking-[0.05em] transition-colors duration-300 whitespace-nowrap text-[#E9DEDE]/90 group-hover:text-white group-active:text-white group-data-[active=true]:text-white">
                 CONTACT
               </span>
               <span
@@ -419,8 +418,7 @@ export const Navbar: React.FC<NavbarProps> = ({ showBackToTop = false }) => {
           </nav>
 
           {/* Right Action: Hamburger Menu Icon Button (Mobile & Desktop) */}
-          <div className="flex items-center justify-self-end shrink-0 gap-1 sm:gap-1.5">
-            <ThemeToggle />
+          <div className="flex items-center justify-self-end shrink-0">
             <button
               ref={menuButtonRef}
               type="button"
@@ -428,7 +426,7 @@ export const Navbar: React.FC<NavbarProps> = ({ showBackToTop = false }) => {
               aria-expanded={mobileMenuOpen}
               aria-controls="mobile-nav-drawer"
               aria-label={mobileMenuOpen ? 'Close navigation menu | إغلاق القائمة' : 'Open navigation menu | فتح القائمة'}
-              className="w-9 h-9 sm:w-10 sm:h-10 rounded-full inline-flex items-center justify-center text-[var(--tone-text)] hover:text-white hover:bg-white/[0.08] active:scale-95 transition-[background-color,color,transform] duration-200 cursor-pointer focus-visible:outline-2 focus-visible:outline-white"
+              className="w-9 h-9 sm:w-10 sm:h-10 rounded-full inline-flex items-center justify-center text-[#F5F2F1] hover:text-white hover:bg-white/[0.08] active:scale-95 transition-[background-color,color,transform] duration-200 cursor-pointer focus-visible:outline-2 focus-visible:outline-white"
             >
               {mobileMenuOpen ? (
                 <X className="w-4 h-4 sm:w-5 sm:h-5" aria-hidden="true" />
@@ -445,7 +443,7 @@ export const Navbar: React.FC<NavbarProps> = ({ showBackToTop = false }) => {
           >
             <div
               ref={progressBarRef}
-              className="h-full w-full bg-gradient-to-r from-[#8A1526] via-[#dc2626] to-[var(--tone-red-soft3)] origin-left transition-transform duration-100 ease-out"
+              className="h-full w-full bg-gradient-to-r from-[#8A1526] via-[#dc2626] to-[#f87171] origin-left transition-transform duration-100 ease-out"
               style={{ transform: 'scaleX(0)' }}
             />
           </div>
@@ -470,7 +468,7 @@ export const Navbar: React.FC<NavbarProps> = ({ showBackToTop = false }) => {
                   <span className="font-body-plex text-xs font-bold tracking-[0.06em] text-white uppercase">
                     {link.en}
                   </span>
-                  <span dir="rtl" className="font-body-plex text-[15px] text-[var(--tone-text-body)] group-data-[active=true]:text-white">
+                  <span dir="rtl" className="font-body-plex text-[15px] text-[#E9DEDE] group-data-[active=true]:text-white">
                     {link.ar}
                   </span>
                 </a>
@@ -489,7 +487,7 @@ export const Navbar: React.FC<NavbarProps> = ({ showBackToTop = false }) => {
           onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
           aria-label="Back to top | العودة للأعلى"
           title="Back to top | العودة للأعلى"
-          className="inline-flex xl:hidden fixed bottom-[max(1.25rem,env(safe-area-inset-bottom))] right-4 z-40 w-11 h-11 rounded-full bg-[var(--tone-0)]/95 hover:bg-[#68101C] text-[var(--tone-text)] hover-on-accent border border-[#8A1526]/65 shadow-xl items-center justify-center transition-[background-color,border-color,transform] duration-200 active:scale-95 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+          className="inline-flex xl:hidden fixed bottom-[max(1.25rem,env(safe-area-inset-bottom))] right-4 z-40 w-11 h-11 rounded-full bg-[#160409]/95 hover:bg-[#68101C] text-[#F5F2F1] hover:text-white border border-[#8A1526]/65 shadow-xl items-center justify-center transition-[background-color,border-color,transform] duration-200 active:scale-95 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
         >
           <ArrowUp className="w-5 h-5" />
         </button>
