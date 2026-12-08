@@ -105,7 +105,7 @@ export const ContactModal: React.FC<ContactModalProps> = ({
   };
 
   const inputBaseClass =
-    'w-full font-body-plex bg-[#161012] border border-white/12 hover:border-white/25 focus:border-[#b81d33] focus:bg-[#1a1215] focus:ring-2 focus:ring-[#b81d33]/25 rounded-xl px-4 py-3 text-[13.5px] text-white placeholder-[#9C9393]/60 outline-none transition-[border-color,background-color,box-shadow] duration-300 ease-out';
+    'w-full font-body-plex bg-[var(--tone-0)] border border-white/12 hover:border-white/25 focus:border-[#b81d33] focus:bg-[var(--tone-1)] focus:ring-2 focus:ring-[#b81d33]/25 rounded-xl px-4 py-3 text-[13.5px] text-white placeholder-[var(--tone-text-faint)]/60 outline-none transition-[border-color,background-color,box-shadow] duration-300 ease-out';
 
   return (
     <div
@@ -118,7 +118,7 @@ export const ContactModal: React.FC<ContactModalProps> = ({
       aria-modal="true"
       aria-labelledby="contact-modal-title"
     >
-      <div className="relative max-w-lg w-full bg-[#0e090b] rounded-3xl p-6 sm:p-8 border border-white/12 shadow-[0_24px_80px_rgba(0,0,0,0.95),0_0_48px_rgba(104,16,28,0.28)] my-auto max-h-[92dvh] overflow-y-auto modal-panel-enter font-body-plex">
+      <div className="relative max-w-lg w-full bg-[var(--tone-0)] rounded-3xl p-6 sm:p-8 border border-white/12 shadow-[0_24px_80px_rgba(0,0,0,0.95),0_0_48px_rgba(104,16,28,0.28)] my-auto max-h-[92dvh] overflow-y-auto modal-panel-enter font-body-plex">
         {/* Subtle top crimson accent hairline */}
         <div
           aria-hidden="true"
@@ -137,7 +137,7 @@ export const ContactModal: React.FC<ContactModalProps> = ({
 
         {/* Modal Header — unified portfolio typography (Bebas Neue + IBM Plex Sans Arabic) */}
         <div className="mb-5 px-8 text-center">
-          <span className="inline-block font-body-plex text-[11px] font-semibold tracking-wider text-[#ef4444] bg-[#dc2626]/10 px-2.5 py-0.5 rounded border border-[#dc2626]/30 mb-2.5">
+          <span className="inline-block font-body-plex text-[11px] font-semibold tracking-wider text-[var(--tone-red-accent)] bg-[#dc2626]/10 px-2.5 py-0.5 rounded border border-[#dc2626]/30 mb-2.5">
             {isAr ? 'استشارة استراتيجية • CONSULTATION' : 'STRATEGIC CONSULTATION'}
           </span>
 
@@ -152,7 +152,7 @@ export const ContactModal: React.FC<ContactModalProps> = ({
             {isAr ? 'تواصل مع رضوى محمد' : 'Start a Project Inquiry'}
           </h3>
 
-          <p className="font-body-plex text-[13px] text-[#BDB5B5] mt-1.5 leading-relaxed">
+          <p className="font-body-plex text-[13px] text-[var(--tone-text-muted)] mt-1.5 leading-relaxed">
             {isAr
               ? 'أرسل تفاصيل مشروعك أو فكرتك، وسأرد عليك بخطة عمل ملائمة.'
               : 'Share your project vision or target brief, and I will get back with tailored strategy.'}
@@ -162,35 +162,35 @@ export const ContactModal: React.FC<ContactModalProps> = ({
         {/* Direct Email Compact Row */}
         <a
           href={`mailto:${radwaEmail}`}
-          className="group bg-[#161012] hover:bg-[#1b1316] px-4 py-3 rounded-xl border border-white/10 hover:border-[#8A1526]/60 flex items-center justify-between gap-3 mb-5 transition-[background-color,border-color] duration-300 ease-out"
+          className="group bg-[var(--tone-0)] hover:bg-[var(--tone-1)] px-4 py-3 rounded-xl border border-white/10 hover:border-[#8A1526]/60 flex items-center justify-between gap-3 mb-5 transition-[background-color,border-color] duration-300 ease-out"
         >
           <div className="flex items-center gap-3">
-            <div className="w-9 h-9 rounded-lg bg-[#68101C]/25 flex items-center justify-center text-[#ef4444] border border-[#8A1526]/40 shrink-0">
+            <div className="w-9 h-9 rounded-lg bg-[#68101C]/25 flex items-center justify-center text-[var(--tone-red-accent)] border border-[#8A1526]/40 shrink-0">
               <Mail className="w-4 h-4" />
             </div>
             <div className="flex flex-col">
-              <span className="text-[11px] text-[#BDB5B5] font-body-plex">
+              <span className="text-[11px] text-[var(--tone-text-muted)] font-body-plex">
                 {isAr ? 'البريد المباشر' : 'Direct Email'}
               </span>
-              <span dir="ltr" className="text-[13px] font-body-plex font-semibold text-white group-hover:text-[#fca5a5] transition-colors duration-300">
+              <span dir="ltr" className="text-[13px] font-body-plex font-semibold text-white group-hover:text-[var(--tone-red-soft)] transition-colors duration-300">
                 {radwaEmail}
               </span>
             </div>
           </div>
-          <span className="text-[11px] font-body-plex text-[#BDB5B5]/70 group-hover:text-white transition-colors duration-300">
+          <span className="text-[11px] font-body-plex text-[var(--tone-text-muted)] group-hover:text-[var(--tone-text)] transition-colors duration-300">
             {isAr ? 'مراسلة مباشرة' : 'Mail'}
           </span>
         </a>
 
         {submitted ? (
-          <div className="bg-[#121a16] border border-emerald-500/35 p-6 rounded-2xl text-center space-y-3.5 slide-fade-enter font-body-plex">
+          <div className="bg-[var(--tone-1)] border border-emerald-500/35 p-6 rounded-2xl text-center space-y-3.5 slide-fade-enter font-body-plex">
             <div className="w-12 h-12 mx-auto rounded-full bg-emerald-500/15 border border-emerald-500/35 flex items-center justify-center text-emerald-400">
               <CheckCircle2 className="w-6 h-6" />
             </div>
             <h4 className="text-lg font-bold text-white font-body-plex">
               {isAr ? 'تم تجهيز رسالتك بنجاح!' : 'Your inquiry is ready!'}
             </h4>
-            <p className="text-[13px] text-[#BDB5B5] leading-relaxed font-body-plex">
+            <p className="text-[13px] text-[var(--tone-text-muted)] leading-relaxed font-body-plex">
               {isAr
                 ? `شكرًا لتواصلك يا ${formState.name}. اضغط بالأسفل لإرسال التفاصيل مباشرة عبر البريد إلى ${radwaEmail}.`
                 : `Thank you ${formState.name}. Click below to send your brief directly to ${radwaEmail}.`}
@@ -198,7 +198,7 @@ export const ContactModal: React.FC<ContactModalProps> = ({
             <div className="pt-2 flex flex-wrap justify-center gap-3">
               <a
                 href={`mailto:${radwaEmail}?subject=${encodeURIComponent(`مشروع جديد: ${formState.service}`)}&body=${encodeURIComponent(`الاسم: ${formState.name}\nالبريد: ${formState.email}\n\nالتفاصيل:\n${formState.message}`)}`}
-                className="px-5 py-2.5 rounded-full bg-[#b81d33] hover:bg-[#dc2626] text-white text-xs font-body-plex font-semibold transition-colors duration-300 ease-out"
+                className="px-5 py-2.5 rounded-full bg-[#b81d33] hover:bg-[#dc2626] on-accent text-xs font-body-plex font-semibold transition-colors duration-300 ease-out"
               >
                 {isAr ? 'إرسال عبر تطبيق البريد' : 'Open in Mail App'}
               </a>
@@ -214,7 +214,7 @@ export const ContactModal: React.FC<ContactModalProps> = ({
         ) : (
           <form onSubmit={handleSubmit} className="space-y-4 font-body-plex" noValidate>
             <div>
-              <label className="font-body-plex text-[12.5px] font-semibold text-[#E9DEDE] block mb-1.5">
+              <label className="font-body-plex text-[12.5px] font-semibold text-[var(--tone-text-body)] block mb-1.5">
                 {isAr ? 'الاسم أو الشركة *' : 'Your Name / Brand *'}
               </label>
               <input
@@ -230,7 +230,7 @@ export const ContactModal: React.FC<ContactModalProps> = ({
             </div>
 
             <div>
-              <label className="font-body-plex text-[12.5px] font-semibold text-[#E9DEDE] block mb-1.5">
+              <label className="font-body-plex text-[12.5px] font-semibold text-[var(--tone-text-body)] block mb-1.5">
                 {isAr ? 'البريد الإلكتروني *' : 'Email Address *'}
               </label>
               <input
@@ -247,7 +247,7 @@ export const ContactModal: React.FC<ContactModalProps> = ({
             </div>
 
             <div>
-              <label className="font-body-plex text-[12.5px] font-semibold text-[#E9DEDE] block mb-1.5">
+              <label className="font-body-plex text-[12.5px] font-semibold text-[var(--tone-text-body)] block mb-1.5">
                 {isAr ? 'الخدمة المطلوبة' : 'Requested Service'}
               </label>
               <div className="relative">
@@ -257,7 +257,7 @@ export const ContactModal: React.FC<ContactModalProps> = ({
                   className={`${inputBaseClass} appearance-none cursor-pointer ${isAr ? 'pl-10 pr-4' : 'pr-10 pl-4'}`}
                 >
                   {hasCustomServiceOption && (
-                    <option value={formState.service} className="bg-[#120b0d] text-white font-body-plex">
+                    <option value={formState.service} className="bg-[var(--tone-0)] text-white font-body-plex">
                       {formState.service}
                     </option>
                   )}
@@ -265,7 +265,7 @@ export const ContactModal: React.FC<ContactModalProps> = ({
                     <option
                       key={srv.id}
                       value={srv.label}
-                      className="bg-[#120b0d] text-white font-body-plex"
+                      className="bg-[var(--tone-0)] text-white font-body-plex"
                     >
                       {srv.label}
                     </option>
@@ -273,7 +273,7 @@ export const ContactModal: React.FC<ContactModalProps> = ({
                 </select>
                 <ChevronDown
                   aria-hidden="true"
-                  className={`w-4 h-4 text-[#BDB5B5] pointer-events-none absolute top-1/2 -translate-y-1/2 ${
+                  className={`w-4 h-4 text-[var(--tone-text-muted)] pointer-events-none absolute top-1/2 -translate-y-1/2 ${
                     isAr ? 'left-3.5' : 'right-3.5'
                   }`}
                 />
@@ -281,7 +281,7 @@ export const ContactModal: React.FC<ContactModalProps> = ({
             </div>
 
             <div>
-              <label className="font-body-plex text-[12.5px] font-semibold text-[#E9DEDE] block mb-1.5">
+              <label className="font-body-plex text-[12.5px] font-semibold text-[var(--tone-text-body)] block mb-1.5">
                 {isAr ? 'تفاصيل فكرتك أو التحدي *' : 'Project Details / Scope *'}
               </label>
               <textarea
@@ -304,12 +304,12 @@ export const ContactModal: React.FC<ContactModalProps> = ({
               <div>
                 <button
                   type="submit"
-                  className="w-full min-h-[46px] py-3 px-4 rounded-full bg-[#b81d33] hover:bg-[#dc2626] text-white text-[13.5px] font-body-plex font-semibold transition-[background-color,box-shadow,transform] duration-300 ease-out active:scale-[0.99] shadow-[0_8px_24px_-4px_rgba(184,29,51,0.55)] hover:shadow-[0_10px_28px_-2px_rgba(220,38,38,0.65)] flex items-center justify-center gap-2 cursor-pointer whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+                  className="w-full min-h-[46px] py-3 px-4 rounded-full bg-[#b81d33] hover:bg-[#dc2626] on-accent text-[13.5px] font-body-plex font-semibold transition-[background-color,box-shadow,transform] duration-300 ease-out active:scale-[0.99] shadow-[0_8px_24px_-4px_rgba(184,29,51,0.55)] hover:shadow-[0_10px_28px_-2px_rgba(220,38,38,0.65)] flex items-center justify-center gap-2 cursor-pointer whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
                 >
                   <Send className="w-4 h-4 shrink-0" />
                   <span>{isAr ? 'إرسال الطلب الآن' : 'Send Inquiry Now'}</span>
                 </button>
-                <p className="font-body-plex text-[11.5px] text-[#BDB5B5] leading-relaxed text-center mt-1.5 px-1">
+                <p className="font-body-plex text-[11.5px] text-[var(--tone-text-muted)] leading-relaxed text-center mt-1.5 px-1">
                   {isAr
                     ? 'سيفتح تطبيق البريد لديك برسالة جاهزة تتضمن تفاصيلك.'
                     : 'Your email app will open with a ready message containing your details.'}
@@ -321,9 +321,9 @@ export const ContactModal: React.FC<ContactModalProps> = ({
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={handleWhatsAppClick}
-                className="w-full min-h-[46px] py-3 px-4 rounded-full bg-[#161012] hover:bg-[#68101C]/45 border border-white/25 hover:border-[#b81d33] text-white text-[13.5px] font-body-plex font-semibold transition-[background-color,border-color,transform] duration-300 ease-out active:scale-[0.99] flex items-center justify-center gap-2 cursor-pointer whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+                className="w-full min-h-[46px] py-3 px-4 rounded-full bg-[var(--tone-0)] hover:bg-[#68101C]/45 border border-white/25 hover:border-[#b81d33] text-white text-[13.5px] font-body-plex font-semibold transition-[background-color,border-color,transform] duration-300 ease-out active:scale-[0.99] flex items-center justify-center gap-2 cursor-pointer whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
               >
-                <MessageCircle className="w-4 h-4 shrink-0 text-[#fca5a5]" />
+                <MessageCircle className="w-4 h-4 shrink-0 text-[var(--tone-red-soft)]" />
                 <span>{isAr ? 'إرسال عبر واتساب' : 'Send via WhatsApp'}</span>
               </a>
             </div>
